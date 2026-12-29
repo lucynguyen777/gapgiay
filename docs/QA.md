@@ -1,6 +1,6 @@
-# Paper puppy · V3 review
+# Paper puppy · V4 review
 
-**Editorial score 8.5/10** against the 7/10 target. The hands read well during the press and lift. The close-up still looks like a 3D illustration. The right hand briefly covers the small chin flap, and a few reaches have a pronounced wrist bend.
+**Editorial score 9/10** against the 7/10 target. The thumb and index lift the corner while the other fingers gather at different times. The white flower and leaf designs are easiest to see in the opening of the close-up. In the wide shot they read as fine white accents. The hands remain stylized and the right hand briefly covers part of the small chin flap.
 
 ## Encoded videos
 
@@ -14,28 +14,37 @@
 
 The [full export](puppy-checks.json) measured −14.07 LUFS integrated and −1.65 dBTP. The longest near-static interval was 1.467 s. The WAV and SRT matched V2 byte for byte. The close-up covers 14.7–25.5 s of the lesson. Its decoded audio correlated at 0.9998 with that interval in the original mix at 16 kHz.
 
-Reviewed the full video at two-second intervals, the first lift in 0.2-second steps and eight frames from the phone camera. The first crease now has arrows above both sets of polished nails. The arm enters from outside the picture. A plane-depth correction removes striped self-shadows as the first panel rises.
+Reviewed the full video at two-second intervals, the first lift in 0.2-second steps and ten frames from the phone camera. The camera pulls back during the first lift and follows the hand down after the ear fold. Checked the projected positions of the left nails in all 324 phone frames. The lowest projected point stayed above the caption panel by 28 pixels or more.
 
-## Contact and motion
+## Motion and contact
 
-All 18 tests passed locally. Run `make test` to check the paper, hands, capture loop, arm lengths, wrist twist, nail attachment, captions and both cameras. Run `make all` for full media verification and `make closeup` for the second camera.
+All 22 tests passed locally. Run `make test` for geometry, skinning, capture, camera, enamel and caption checks. Run `make all` for the lesson and `make closeup` for the portrait camera.
 
-A separate sweep sampled both hands at every frame from 4.7 through 40 s inclusive. Across 1,060 times, the minimum vertex height above the desk was 1.00 mm. The largest distance from an index pad vertex nearest its animated target to that target was 2.515 mm. The two hands stayed at least 6.49 mm apart by sampled vertex distance. The maximum angle between forearm and hand axes was 39.51°. The shoulder-to-elbow and elbow-to-wrist spans stayed at 307 and 258 mm.
+| Metric | V3 | V4 |
+| --- | ---: | ---: |
+| Largest index pad error | 2.515 mm | 1.494 mm |
+| Maximum angle between forearm and hand | 39.51° | 36.59° |
+| RMS third difference of fingertip positions | 1.041 mm/frame³ | 0.194 mm/frame³ |
+| Peak third difference of fingertip positions | 5.972 mm/frame³ | 0.685 mm/frame³ |
+
+The first two measurements cover both hands at 1,060 times from 4.7 through 40 s inclusive at 30 fps. The closest mesh vertex to the desk was 1.00 mm above it. The minimum sampled distance between vertices on opposite hands was 6.70 mm. The shoulder-to-elbow and elbow-to-wrist spans stayed at 307 and 258 mm.
+
+For the last two rows, the [lift and release test](../tests/test_motion.py) samples the five fingertip landmarks of the active hand, including four frames either side of each fold. Compare the 3D positions at the same 30 fps against [V3](https://github.com/lucynguyen777/gapgiay/commit/5fc3bb832e8867e865ef0bf84a9d25afb3fc3580). The metric uses the Euclidean length of the third finite difference of consecutive landmark positions. Pooling 1,560 values across all four folds gives an 81% decrease in root mean square jerk. This measures abrupt changes of acceleration in the model. It is separate from the editorial score.
 
 | Fold | Largest index pad error | Largest wrist travel per frame |
 | --- | ---: | ---: |
-| Triangle | 2.48 mm | 11.74 mm |
-| Left ear | 2.51 mm | 9.57 mm |
-| Right ear | 2.50 mm | 9.88 mm |
-| Chin | 2.33 mm | 10.82 mm |
+| Triangle | 1.41 mm | 10.40 mm |
+| Left ear | 1.49 mm | 8.96 mm |
+| Right ear | 1.46 mm | 9.21 mm |
+| Chin | 1.20 mm | 9.14 mm |
 
-During the full grip the nearest thumb and index pad vertices are 1.665 mm apart, on opposite sides of the turning panel. The stone stays 18.49 mm along the left ring finger's proximal bone and 8.43 mm from its axis. These are measurements of a choreographed animation. Contact targets include an inset from the edge and a small height allowance. The renderer does not model friction or guarantee collision-free contact with every layer of paper.
+At full grip the nearest thumb and index pad vertices are 1.665 mm apart, on opposite sides of the turning panel. The stone stays 18.49 mm along the left ring finger's proximal bone and 8.43 mm from its axis. Index errors measure the distance from the animated target to the nearest vertex of the index pad. The targets include an inset and a height allowance. The renderer does not model friction or guarantee collision-free contact with every layer of paper.
 
 ## Local export identifiers
 
 | File | SHA-256 |
 | --- | --- |
-| `puppy.mp4` | `bc92c8bb0c35bb466e123eeb3cf9e71e827f1b41dbefcf1cb87749fab37cfb61` |
-| `left-hand.mp4` | `d0b23a7a7bf8b66a02002b08135e035026bb39feff375f95ddaf0c4719ea21d8` |
+| `puppy.mp4` | `60ee6c183f37f00332d2476ba47c466d7c3d8cc4e2c4d288edc0227f731df889` |
+| `left-hand.mp4` | `ea72592221e1da3a2cea9248bc69be9181364d53376022a47474fd413911224b` |
 
-Encoder builds and speech synthesis can vary between hosts. The [motion notes](MOTION.md) identify the input files and attribution for these videos.
+Encoder builds and speech synthesis can vary between hosts. See the [motion notes](MOTION.md) for the input files and attribution.

@@ -1,4 +1,4 @@
-# Motion V3 for the paper puppy
+# Arm and finger motion for the paper puppy
 
 ## Which movements came from the film studio?
 
@@ -11,6 +11,14 @@ The source is [Motion V4 in youtube-phimtruong](https://github.com/thuexemayhano
 3. [Hand.pose](../src/hands.py) uses the capture to modulate the wrist orientation, fades that contribution out at full grip and anchors the pad to the paper. The thumb and index hold the moving corner between them. The remaining fingers keep moving with a small delay between joints.
 4. [The arm solver](../src/motion.py) transforms the wrist into desk coordinates and places the elbow on the intersection of two spheres. The shoulder and the direction of the elbow bend respond to the capture. The skin blends through the wrist and elbow. Up to 80% of the roll follows the forearm, fading towards the elbow.
 5. The nails and ring use rigid bone transforms. Skin creases and polish reflections use local surface coordinates. The tutorial renders at 30 fps using cubic interpolation between capture samples.
+
+## How V4 closes the fingers
+
+The thumb and index drive the corner. A quintic curve starts and ends with zero speed and acceleration. A separate timing offset on each joint advances the little finger and lets the middle finger open first. The middle, ring and little fingers also sample a small part of the earlier pose at 36, 82 and 129 milliseconds of delay. All poses depend on the lesson clock so parallel video chunks can start at any frame.
+
+During a lift the contact point moves from the lowest point of the index pad to a vertex on that pad. The final offset centres the gap between the thumb and index pads over the paper. For small folds the wrist rolls less to keep the outer nails clear of the desk. Restoring part of the skin radius around flexed joints softens the outline of the knuckles.
+
+The [manicure shader](../src/manicure.hpp) draws in the coordinates of each curved nail. The five designs share a pale rose gradient and white tip. The ring finger has two blossoms and the middle finger carries a white stem. Small gold centres and fine reflections turn with the finger. The close-up camera starts at 8.74 pixels per millimetre and pulls back to show the fold line and release.
 
 ## Rebuild the optional track
 

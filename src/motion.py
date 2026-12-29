@@ -48,6 +48,30 @@ def unit(p):
     return p / np.linalg.norm(p)
 
 
+def settle(x, start, end):
+    """Quintic interpolation with zero velocity and acceleration at rest."""
+    u = min(1.0, max(0.0, (x - start) / (end - start)))
+    return u * u * u * (10 + u * (-15 + 6 * u))
+
+
+# Timing offsets for splay and each of the three joints. A positive offset
+# starts the curl earlier and leaves the finger bent longer on release.
+FOLLOW = np.array(
+    [
+        [0.025, 0.036, 0.02, -0.018],  # thumb
+        [0, 0.018, 0.012, -0.031],  # index
+        [-0.06, -0.08, -0.12, -0.16],  # middle
+        [0.04, 0.05, -0.01, -0.06],  # ring
+        [0.16, 0.18, 0.135, 0.071],  # little
+    ]
+)
+
+
+def finger_drives(grip):
+    """Stagger finger closure without changing the two endpoint poses."""
+    return grip + 4 * grip * (1 - grip) * FOLLOW
+
+
 def finger_curl(t, side, grip, flex):
     """The studio's phased finger motion, damped during contact.
 

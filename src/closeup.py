@@ -23,7 +23,11 @@ class CloseUp(Camera):
         self.height = width * 5 // 4
         self.ratio = width / WIDTH
         self.offset[:] = 0
-        self.scale = self.ratio * (5.9 - 0.76 * ease(t, 16.0, 18.5))
+        # Open on the enamel detail. Pull back in time to show the arrow
+        # and the corner together as the wrist lifts.
+        detail = 1 - ease(t, 16.02, 18.12)
+        release = ease(t, 23.64, 24.84)
+        self.scale = self.ratio * (5.14 + 3.6 * detail - 0.38 * release)
         # Follow the left hand as it travels from the middle to the corner.
         x = -44 - 118 * ease(t, 15.18, 17.26)
         x += (
@@ -33,6 +37,10 @@ class CloseUp(Camera):
         )
         y = -42 + 14 * ease(t, 17, 19) + 15 * ease(t, 20.35, 21.14)
         y += -66 * ease(t, 21.14, 22.6) + 33 * ease(t, 22.77, 23.45)
+        x -= 11 * detail + 22 * release
+        y -= 3 * detail + 8 * ease(t, 16.9, 17.85) * (1 - ease(t, 18.3, 19.75))
+        y -= 9 * ease(t, 21.7, 22.5) * (1 - ease(t, 22.5, 23.32))
+        y -= 58 * release
         self.center[:] = (x, y, 0)
 
 

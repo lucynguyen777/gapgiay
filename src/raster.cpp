@@ -1,5 +1,6 @@
 // Orthographic CPU renderer. Positions are in millimetres, centred on the view.
 // Project into a light-space height map, then shade the visible geometry only.
+#include "manicure.hpp"
 #include <algorithm>
 #include <array>
 #include <cmath>
@@ -171,21 +172,13 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
           q *= q;
           spec = 8 * q;
           if (p.m == 2) {
-            // In nail space r,g lie on the unit disk. Blue carries shell
-            // depth. Tint the rounded lip and catch two long soft boxes.
-            float u = p.r, v = p.g, edge = sat(u * u + v * v);
-            float coat = (1 - sat(2 * p.b)) * facing;
-            r = 218 - 49 * edge - 64 * p.b;
-            g = 8 + 7 * edge;
-            b = 33 + 3 * edge;
-            lum = .6f + .34f * sat(key) + .2f * facing;
-            float du = u + .36f + .16f * nx - .13f * ny - .14f * v * v;
-            float dv = v + .04f;
-            float strip = expf(-74 * du * du - 5 * dv * dv * dv * dv);
-            float rim = sat(1.f - 10 * abs(u - .73f + .22f * v * v)) *
-                        sat(1.f - 1.6f * abs(v));
-            spec =
-                coat * (21 * q + 212 * strip + 91 * rim + 65 * q * q * q * q);
+            auto nail = manicure::rose(p.r, p.g, p.b, int(p.u + .5f), s, nx, ny,
+                                       facing, q);
+            r = nail.red;
+            g = nail.green;
+            b = nail.blue;
+            lum = .64f + .20f * sat(key) + .18f * facing;
+            spec = nail.reflection;
           }
           if (p.m == 1) { // warm reflected light on skin
             r += 21 * (1 - facing);

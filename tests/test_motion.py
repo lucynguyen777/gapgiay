@@ -5,9 +5,11 @@ from unittest.mock import patch
 
 import numpy as np
 
+from closeup import END, HEIGHT, START, WIDTH, CloseUp
 from hands import Hand, gesture
-from motion import FRAMES, LOWER, RATE, UPPER, finger_curl, take
-from scene import Studio
+from motion import FRAMES, LOWER, RATE, UPPER, finger_curl, finger_drives, take
+from paper import FOLDS
+from scene import Camera, Studio
 
 
 class TestMotion(unittest.TestCase):
@@ -90,12 +92,69 @@ class TestMotion(unittest.TestCase):
                     actual = np.linalg.norm(parts[1 + k][0] - joints[tip - 1], axis=1)
                     np.testing.assert_allclose(expected, actual, atol=1e-6)
 
-    def test_visible_ruby_polish(self):
-        _, img = Studio(960).frame(15.4)
-        r, g, b = np.asarray(img, dtype=int).transpose(2, 0, 1)
-        mask = (r > 145) & (g < 60) & (b < 90)
-        for half in np.hsplit(mask, 2):
-            self.assertGreater(half.sum(), 900)
+    def test_rose_and_white_on_every_nail(self):
+        studio = Studio(960)
+        cam, img = studio.frame(15.4)
+        pixels = np.asarray(img, dtype=int)
+        for side in (-1, 1):
+            parts, _ = studio.hand.at(15.4, side)
+            for verts, _, _, material in parts:
+                if material != "nail":
+                    continue
+                x, y = np.rint(cam.project(verts)).astype(int).T
+                r, g, b = pixels[y, x].T
+                pink = (r > 160) & (r - g > 27) & (g > 98) & (b - g > 14)
+                white = (r > 170) & (np.abs(r - g) < 12) & (np.abs(b - g) < 13)
+                self.assertGreater(pink.sum(), 125)
+                self.assertGreater(white.sum(), 36)
+                self.assertFalse(((r > 145) & (g < 60) & (b < 90)).any())
+
+    def test_staggered_joints_keep_endpoints(self):
+        drives = np.array([finger_drives(g) for g in np.linspace(0, 1, 81)])
+        np.testing.assert_allclose(drives[0], 0)
+        np.testing.assert_allclose(drives[-1], 1)
+        self.assertGreater(np.diff(drives, axis=0).min(), 0)
+        # Little finger gathers first, then the ring and middle fingers.
+        middle, ring, little = drives[40, 2:, 2]
+        self.assertTrue(little > ring > middle)
+        self.assertGreater(little - middle, 0.20)
+        self.assertTrue((drives[40, :, 1] > drives[40, :, 3]).all())
+
+    def test_smooth_release_and_lift(self):
+        hand = Hand()
+        for fold in FOLDS:
+            tips = []
+            # Include four frames on each side of the authored fold.
+            for i in range(int(fold.start * 30) - 4, int(fold.end * 30) + 5):
+                parts, landmarks = hand.at(i / 30, fold.hand)
+                tips.append(landmarks[[4, 8, 12, 16, 20]])
+                target = gesture(i / 30, fold.hand)[0]
+                pad = parts[0][0][hand.pad_ids]
+                self.assertLess(np.linalg.norm(pad - target, axis=1).min(), 1.75)
+            # Third finite difference of each fingertip, in mm/frame^3.
+            jerk = np.linalg.norm(np.diff(tips, n=3, axis=0), axis=2)
+            self.assertLess(jerk.max(), 0.85, fold.label)
+            self.assertLess(np.sqrt((jerk**2).mean()), 0.28, fold.label)
+
+    def test_far_corner_headroom(self):
+        hand = Hand()
+        for i in range(30 * 10, 30 * 12 + 1):
+            t = i / 30
+            parts, _ = hand.at(t, 1)
+            cam = Camera(t, 1920)
+            top = min(cam.project(v)[:, 1].min() for v, *_ in parts)
+            self.assertGreater(top, 24, t)
+
+    def test_nails_clear_caption_panel(self):
+        hand = Hand()
+        for t in np.arange(START, END, 0.1):
+            parts, _ = hand.at(t, -1)
+            xy = CloseUp(t, WIDTH).project(
+                np.vstack([v for v, _, _, m in parts if m == "nail"])
+            )
+            self.assertGreater(xy.min(), 22, t)
+            self.assertLess(xy[:, 0].max(), WIDTH - 22, t)
+            self.assertLess(xy[:, 1].max(), HEIGHT - 222, t)
 
 
 if __name__ == "__main__":

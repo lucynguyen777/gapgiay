@@ -4,18 +4,18 @@ Fold one square into a floppy-eared puppy in four moves. Follow the dashed lines
 
 ![Four frames from the English paper puppy lesson](docs/preview.jpg)
 
-V3 gives the hands slender fingers, glossy red nails, bare wrists and a small diamond on the left ring finger. Watch the finger pads meet on either side of the corner, lift it, then release it for the next crease.
+The fingers in V4 gather one by one, lift the paper, then open at slightly different times. The phone camera opens on a pale pink manicure with white petals, leaves, French tips and small gold accents. A single diamond sits on the left ring finger.
 
 ![The left hand folds one ear, with the crease and direction marked](docs/pinch.webp)
 
-The [arm rig](docs/MOTION.md) blends a neutral motion capture from the film studio with a reach calculated for each fold. The finger joints follow the paper. The embedded preview is silent.
+The [arm rig](docs/MOTION.md) blends a neutral motion capture from the film studio with a reach calculated for each fold. The finger joints follow the paper. The embedded preview is silent. The [previous design](https://github.com/lucynguyen777/gapgiay/tree/motion/hand-v3) keeps the red manicure.
 
 The first lesson runs for 48 seconds. It includes two articulated hands, an overhead view, English narration, open captions, a separate [SRT file](lessons/puppy.en.srt) and paper sounds. The renderer works on a Linux CPU without an API key or a GPU.
 
 ## Get the video on GitHub
 
 1. Open [Actions → Paper puppy](https://github.com/lucynguyen777/gapgiay/actions/workflows/studio.yml).
-2. Choose **Run workflow** and select `motion/hand-v3` for this version. Keep 1920 for full HD or choose 960 for a preview.
+2. Choose **Run workflow** and select `motion/hand-v4` for this version. Keep 1920 for full HD or choose 960 for a preview.
 3. Open the completed run and download **paper-puppy-en-1920** (or the chosen width) from Artifacts. The archive includes MP4, SRT, eleven review frames and technical checks. Artifacts expire after 14 days.
 
 Changes to the source, tests, lessons or build files on `main` also trigger a render. The workflow has read-only repository access.
@@ -43,6 +43,7 @@ Run `make closeup` with the same environment as the full lesson. The [second cam
 - [paper.py](src/paper.py) defines the crease axes, tips, order and timing in millimetres. A corner rotates in 3D around the fold line. Two-layer packets travel together. Run `python src/paper.py > lessons/puppy.fold` after editing the pattern.
 - [motion.py](src/motion.py) samples the actor track and solves the shoulder, elbow and wrist chain. The conversion steps are in the [motion notes](docs/MOTION.md).
 - [hands.py](src/hands.py) skins a jointed hand mesh and mirrors it. The moving index pad follows the corner. At the top of the lift, the thumb and index pads face each other across the paper. The other hand holds the fixed panel. Edit the contact paths here when changing a fold.
+- [manicure.hpp](src/manicure.hpp) paints five designs in nail coordinates. Edit the polish colour, petal strokes, tips and highlights here.
 - [scene.py](src/scene.py) and [raster.cpp](src/raster.cpp) handle the camera, lighting, depth test, materials and shadows. [graphics.py](src/graphics.py) adds fold direction, alignment marks, titles and face strokes.
 - [voice.py](src/voice.py) generates speech and paper sounds. [render.py](src/render.py) assembles the film. [verify.py](src/verify.py) checks the finished media.
 

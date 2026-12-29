@@ -7,7 +7,16 @@ from pathlib import Path
 
 import numpy as np
 
-from motion import arm_pose, articulate, finger_curl, page_angle, smooth, take
+from motion import (
+    arm_pose,
+    articulate,
+    finger_curl,
+    finger_drives,
+    page_angle,
+    settle,
+    smooth,
+    take,
+)
 from paper import FOLDS, ease, rot, xyz
 
 # WebXR includes a metacarpal for every finger. Map the remaining landmarks to
@@ -307,11 +316,24 @@ class Hand:
 
         self.thumb_ids = distal(3, 32)
         self.pad_ids = distal(8, 112)
+        # Cache only soft tissue spanning two neighbouring finger segments.
+        # The hinge is their shared pivot in both transformed coordinate frames.
+        a, b = self.bones[:, :2].astype(int).T
+        hinge = np.maximum(a, b)
+        soft = (
+            (abs(a - b) == 1)
+            & np.isin(hinge, [2, 3, 7, 8, 12, 13, 17, 18, 22, 23])
+            & (self.weights[:, 1] > 0.01)
+        )
+        self.soft_ids = np.flatnonzero(soft)
+        self.hinges = hinge[soft]
+        self.radii = np.linalg.norm(self.v[soft] - self.j[self.hinges], axis=1)
         closed, *_ = self.local(0, 1)
         index, thumb = closed[self.pad_ids], closed[self.thumb_ids]
         distances = np.linalg.norm(index[:, None, :] - thumb, axis=2)
         a, b = np.unravel_index(distances.argmin(), distances.shape)
-        self.pinch = 0.5 * (index[a] + thumb[b])
+        self.contact_vertex = self.pad_ids[a]
+        self.half_gap = 0.5 * (thumb[b] - index[a])
         # Warm knuckles and fingertips, fixed in the bind pose so that
         # colour follows the bones without swimming as the wrist rotates.
         pts = self.refine(self.v)
@@ -382,30 +404,51 @@ class Hand:
         self.arm = None  # Most recent solve, for pose diagnostics.
 
     def local(self, flex, grip=0.0, t=None, side=1):
-        """Forward kinematics plus linear blend skinning of the whole hand."""
+        """Joint chains and volume-corrected skinning, sampled at any time."""
         mat = np.repeat(np.eye(3)[None], 25, axis=0)
         offset = np.zeros_like(self.j)
         # Each entry contains splay, then three angles along the chain.
         # Interpolate the angles of the bones, never the projected silhouette.
+        # Spread the recovery over three digits, from middle to little.
+        # Absolute time lets independent render workers seek without history.
+        middle, ring, little = (
+            (flex,) * 3
+            if t is None
+            else (
+                0.32 * flex + 0.68 * gesture(t - lag, side)[2]
+                for lag in (0.036, 0.082, 0.129)
+            )
+        )
         open_pose = np.array(
             [
-                [-12 - 14 * flex, 0, -5, -3],
-                [-3.8, -5 - 4 * flex, -8 - 10 * flex, -2 - 5 * flex],
-                [0.8, -3.25 + 4 * flex, -12 - 17 * flex, -4 - 9 * flex],
-                [7, 0.1 + 5 * flex, -14 - 21 * flex, -6 - 8 * flex],
-                [11.7, 2 + 6 * flex, -14 - 24 * flex, -6 - 9 * flex],
+                [-12 - 18 * flex, 1.2 * flex, -5 - 3 * flex, -3 - 6 * flex],
+                [-3.8 - 2.4 * flex, -5 - 3 * flex, -8 - 12 * flex, -2 - 7 * flex],
+                [
+                    0.9 - 0.4 * middle,
+                    -3.25 + 8 * middle,
+                    -12 - 23 * middle,
+                    -4 - 13 * middle,
+                ],
+                [7 + 2.1 * ring, -0.1 + 12 * ring, -14 - 30 * ring, -6 - 14 * ring],
+                [
+                    11.7 + 5 * little,
+                    2 + 16 * little,
+                    -14 - 37 * little,
+                    -6 - 18 * little,
+                ],
             ]
         )
         closed_pose = np.array(
             [
                 [-15.428, 4.694, -10.681, -20.45],
                 [-4.519, -12.316, -91.043, -58.683],
-                [0, 1, -49, -23],
-                [3, 3, -47, -23],
-                [4, 5, -44, -21],
+                [0.5, 4, -43, -24],
+                [6.8, 5, -49, -27],
+                [11.5, 6, -55, -30],
             ]
         )
-        commands = (1 - grip) * open_pose + grip * closed_pose
+        drive = finger_drives(grip)
+        commands = (1 - drive) * open_pose + drive * closed_pose
         if t is not None:
             commands += finger_curl(t, side, grip, flex)
         for i, (spread, *angles) in zip((1, 6, 11, 16, 21), commands):
@@ -430,6 +473,14 @@ class Hand:
             mat[i + 3], offset[i + 3] = mat[i + 2], offset[i + 2]
         posed = np.einsum("nbij,nj->nbi", mat[self.bones], self.v) + offset[self.bones]
         surface = np.einsum("nb,nbi->ni", self.weights, posed)
+        # Linear skinning can collapse the outside of a flexed knuckle.
+        # Restore most of its bind radius without moving the pivot or pads.
+        k = self.hinges
+        pivot = np.einsum("nij,nj->ni", mat[k], self.j[k]) + offset[k]
+        ray = surface[self.soft_ids] - pivot
+        length = np.linalg.norm(ray, axis=1)
+        expansion = np.clip(self.radii / length.clip(1e-6) - 1.0, 0.0, 0.43)
+        surface[self.soft_ids] += 0.86 * expansion[:, None] * ray
         landmarks = (np.einsum("nij,nj->ni", mat, self.j) + offset)[MP21]
         return self.refine(surface), mat, offset, landmarks
 
@@ -480,8 +531,10 @@ class Hand:
         weights = np.exp(-(pad_points[:, 2] - pad_points[:, 2].min()) * 1.5)
         pad = np.average(pad_points, axis=0, weights=weights)
         pad[2] = pad_points[:, 2].min()
-        pinch = m @ self.pinch
-        contact = pad + (pinch - pad) * ease(grip, 0.735, 1.0)
+        # Follow a moving vertex on the index, then centre the finger gap
+        # over the corner. This also keeps the release continuous at the apex.
+        pinch = m @ (v[self.contact_vertex] + grip * self.half_gap)
+        contact = pad + (pinch - pad) * settle(grip, 0.08, 0.86)
         origin = target - size * contact
 
         def world(pts):
@@ -520,12 +573,16 @@ def wrist(t, side):
         if f.hand != side or not f.start < t < f.end:
             continue
         u = f.progress(t)
-        grip = ease(u, 0.012, 0.36) * (1 - ease(u, 0.64, 0.98))
-        turn = (68.0, 56.309932, 56.309932, 65.0)[i]
+        # Timing is in seconds. The hinge has its own easing curve.
+        phase = (t - f.start) / (f.end - f.start)
+        grip = settle(min(phase, 1 - phase), 0, 0.408)
+        # For the far corner approach more squarely, then turn the hand
+        # with the flap. This avoids a sharp wrist bend at maximum reach.
+        turn = (58 + 10 * settle(phase, 0.25, 0.65), 56.309932, 56.309932, 65.0)[i]
         twist = (90.0 - 180.0 * u) * (-1 if i == 3 else 1)
-        # The short chin flap only rises 37 mm. Limit pronation there
-        # so the outside fingers clear the cutting mat during release.
-        roll = twist * grip**2 * (0.50 if i == 3 else 1)
+        # Short flaps give the trailing digits less clearance. Distribute
+        # the rotation between wrist and finger curl as the flap rises.
+        roll = twist * grip**2 * (0.80, 0.62, 0.62, 0.26)[i]
         return grip, roll, -10.0 - 8 * grip, turn
     return 0.0, 0.0, -10.0, 0.0
 
@@ -554,7 +611,7 @@ def gesture(t, side):
     for k, f in enumerate(FOLDS):
         a, b = f.start, f.end
         if s == f.hand:
-            before, after = [(68, 62), (49, 31), (49, 31), (37, 53)][k]
+            before, after = [(58, 62), (49, 31), (49, 31), (37, 53)][k]
 
             def touch(u, f=f, k=k, before=before, after=after):
                 # Approach from the exposed edge, then settle onto the folded packet.

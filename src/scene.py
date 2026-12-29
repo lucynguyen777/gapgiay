@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image
 
 from hands import Hand, Z, gesture
-from motion import page_angle
+from motion import page_angle, settle
 from paper import FOLDS, ease, panels, rot
 
 
@@ -25,9 +25,12 @@ class Camera:
         else:
             zoom = ease(t, 13.8, 15.1)
             reveal = ease(t, 38.9, 40.35)
-            self.scale = 2.58 + 1.34 * zoom + 1.34 * reveal
+            # Give the lifted fingers headroom at the far corner while
+            # keeping the bottom point above the caption panel.
+            reach = settle(t, 8.0, 10.7) * (1 - settle(t, 11.58, 13.48))
+            self.scale = 2.58 - 0.17 * reach + 1.34 * zoom + 1.34 * reveal
             angle = page_angle(t) + 6 * ease(t, 43.1, 44.3) - 10 * ease(t, 45.2, 46.55)
-            center, shift = -73 * zoom + 16 * reveal, 0
+            center, shift = 18.6 * reach - 73 * zoom + 16 * reveal, 0
         self.scale *= self.ratio
         self.matrix = rot(Z, radians(angle)).T
         self.center = np.array([0.0, center, 0.0])
@@ -97,7 +100,7 @@ class Studio:
         cam = self.camera(t, self.width)
         vertices, faces, count = [], [], 0
 
-        def append(p, f, normals, color, mat):
+        def append(p, f, normals, color, mat, digit=0):
             nonlocal count
             a = np.zeros((len(p), 13), np.float32)
             a[:, :3] = cam.world(p)
@@ -105,6 +108,8 @@ class Studio:
             a[:, 6:9], a[:, 9] = color, mat
             if mat == 1:
                 a[:, 10:] = self.hand.skin_coords
+            elif mat == 2:
+                a[:, 10] = digit
             faces.append(np.array(f, dtype="i4") + count)
             vertices.append(a)
             count += len(p)
@@ -140,8 +145,12 @@ class Studio:
                 if abs(action[0][0]) > 435:
                     continue
                 parts, _ = self.hand.at(t, s, action)
+                # Nail shells arrive in index, middle, ring, little, thumb order.
+                digit = 0
                 for p, f, n, m in parts:
-                    append(p, f, n, *self.materials[m])
+                    append(p, f, n, *self.materials[m], digit)
+                    if m == "nail":
+                        digit += 1
         vs, fs = np.vstack(vertices), np.vstack(faces)
         rgb = self.bg.copy()
         self.render(
