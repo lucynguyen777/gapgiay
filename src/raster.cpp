@@ -57,9 +57,9 @@ void triangles(const Vertex *vs, const int *idx, int nf, int w, int h,
                     t * a.nx + u * b.nx + v * c.nx,
                     t * a.ny + u * b.ny + v * c.ny,
                     t * a.nz + u * b.nz + v * c.nz,
-                    a.r,
-                    a.g,
-                    a.b,
+                    t * a.r + u * b.r + v * c.r,
+                    t * a.g + u * b.g + v * c.g,
+                    t * a.b + u * b.b + v * c.b,
                     a.m};
         }
       }
@@ -153,13 +153,23 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
           q *= q;
           q *= q;
           q *= q;
-          spec = p.m == 2 ? 90 * q * q * q * q : 9 * q;
+          spec = p.m == 2 ? 62 * q * q + 15 * q : 9 * q;
           if (p.m == 1) { // warm reflected light on skin
             r += 21 * (1 - facing);
             b += 6 * (1 - facing);
           }
           if (p.m == 3) {
-            lum += .024f * cosf((x - y * .35f) * 2.5f / s);
+            // Gold catches narrow warm highlights at either edge of the band.
+            float rim = sat(.72f * nx - .42f * ny + .55f * nz);
+            lum = .46f + .62f * sat(key) + .19f * facing;
+            spec = 160.f * q + 99.f * powf(rim, 16.f);
+          }
+          if (p.m == 4) {
+            // The brilliant's small crown facets reflect alternate bright
+            // and cool areas of the studio as the hand turns.
+            float glint = .5f + .5f * cosf(13.f * nx + 8.f * ny);
+            lum = .54f + .42f * glint + .22f * sat(key);
+            spec = 94.f * q + 52.f * glint * glint;
           }
         }
         spec += grain[i] * (p.m == 0 ? .9f : .35f);

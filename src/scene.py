@@ -67,18 +67,19 @@ def background(w, h):
 
 
 MATERIAL = {
-    "skin": ((238, 166, 124), 1),
-    "nail": ((222, 121, 116), 2),
-    "cuff": ((41, 108, 116), 3),
-    "stripe": ((239, 232, 203), 3),
+    "nail": ((234, 165, 165), 2),
+    "gold": ((244, 175, 68), 3),
+    "diamond": ((208, 235, 255), 4),
 }
 
 
 class Studio:
-    def __init__(self, width):
+    def __init__(self, width, camera=Camera):
         self.hand = Hand()
+        self.materials = {**MATERIAL, "skin": (self.hand.skin_tone, 1)}
         self.width = width
-        self.bg, self.noise = background(width, width * 9 // 16)
+        self.camera = camera
+        self.bg, self.noise = background(width, camera(0, width).height)
         self.render = ct.CDLL(".cache/raster.so").render
         self.render.argtypes = [
             ct.c_int,
@@ -93,7 +94,7 @@ class Studio:
         self.render.restype = None
 
     def frame(self, t):
-        cam = Camera(t, self.width)
+        cam = self.camera(t, self.width)
         vertices, faces, count = [], [], 0
 
         def append(p, f, normals, color, mat):
@@ -133,12 +134,12 @@ class Studio:
 
         if 4.7 <= t < 40:
             for s in (-1, 1):
-                target, yaw, flex = gesture(t, s)
-                if abs(target[0]) > 435:
+                action = gesture(t, s)
+                if abs(action[0][0]) > 435:
                     continue
-                parts, _ = self.hand.pose(s, target, yaw, flex)
+                parts, _ = self.hand.at(t, s, action)
                 for p, f, n, m in parts:
-                    append(p, f, n, *MATERIAL[m])
+                    append(p, f, n, *self.materials[m])
         vs, fs = np.vstack(vertices), np.vstack(faces)
         rgb = self.bg.copy()
         self.render(

@@ -203,7 +203,7 @@ def compose(cam, img, cues):
             label, title = f"F O L D   {n}   /   4", FOLDS[n - 1].label
         else:
             label, title = "S E T U P", "One square"
-        # Keep teaching labels clear of both sleeves as the hands change sides.
+        # Keep teaching labels clear of both wrists as the hands change sides.
         x = 960 if n in (2, 3, 4) and t < 39.6 else 74
         if x == 960:
             text(x, 52, label, 28, INK, anchor="mm")

@@ -5,7 +5,7 @@ export OPENBLAS_NUM_THREADS=1
 export OMP_NUM_THREADS=1
 export PYTHONPATH=src
 
-.PHONY: all prepare test render verify
+.PHONY: all prepare test render verify closeup
 all: test render
 	$(PYTHON) src/verify.py out
 
@@ -20,3 +20,6 @@ render: prepare
 
 verify:
 	$(PYTHON) src/verify.py out
+
+closeup: prepare
+	$(PYTHON) src/closeup.py
