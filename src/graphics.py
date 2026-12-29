@@ -159,8 +159,8 @@ def guide(d, cam, t):
     if 15.0 <= t < 16.85:
         for a in (-1, 1):
             arrow(
-                screen((a * 8, 12)),
-                screen((a * 126, 12)),
+                screen((a * 8, 25)),
+                screen((a * 126, 25)),
                 0,
                 0.08 + 0.92 * ease(t, 15, 16.3),
             )

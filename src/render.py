@@ -13,6 +13,7 @@ from multiprocessing import get_context
 from pathlib import Path
 
 from graphics import compose
+from motion import MOTION_CREDIT
 from scene import Studio
 from voice import soundtrack
 
@@ -126,6 +127,8 @@ def main():
             "+faststart",
             "-metadata:s:a:0",
             "language=eng",
+            "-metadata",
+            "comment=" + MOTION_CREDIT,
             str(out / "puppy.mp4"),
         ],
         check=True,

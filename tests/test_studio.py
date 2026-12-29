@@ -142,7 +142,7 @@ class TestAnimation(unittest.TestCase):
                     along = offset @ axis
                     radius = np.linalg.norm(offset - along * axis)
                     self.assertAlmostEqual(along, 18.49, delta=0.05)
-                    self.assertTrue(8.9 < radius < 9.2)
+                    self.assertAlmostEqual(radius, 8.43, delta=0.05)
 
     def test_smooth_motion(self):
         for s in (-1, 1):

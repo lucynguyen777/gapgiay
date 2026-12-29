@@ -9,10 +9,10 @@
 using namespace std;
 namespace {
 struct Vertex {
-  float x, y, z, nx, ny, nz, r, g, b, m;
+  float x, y, z, nx, ny, nz, r, g, b, m, u, v, dorsal;
 };
 struct Pixel {
-  float z, nx, ny, nz, r, g, b, m;
+  float z, nx, ny, nz, r, g, b, m, u, v, dorsal;
 };
 struct P {
   float x, y;
@@ -60,7 +60,10 @@ void triangles(const Vertex *vs, const int *idx, int nf, int w, int h,
                     t * a.r + u * b.r + v * c.r,
                     t * a.g + u * b.g + v * c.g,
                     t * a.b + u * b.b + v * c.b,
-                    a.m};
+                    a.m,
+                    t * a.u + u * b.u + v * c.u,
+                    t * a.v + u * b.v + v * c.v,
+                    t * a.dorsal + u * b.dorsal + v * c.dorsal};
         }
       }
     }
@@ -121,9 +124,22 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
                        max(depth(sx, sy - 4), depth(sx, sy + 4))) -
                    z;
       float radius = .7f + s * clamp(.115f * max(high, dz), .4f, 6.5f);
+      // A steep paper face can span many depth units per light texel.
+      // Compare each neighbour with that face's plane in light space so
+      // the moving paper cannot cast zebra stripes on itself.
+      float slope = p.nz - lx * p.nx + ly * p.ny;
+      bool paper = p.m == 0 && z > 0;
+      float plane = paper && abs(slope) > .015f ? 2.f / (s * slope) : 0.f;
       if (max(high, dz) > bias || z == 0) {
         for (P d : disk) {
-          float delta = depth(sx + d.x * radius, sy + d.y * radius) - z;
+          int ix = int(sx + d.x * radius), iy = int(sy + d.y * radius);
+          float delta = depth(ix, iy) - z;
+          if (paper && delta > bias) {
+            float self =
+                plane * (p.ny * (iy - sy + .5f) - p.nx * (ix - sx + .5f));
+            if (abs(delta - self) < .4f || abs(slope) < .015f)
+              continue;
+          }
           occ += sat((delta - bias) * 1.1f);
         }
       }
@@ -153,10 +169,40 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
           q *= q;
           q *= q;
           q *= q;
-          spec = p.m == 2 ? 62 * q * q + 15 * q : 9 * q;
+          spec = 8 * q;
+          if (p.m == 2) {
+            // In nail space r,g lie on the unit disk. Blue carries shell
+            // depth. Tint the rounded lip and catch two long soft boxes.
+            float u = p.r, v = p.g, edge = sat(u * u + v * v);
+            float coat = (1 - sat(2 * p.b)) * facing;
+            r = 218 - 49 * edge - 64 * p.b;
+            g = 8 + 7 * edge;
+            b = 33 + 3 * edge;
+            lum = .6f + .34f * sat(key) + .2f * facing;
+            float du = u + .36f + .16f * nx - .13f * ny - .14f * v * v;
+            float dv = v + .04f;
+            float strip = expf(-74 * du * du - 5 * dv * dv * dv * dv);
+            float rim = sat(1.f - 10 * abs(u - .73f + .22f * v * v)) *
+                        sat(1.f - 1.6f * abs(v));
+            spec =
+                coat * (21 * q + 212 * strip + 91 * rim + 65 * q * q * q * q);
+          }
           if (p.m == 1) { // warm reflected light on skin
             r += 21 * (1 - facing);
             b += 6 * (1 - facing);
+            if (p.dorsal > .01f) {
+              float u = p.u, v = p.v;
+              float y = 24.f * (v > .5f ? v - 1.f : v) + .049f * u * u +
+                        .12f * sinf(1.2f * u);
+              auto ridge = [](float y) { return expf(-2.4f * y * y); };
+              float detail =
+                  (ridge(y - .15f) + .65f * ridge(y - 2.f + .12f * u) +
+                   .51f * ridge(y + 1.8f + .09f * u) - .48f * ridge(y + .61f));
+              float fold = detail * p.dorsal * expf(-.052f * u * u);
+              r -= 16 * fold;
+              g -= 21 * fold;
+              b -= 20 * fold;
+            }
           }
           if (p.m == 3) {
             // Gold catches narrow warm highlights at either edge of the band.

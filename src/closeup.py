@@ -8,6 +8,7 @@ from pathlib import Path
 from PIL import ImageDraw
 
 from graphics import CREAM, font, guide
+from motion import MOTION_CREDIT
 from paper import ease
 from scene import Camera, Studio
 from voice import soundtrack, stamp
@@ -114,14 +115,24 @@ def main(folder):
         "16",
         "-preset",
         "veryfast",
-        "-pix_fmt",
-        "yuv420p",
+        "-filter_threads",
+        "1",
+        "-vf",
+        "scale=out_color_matrix=bt709,format=yuv420p",
+        "-colorspace",
+        "bt709",
+        "-color_primaries",
+        "bt709",
+        "-color_trc",
+        "bt709",
         "-c:a",
         "aac",
         "-b:a",
         "160k",
         "-metadata:s:a:0",
         "language=eng",
+        "-metadata",
+        "comment=" + MOTION_CREDIT,
         "-movflags",
         "+faststart",
         str(output),

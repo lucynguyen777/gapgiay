@@ -1,25 +1,41 @@
-# Paper puppy · V2 review
+# Paper puppy · V3 review
 
-**Editorial score 8/10** against the 7/10 project target. The score reflects a visual review of the lesson and hand poses. Automated checks are reported separately.
+**Editorial score 8.5/10** against the 7/10 target. The hands read well during the press and lift. The close-up still looks like a 3D illustration. The right hand briefly covers the small chin flap, and a few reaches have a pronounced wrist bend.
 
-| Area | Score | Observation |
-| --- | ---: | --- |
-| Paper geometry | 9/10 | Rigid faces preserve their dimensions through four rotations. The folded ears end at matching heights. |
-| Hand motion | 8/10 | The moving thumb and index finger meet on opposite sides of each lifted corner. The other hand braces the sheet. The hand can briefly hide the small chin flap. |
-| Clarity | 8/10 | Arrows, targets, captions and the two-handed press along the first crease show where to press. The optional close-up follows the left hand. |
-| English audio and timing | 8/10 | The original 14 lines and narration mix match the reviewed V1 files. The English voice is synthetic. |
-| Visual finish | 7/10 | The bare wrists join the hands continuously. Soft pink nails, warm fingertips and a small faceted stone follow the joints. The hands are stylized. |
+## Encoded videos
 
-## What was measured
+| Check | Full lesson | Left-hand close-up |
+| --- | --- | --- |
+| Frame size | 1920 × 1080 | 1080 × 1350 |
+| Duration at 30 fps | 48 s | 10.8 s |
+| Decoded frames | 1,440 | 324 |
+| English narration cues with audio | 14 | 3 |
+| Video and sound | H.264 and AAC | H.264 and AAC |
 
-Run `make test` for the 12 geometry, motion, camera, material and caption tests. Run `make all` to render and verify the complete movie. See the [encoded media checks](puppy-checks.json). The local 1920 × 1080 export has 1,440 frames, 14 audible cues, four folds and an integrated loudness of −14.07 LUFS. The audio mix and English SRT are byte-identical to V1.
+The [full export](puppy-checks.json) measured −14.07 LUFS integrated and −1.65 dBTP. The longest near-static interval was 1.467 s. The WAV and SRT matched V2 byte for byte. The close-up covers 14.7–25.5 s of the lesson. Its decoded audio correlated at 0.9998 with that interval in the original mix at 16 kHz.
 
-The wrist test samples every video frame across each fold. The index pad stays within 4 mm of the animated contact target. The opposed pads are about 1.7 mm apart at full grip. The tests also check that both pads face opposite sides of the turning panel and that the band and stone appear only on the left hand.
+Reviewed the full video at two-second intervals, the first lift in 0.2-second steps and eight frames from the phone camera. The first crease now has arrows above both sets of polished nails. The arm enters from outside the picture. A plane-depth correction removes striped self-shadows as the first panel rises.
 
-An additional local sweep of both hand meshes at 30 fps from 4.7 to 40 seconds found a minimum height of 1 mm above the desk and a maximum index-to-target distance of 3.62 mm. The stone centre stays about 18.5 mm along the proximal bone of the left ring finger. These are geometric checks of a scripted pose. They do not guarantee that all parts of the hand clear every moving layer of paper.
+## Contact and motion
 
-## Review frames
+All 18 tests passed locally. Run `make test` to check the paper, hands, capture loop, arm lengths, wrist twist, nail attachment, captions and both cameras. Run `make all` for full media verification and `make closeup` for the second camera.
 
-Checked the encoded lesson at two-second intervals and inspected close-ups of the lift, grip, release and smoothing gestures. Run `make closeup` for the vertical framing of the left hand from 14.7 to 25.5 seconds. Caption times in this separate clip are relative to its first frame.
+A separate sweep sampled both hands at every frame from 4.7 through 40 s inclusive. Across 1,060 times, the minimum vertex height above the desk was 1.00 mm. The largest distance from an index pad vertex nearest its animated target to that target was 2.515 mm. The two hands stayed at least 6.49 mm apart by sampled vertex distance. The maximum angle between forearm and hand axes was 39.51°. The shoulder-to-elbow and elbow-to-wrist spans stayed at 307 and 258 mm.
 
-The local full-length MP4 has SHA-256 `acb95e2c178b7b9e8479f78c625e37e408ab79002a895184993a977ebe6b4425`. Encoder builds and speech synthesis can vary between hosts.
+| Fold | Largest index pad error | Largest wrist travel per frame |
+| --- | ---: | ---: |
+| Triangle | 2.48 mm | 11.74 mm |
+| Left ear | 2.51 mm | 9.57 mm |
+| Right ear | 2.50 mm | 9.88 mm |
+| Chin | 2.33 mm | 10.82 mm |
+
+During the full grip the nearest thumb and index pad vertices are 1.665 mm apart, on opposite sides of the turning panel. The stone stays 18.49 mm along the left ring finger's proximal bone and 8.43 mm from its axis. These are measurements of a choreographed animation. Contact targets include an inset from the edge and a small height allowance. The renderer does not model friction or guarantee collision-free contact with every layer of paper.
+
+## Local export identifiers
+
+| File | SHA-256 |
+| --- | --- |
+| `puppy.mp4` | `bc92c8bb0c35bb466e123eeb3cf9e71e827f1b41dbefcf1cb87749fab37cfb61` |
+| `left-hand.mp4` | `d0b23a7a7bf8b66a02002b08135e035026bb39feff375f95ddaf0c4719ea21d8` |
+
+Encoder builds and speech synthesis can vary between hosts. The [motion notes](MOTION.md) identify the input files and attribution for these videos.

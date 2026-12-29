@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
+from motion import arm_pose, articulate, finger_curl, page_angle, smooth, take
 from paper import FOLDS, ease, rot, xyz
 
 # WebXR includes a metacarpal for every finger. Map the remaining landmarks to
@@ -70,9 +71,16 @@ def forearm(v, faces, bones, weights):
         (-186, 14.8, 43, 37.3, 29.6),
         (-237, 15, 43.7, 41.5, 34.4),
         (-278, 14.6, 43.5, 42.4, 35.1),
-        (-320, 13, 43.2, 40.7, 34.6),
-        (-395, 10, 42.7, 42.5, 37),
-        (-540, 9, 42, 46, 40),
+        (-309, 13, 43, 40.7, 34.6),
+        (-334, 12, 42.7, 39, 34),
+        (-354, 10, 42, 39, 34),
+        (-374, 10, 42, 39, 34),
+        (-394, 10, 42, 40, 35),
+        (-422, 10, 42, 43, 40),
+        (-476, 10, 42, 47, 44),
+        (-570, 10, 42, 51, 47),
+        (-720, 10, 42, 55, 53),
+        (-780, 10, 42, 57, 53),
     ]
     # b[k] is the next vertex of the oriented wrist boundary.
     follow = np.argsort(a)[np.searchsorted(np.sort(a), b)]
@@ -91,6 +99,21 @@ def forearm(v, faces, bones, weights):
     extra[:, 0] = 1
     weights = np.vstack([weights, extra])
     return v, faces, bones, weights
+
+
+def proportions(points):
+    """Shape both the skin and bind joints. Maintain knuckle-centre alignment."""
+    x, y, z = points.T
+    wrist = smooth((-y - 15) / 60)
+    fingers = smooth((y - 27) / 57)
+    thumb = smooth((-x - 23) / 32)
+    out = points.copy()
+    out[:, 0] = 9.2 + (x - 9.2) * (
+        0.92 - 0.046 * wrist - 0.032 * fingers + 0.03 * thumb
+    )
+    out[:, 1] = y + 0.06 * np.maximum(y - 30, 0) * (1 - thumb) + 2.4 * thumb
+    out[:, 2] = 34 + (z - 34) * (0.95 - 0.03 * wrist - 0.048 * fingers + 0.03 * thumb)
+    return out
 
 
 def solitaire(joints):
@@ -173,7 +196,16 @@ def solitaire(joints):
             ]
         )
     points = np.vstack(tri)
-    return gold, (points, np.arange(len(points)).reshape(-1, 3))
+
+    def fit(v):
+        center = joints[16] + 21.5 * along
+        return (
+            v
+            - 0.085 * ((v - center) @ across)[:, None] * across
+            - 0.065 * ((v - center) @ up)[:, None] * up
+        )
+
+    return (fit(gold[0]), gold[1]), (fit(points), np.arange(len(points)).reshape(-1, 3))
 
 
 def surface_normals(v, f):
@@ -187,28 +219,47 @@ def surface_normals(v, f):
     return nv / np.linalg.norm(nv, axis=1, keepdims=True).clip(1e-9)
 
 
-def nail(center, direction, up, width, length):
+def enamel_mesh():
+    """Shared topology and coordinates for all ten enamel plates."""
+    # Build a thin solid shell with a rounded edge. The last coordinates
+    # follow the underside so the free edge is visible while pinching.
+    q = np.arange(36) * 2 * np.pi / 36
+    a, b = np.cos(q), np.sin(q)
+    a, b = (np.sign(t) * np.abs(t) ** 0.86 for t in (a, b))
+    rings = [(r, 0.0) for r in (0.16, 0.32, 0.48, 0.62, 0.76, 0.87, 0.94, 0.98)]
+    rings.extend([(1, 0.12), (0.993, 0.49), (0.95, 0.74), (0.7, 0.86), (0.34, 0.9)])
+    uv = np.vstack([np.c_[r * a, r * b, np.full(len(a), h)] for r, h in rings])
+    n = len(q)
+    i = np.arange(len(uv) - n)
+    j = i // n * n + (i + 1) % n
+    cap = np.arange(n)
+    nxt = (cap + 1) % n
+    f = np.vstack(
+        [
+            np.c_[i, i + n, j],
+            np.c_[j, i + n, j + n],
+            np.c_[cap, nxt, np.full(n, len(uv))],
+            np.c_[nxt + len(uv) - n, cap + len(uv) - n, np.full(n, len(uv) + 1)],
+        ]
+    )
+    return np.vstack([uv, [0, 0, 0], [0, 0, 0.93]]), f
+
+
+def nail(uv, center, direction, up, width, length):
     # A domed enamel plate in the local frame of the distal phalanx.
     d = np.array(direction, float)
     d /= np.linalg.norm(d)
     x = np.cross(d, up)
     x /= np.linalg.norm(x)
     z = np.cross(x, d)
-    q = np.arange(32) * 2 * np.pi / 32
-    a, b = np.cos(q), np.sin(q)
-    a, b = (np.sign(t) * np.abs(t) ** 0.81 for t in (a, b))
-    pts = [
+    u, w, h = uv[:-2].T
+    v = (
         center
-        + r * width * np.outer(a * (1 - 0.065 * b), x)
-        + r * length * np.outer(b, d)
-        - r * r * np.outer(1.65 * a * a + 1.0 * b * b, z)
-        for r in (0.0, 0.38, 0.65, 0.85, 0.96, 1)
-    ]
-    v = np.vstack(pts)
-    i = np.arange(len(v) - len(q))
-    j = i // len(q) * len(q) + (i + 1) % len(q)
-    f = np.vstack([np.c_[i, i + len(q), j], np.c_[j, i + len(q), j + len(q)]])
-    return v, f
+        + width * np.outer(u * (1 - 0.22 * w), x)
+        + length * np.outer(w, d)
+        - np.outer(1.72 * u * u + 1.09 * w * w - 0.74 * np.maximum(-w, 0) ** 2 + h, z)
+    )
+    return np.vstack([v, center, center - 0.93 * z])
 
 
 class Hand:
@@ -221,6 +272,8 @@ class Hand:
         self.v, self.f, self.bones, self.weights = forearm(
             v[unique], inverse[f], bones[unique], weights[unique]
         )
+        self.j = proportions(self.j)
+        self.v = proportions(self.v)
         # Cache the topology of a single subdivision pass. The same edge
         # and opposite vertices are used for all poses of both hands.
         f = self.f
@@ -252,8 +305,8 @@ class Hand:
             mask = (self.bones[:, 0] == bone) & (self.v[:, 1] > cutoff)
             return np.flatnonzero(np.r_[mask, mask[edges].all(axis=1)])
 
-        self.thumb_ids = distal(3, 30)
-        self.pad_ids = distal(8, 108)
+        self.thumb_ids = distal(3, 32)
+        self.pad_ids = distal(8, 112)
         closed, *_ = self.local(0, 1)
         index, thumb = closed[self.pad_ids], closed[self.thumb_ids]
         distances = np.linalg.norm(index[:, None, :] - thumb, axis=2)
@@ -270,23 +323,53 @@ class Hand:
             )[:, None]
 
         self.skin_tone = (
-            np.array([247.0, 212.0, 198.0])
-            + tint([4, 9, 14, 19, 24], 12) * [4, -25, -21]
+            np.array([247.0, 215.0, 201.0])
+            + tint([4, 9, 14, 19, 24], 12) * [4, -24, -20]
             + tint([2, 3, 6, 7, 8, 11, 12, 13, 16, 17, 18, 21, 22, 23], 10)
-            * [6, -16, -13]
+            * [5, -19, -15]
         )
+        # Joint folds and extensor tendons in bind space.
+        # Restrict them to the dorsal side, including during wrist turns.
+        self.skin_coords = np.zeros_like(pts)
+        for i in (6, 11, 16, 21):
+            along = self.j[i + 1] - self.j[i]
+            along /= np.linalg.norm(along)
+            cross = np.cross(along, Z)
+            q = pts - self.j[i]
+            x, y, z = q @ cross, q @ along, q[:, 2]
+            line = x - 0.09 * y * (i - 12) / 7
+            shade = np.exp(-0.5 * ((line + 3) / 2.3) ** 2) - 0.67 * np.exp(
+                -0.5 * (line / 2.3) ** 2
+            )
+            self.skin_tone -= (
+                shade * smooth((z - 4) / 6) * np.exp(-(((y + 19) / 37) ** 2))
+            )[:, None] * [4, 6, 6]
+            # Local coordinates for sub-vertex creases. The intermediate
+            # and distal joints lie at longitudinal coordinates 0 and 1.
+            q = pts - self.j[i + 1]
+            axis = self.j[i + 2] - self.j[i + 1]
+            axis_len = np.linalg.norm(axis)
+            axis /= axis_len
+            across = np.cross(axis, Z)
+            across /= np.linalg.norm(across)
+            u, w = q @ across, (q @ axis) / axis_len
+            dorsal = smooth((q @ np.cross(across, axis) - 1) / 3.5)
+            within = (abs(u) < 8.5) & (w > -0.7) & (w < 1.56)
+            self.skin_coords[within] = np.stack([u, w, dorsal], axis=1)[within]
         self.ring, self.stone = solitaire(self.j)
+        self.enamel, faces = enamel_mesh()
         self.nails = []
         for i, width, length, h in [
-            (8, 5.1, 6.8, 7.62),
-            (13, 5.3, 7.1, 7.95),
-            (18, 4.8, 6.6, 6.4),
-            (23, 4.0, 5.8, 6.19),
+            (8, 4.85, 10.6, 6.61),
+            (13, 5.05, 11.7, 7.36),
+            (18, 4.64, 10.4, 6.25),
+            (23, 3.99, 9.05, 5.89),
         ]:
             d = self.j[i + 1] - self.j[i]
             d[2] = 0.18 if i <= 13 else -0.56
-            center = self.j[i] + d / np.linalg.norm(d) * (length + 4.55) + Z * h
-            self.nails.append((i, *nail(center, d, Z, width, length)))
+            center = self.j[i] + d / np.linalg.norm(d) * (length + 5.35) + Z * h
+            verts = nail(self.enamel, center, d, Z, width, length)
+            self.nails.append((i, verts, faces))
 
         # The thumb nail faces obliquely away from the index.
         d = self.j[4] - self.j[3]
@@ -294,10 +377,11 @@ class Hand:
         x = np.cross(d, Z)
         x /= np.linalg.norm(x)
         up = np.cross(x, d) * 0.8 - 0.6 * x
-        center = self.j[3] + d * 13.1 + up * 8.3
-        self.nails.append((3, *nail(center, d, up, 5.85, 7.3)))
+        center = self.j[3] + d * 16.2 + up * 7.45
+        self.nails.append((3, nail(self.enamel, center, d, up, 5.65, 10.65), faces))
+        self.arm = None  # Most recent solve, for pose diagnostics.
 
-    def local(self, flex, grip=0.0):
+    def local(self, flex, grip=0.0, t=None, side=1):
         """Forward kinematics plus linear blend skinning of the whole hand."""
         mat = np.repeat(np.eye(3)[None], 25, axis=0)
         offset = np.zeros_like(self.j)
@@ -305,23 +389,25 @@ class Hand:
         # Interpolate the angles of the bones, never the projected silhouette.
         open_pose = np.array(
             [
-                [-8 - 17 * flex, 0, -5, -3],
-                [3, -5 - 4 * flex, -8 - 10 * flex, -2 - 5 * flex],
-                [1, -5 + 4 * flex, -12 - 17 * flex, -4 - 9 * flex],
-                [4, -1 + 5 * flex, -14 - 21 * flex, -6 - 8 * flex],
-                [4, 2 + 6 * flex, -14 - 24 * flex, -6 - 9 * flex],
+                [-12 - 14 * flex, 0, -5, -3],
+                [-3.8, -5 - 4 * flex, -8 - 10 * flex, -2 - 5 * flex],
+                [0.8, -3.25 + 4 * flex, -12 - 17 * flex, -4 - 9 * flex],
+                [7, 0.1 + 5 * flex, -14 - 21 * flex, -6 - 8 * flex],
+                [11.7, 2 + 6 * flex, -14 - 24 * flex, -6 - 9 * flex],
             ]
         )
         closed_pose = np.array(
             [
-                [-16.2, 4.5, -11.2, -20.7],
-                [-4.4, -11.8, -90.5, -58.5],
+                [-15.428, 4.694, -10.681, -20.45],
+                [-4.519, -12.316, -91.043, -58.683],
                 [0, 1, -49, -23],
                 [3, 3, -47, -23],
                 [4, 5, -44, -21],
             ]
         )
         commands = (1 - grip) * open_pose + grip * closed_pose
+        if t is not None:
+            commands += finger_curl(t, side, grip, flex)
         for i, (spread, *angles) in zip((1, 6, 11, 16, 21), commands):
             m = np.eye(3)
             for k, theta in enumerate(angles):
@@ -362,9 +448,26 @@ class Hand:
         return np.vstack([old, mid])
 
     def pose(
-        self, side, target, yaw, flex, size=0.86, *, grip=0.0, roll=0.0, pitch=-10.0
+        self,
+        side,
+        target,
+        yaw,
+        flex,
+        size=0.86,
+        *,
+        grip=0.0,
+        roll=0.0,
+        pitch=-10.0,
+        t=0.0,
     ):
-        v, mat, offset, lm = self.local(flex, grip)
+        v, mat, offset, lm = self.local(flex, grip, t, side)
+        track = take(t, side)
+        _, arm, fore, palm = track
+        # Retain a trace of the actor's wrist motion. At full opposition the
+        # crease orientation takes precedence over the neutral performance.
+        yaw += (1 - grip) * (0.29 * palm[0] + 0.19 * fore[0] + 0.13 * arm[0])
+        roll += (1 - grip) * (0.25 * fore[1] + 0.54 * palm[0])
+        pitch += (1 - grip) * (0.32 * palm[1] + 0.27 * arm[1])
         m = (
             np.diag([side, 1, 1])
             @ rot(Z, radians(yaw))
@@ -378,7 +481,7 @@ class Hand:
         pad = np.average(pad_points, axis=0, weights=weights)
         pad[2] = pad_points[:, 2].min()
         pinch = m @ self.pinch
-        contact = pad + (pinch - pad) * ease(grip, 0.57, 1.0)
+        contact = pad + (pinch - pad) * ease(grip, 0.735, 1.0)
         origin = target - size * contact
 
         def world(pts):
@@ -391,6 +494,9 @@ class Hand:
                 (world(verts), faces, surface_normals(verts, faces) @ m.T, material)
             )
 
+        bones = arm_pose(world(lm[0]), m, t, side, track)
+        articulate(v, lm[0], size, bones)
+        self.arm = bones
         add(v, self.refined, "skin")
         for i, p, f in self.nails:
             add(p @ mat[i].T + offset[i], f, "nail")
@@ -403,7 +509,9 @@ class Hand:
         target, yaw, flex = action if action is not None else gesture(t, side)
         grip, roll, pitch, turn = wrist(t, side)
         yaw += grip * (turn - yaw)
-        return self.pose(side, target, yaw, flex, grip=grip, roll=roll, pitch=pitch)
+        return self.pose(
+            side, target, yaw, flex, grip=grip, roll=roll, pitch=pitch, t=t
+        )
 
 
 def wrist(t, side):
@@ -413,7 +521,7 @@ def wrist(t, side):
             continue
         u = f.progress(t)
         grip = ease(u, 0.012, 0.36) * (1 - ease(u, 0.64, 0.98))
-        turn = (90.0, 56.309932, 56.309932, 65.0)[i]
+        turn = (68.0, 56.309932, 56.309932, 65.0)[i]
         twist = (90.0 - 180.0 * u) * (-1 if i == 3 else 1)
         # The short chin flap only rises 37 mm. Limit pronation there
         # so the outside fingers clear the cutting mat during release.
@@ -430,12 +538,13 @@ def gesture(t, side):
     s = side
     outer = (s * 450, -220, 56)
     hold = (s * 124, -1, 1.3)
-    keys = [(0, outer, 38, 0.05), (4.7, outer, 38, 0.05)]
+    start = rot(Z, radians(-45)) @ [s * 391, -85, 48]
+    keys = [(0, start, 58 - s * 45, 0.05), (4.7, start, 58 - s * 45, 0.05)]
     # Touch two opposite points and rotate the sheet together.
     if 5.95 <= t <= 7.85:
         return (
             np.array([s * 137, 0, 1.0]),
-            58 - s * 45 * (1 - ease(t, 6.45, 7.85)),
+            58 - s * page_angle(t),
             0.13,
         )
     keys += [
@@ -445,7 +554,7 @@ def gesture(t, side):
     for k, f in enumerate(FOLDS):
         a, b = f.start, f.end
         if s == f.hand:
-            before, after = [(117, 62), (49, 31), (49, 31), (37, 53)][k]
+            before, after = [(68, 62), (49, 31), (49, 31), (37, 53)][k]
 
             def touch(u, f=f, k=k, before=before, after=after):
                 # Approach from the exposed edge, then settle onto the folded packet.
@@ -488,7 +597,7 @@ def gesture(t, side):
             keys += [(b + 2.15, (s * 153, -115, 26), 43, 0.22)]
         else:
             keys += [
-                (38.3, (s * 9, -110, 1.5), 41, 0.17),
+                (38.3, (s * 12, -110, 1.5), 41, 0.17),
                 (38.95, (s * 33, -111, 1.5), 45, 0.04),
                 (40.0, outer, 40, 0.26),
                 (49.0, outer, 40, 0.26),

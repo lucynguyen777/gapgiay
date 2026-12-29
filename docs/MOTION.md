@@ -1,0 +1,36 @@
+# Motion V3 for the paper puppy
+
+## Which movements came from the film studio?
+
+A short neutral take supplies the small shoulder shifts and arm rotations that continue while the hands hold the paper. The original performer was standing still. The folds, reach, thumb opposition and finger movements were choreographed for this lesson.
+
+The source is [Motion V4 in youtube-phimtruong](https://github.com/thuexemayhanoi/youtube-phimtruong/tree/4fec9ca02da50a4843bd02fdcc305422a4d0ff35/motion_v4). The converter reads the same parent chain as [clips.py](https://github.com/thuexemayhanoi/youtube-phimtruong/blob/4fec9ca02da50a4843bd02fdcc305422a4d0ff35/motion_v4/clips.py). The desktop solver adapts the two-link reach, forearm twist and phased finger motion to two independent hands. The studio actor, clothing and textures stay out of this project.
+
+1. The [converter](../tools/import_motion.py) decodes the packed world-space quaternions and reconstructs the shoulder, elbow and wrist from their bind pivots. It subtracts the mean pose on each side. The four retained vectors are shoulder displacement and changes in the upper arm, forearm and palm vectors.
+2. A low-pass filter, downsampling and a one-second crossfade turn the eight-second excerpt into 69 looping samples at 10 Hz. The [track](../lessons/arm-motion.json) stores left then right, with XYZ in hundredths of a millimetre. X is outward on each side, Y is forward and Z is up.
+3. [Hand.pose](../src/hands.py) uses the capture to modulate the wrist orientation, fades that contribution out at full grip and anchors the pad to the paper. The thumb and index hold the moving corner between them. The remaining fingers keep moving with a small delay between joints.
+4. [The arm solver](../src/motion.py) transforms the wrist into desk coordinates and places the elbow on the intersection of two spheres. The shoulder and the direction of the elbow bend respond to the capture. The skin blends through the wrist and elbow. Up to 80% of the roll follows the forearm, fading towards the elbow.
+5. The nails and ring use rigid bone transforms. Skin creases and polish reflections use local surface coordinates. The tutorial renders at 30 fps using cubic interpolation between capture samples.
+
+## Rebuild the optional track
+
+The committed track is enough for normal use. For a reproducible conversion, check out the film studio at `4fec9ca02da50a4843bd02fdcc305422a4d0ff35` in a sibling folder, then run these commands from the project root.
+
+```sh
+python tools/import_motion.py ../youtube-phimtruong/motion_v2/actor.npz \
+  ../youtube-phimtruong/motion_v4/data/st-dung-nhin.npz --out /tmp/arm-motion.json
+cmp lessons/arm-motion.json /tmp/arm-motion.json
+```
+
+The input files are pinned by SHA-256.
+
+| File | SHA-256 |
+| --- | --- |
+| `actor.npz` | `1da8813ae81bd453f3eb84fc1e77b99c02bd98d57811fb8ac52de46c361323c4` |
+| `st-dung-nhin.npz` | `a08c1f2c9bfb78d9a74a0e1289ef31cc588926927b785eb96ef0fcf4a738323c` |
+
+## Attribution for exports
+
+Arm motion adapted from [The 100STYLE Dataset by Ian Mason](https://www.ianxmason.com/100style/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The `Neutral_ID` excerpt was trimmed and retargeted in the film studio. This project extracted, filtered, looped and blended its arm motion with an original folding sequence. The same credit is embedded in the MP4 comment. Include it in the video description when republishing, since platforms may remove metadata.
+
+See the [film studio's source notes](https://github.com/thuexemayhanoi/youtube-phimtruong/blob/4fec9ca02da50a4843bd02fdcc305422a4d0ff35/motion_v4/SOURCES.md) and [MakeHuman CC0 bind pose](https://github.com/thuexemayhanoi/youtube-phimtruong/blob/4fec9ca02da50a4843bd02fdcc305422a4d0ff35/motion_v2/README.md). The visible hands are based on the [WebXR generic hand under MIT](../WEBXR-LICENSE.md). No CMU motion samples or user photographs are included.

@@ -7,6 +7,7 @@ import numpy as np
 from PIL import Image
 
 from hands import Hand, Z, gesture
+from motion import page_angle
 from paper import FOLDS, ease, panels, rot
 
 
@@ -25,11 +26,7 @@ class Camera:
             zoom = ease(t, 13.8, 15.1)
             reveal = ease(t, 38.9, 40.35)
             self.scale = 2.58 + 1.34 * zoom + 1.34 * reveal
-            angle = (
-                45 * (1 - ease(t, 6.45, 7.85))
-                + 6 * ease(t, 43.1, 44.3)
-                - 10 * ease(t, 45.2, 46.55)
-            )
+            angle = page_angle(t) + 6 * ease(t, 43.1, 44.3) - 10 * ease(t, 45.2, 46.55)
             center, shift = -73 * zoom + 16 * reveal, 0
         self.scale *= self.ratio
         self.matrix = rot(Z, radians(angle)).T
@@ -67,7 +64,6 @@ def background(w, h):
 
 
 MATERIAL = {
-    "nail": ((234, 165, 165), 2),
     "gold": ((244, 175, 68), 3),
     "diamond": ((208, 235, 255), 4),
 }
@@ -76,7 +72,11 @@ MATERIAL = {
 class Studio:
     def __init__(self, width, camera=Camera):
         self.hand = Hand()
-        self.materials = {**MATERIAL, "skin": (self.hand.skin_tone, 1)}
+        self.materials = {
+            **MATERIAL,
+            "skin": (self.hand.skin_tone, 1),
+            "nail": (self.hand.enamel, 2),
+        }
         self.width = width
         self.camera = camera
         self.bg, self.noise = background(width, camera(0, width).height)
@@ -99,10 +99,12 @@ class Studio:
 
         def append(p, f, normals, color, mat):
             nonlocal count
-            a = np.empty((len(p), 10), np.float32)
+            a = np.zeros((len(p), 13), np.float32)
             a[:, :3] = cam.world(p)
             a[:, 3:6] = normals @ cam.matrix
             a[:, 6:9], a[:, 9] = color, mat
+            if mat == 1:
+                a[:, 10:] = self.hand.skin_coords
             faces.append(np.array(f, dtype="i4") + count)
             vertices.append(a)
             count += len(p)
