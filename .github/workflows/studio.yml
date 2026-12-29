@@ -1,0 +1,54 @@
+name: Paper puppy
+on:
+  workflow_dispatch:
+    inputs:
+      width:
+        description: Output width
+        default: '1920'
+        type: choice
+        options: ['960', '1280', '1920']
+  push:
+    branches: [main]
+    paths:
+      - 'lessons/**'
+      - 'src/**'
+      - 'tests/**'
+      - 'requirements.txt'
+      - 'Makefile'
+      - '.github/workflows/studio.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      WIDTH: ${{ inputs.width || '1920' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install CPU tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg g++ make curl
+          python -m pip install -r requirements.txt
+      - name: Test, render and verify
+        run: make all PYTHON=python WORKERS=2
+      - name: Save video, captions and QA frames
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: paper-puppy-en-${{ env.WIDTH }}
+          if-no-files-found: error
+          retention-days: 14
+          path: |
+            out/puppy.mp4
+            out/puppy.srt
+            out/checks.json
+            out/check-*.jpg

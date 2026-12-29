@@ -1,0 +1,14 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "seconds": 48.0,
+  "frames": 1440,
+  "cues": 14,
+  "integrated_lufs": -14.07,
+  "true_peak_dbtp": -1.65,
+  "max_static_s": 1.733,
+  "folds": 4
+}

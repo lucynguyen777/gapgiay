@@ -1,0 +1,22 @@
+{
+  "title": "Paper puppy",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 48,
+  "lines": [
+    [0.2, "Let's fold a floppy-eared puppy!"],
+    [3.4, "Start with a square sheet of paper."],
+    [6.1, "Turn it so one corner points up."],
+    [9.1, "Bring the top corner down to the bottom."],
+    [13.1, "Match the tips."],
+    [14.9, "Smooth the crease from the middle out."],
+    [18.7, "Fold the left corner down along the dotted line."],
+    [23.1, "Let the tip hang over the edge."],
+    [26.0, "Now fold the right ear the same way."],
+    [30.0, "Check that both ears end at the same height."],
+    [33.7, "Fold the bottom point up to make a little chin."],
+    [37.8, "Press it flat."],
+    [39.8, "Draw two eyes, a nose, and a smile."],
+    [44.1, "What will you name your puppy?"]
+  ]
+}

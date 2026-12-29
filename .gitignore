@@ -1,0 +1,7 @@
+.cache/
+out/
+__pycache__/
+*.so
+*.py[cod]
+.venv/
+.ruff_cache/
