@@ -21,7 +21,9 @@ The [portrait view](portrait.jpg) uses at most 85.05% of the width and 78.07% of
 
 ## Primary voice
 
-We compared all eleven US female Kokoro voices at 0.97× on the opening, left-ear instruction and final question. Heart keeps the direction and destination distinct with a short pause after “down”. It is the English narrator for new lessons. Removing both voice and speed from a copy of the lesson produced a byte-identical WAV and SRT. The 14 original takes total 25.728 s, with at least 0.733 s between takes.
+We compared all eleven US female Kokoro voices at 0.97× on the opening, left-ear instruction and final question. At 18.70 s, Heart keeps the direction and destination distinct with a short pause after “down”.
+
+The [narration guidelines](../AGENTS.md) use the same Heart settings as Paper puppy. Removing both `voice` and `speed` from a copy of the lesson produced a byte-identical WAV and SRT. The 14 original takes total 25.728 s, with at least 0.733 s between takes.
 
 ## What the checks measure
 
