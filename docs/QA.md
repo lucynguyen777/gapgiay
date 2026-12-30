@@ -1,50 +1,46 @@
-# Paper puppy · V4 review
+# Paper puppy V5 · CPU export review
 
-**Editorial score 9/10** against the 7/10 target. The thumb and index lift the corner while the other fingers gather at different times. The white flower and leaf designs are easiest to see in the opening of the close-up. In the wide shot they read as fine white accents. The hands remain stylized and the right hand briefly covers part of the small chin flap.
+Rebuilt [V4](https://github.com/lucynguyen777/gapgiay/commit/aeeb808f1893f6622c481596873d30c218771ee7) before editing. All 22 baseline tests passed. Its 48 s export matched the previous SHA-256 (`60ee6c183f37f00332d2476ba47c466d7c3d8cc4e2c4d288edc0227f731df889`). V5 passes those same tests and twelve added tests, including two for narrator defaults. Use `make test`, `make render` and `make verify` in that order with the activated environment.
 
-## Encoded videos
-
-| Check | Full lesson | Left-hand close-up |
-| --- | --- | --- |
-| Frame size | 1920 × 1080 | 1080 × 1350 |
-| Duration at 30 fps | 48 s | 10.8 s |
-| Decoded frames | 1,440 | 324 |
-| English narration cues with audio | 14 | 3 |
-| Video and sound | H.264 and AAC | H.264 and AAC |
-
-The [full export](puppy-checks.json) measured −14.07 LUFS integrated and −1.65 dBTP. The longest near-static interval was 1.467 s. The WAV and SRT matched V2 byte for byte. The close-up covers 14.7–25.5 s of the lesson. Its decoded audio correlated at 0.9998 with that interval in the original mix at 16 kHz.
-
-Reviewed the full video at two-second intervals, the first lift in 0.2-second steps and ten frames from the phone camera. The camera pulls back during the first lift and follows the hand down after the ear fold. Checked the projected positions of the left nails in all 324 phone frames. The lowest projected point stayed above the caption panel by 28 pixels or more.
-
-## Motion and contact
-
-All 22 tests passed locally. Run `make test` for geometry, skinning, capture, camera, enamel and caption checks. Run `make all` for the lesson and `make closeup` for the portrait camera.
-
-| Metric | V3 | V4 |
+| Decoded or projected measurement | [Wide](puppy-checks.json) | [Portrait](portrait-checks.json) |
 | --- | ---: | ---: |
-| Largest index pad error | 2.515 mm | 1.494 mm |
-| Maximum angle between forearm and hand | 39.51° | 36.59° |
-| RMS third difference of fingertip positions | 1.041 mm/frame³ | 0.194 mm/frame³ |
-| Peak third difference of fingertip positions | 5.972 mm/frame³ | 0.685 mm/frame³ |
+| H.264 / AAC, 30 fps | 1920 × 1080 | 1080 × 1920 |
+| Frames in 52 s | 1,560 | 1,560 |
+| English speech cues | 14 | 14 |
+| Integrated loudness, LUFS | −14.45 | −14.45 |
+| True peak, dBTP | −2.01 | −2.01 |
+| Longest quiet interval, seconds | 0.07 | 0.07 |
+| Minimum voice correlation | 0.9606 | 0.9606 |
+| Contact frames | 148 | 148 |
+| Maximum projected nib error, mm | 0.2681 | 0.3753 |
+| Caption box over foreground, pixels | 0 | 0 |
+| Longest near-static shot in last 3 s | 0.033 s | 0.033 s |
+| Longest hold including instructions | 2.0 s | 2.1 s |
 
-The first two measurements cover both hands at 1,060 times from 4.7 through 40 s inclusive at 30 fps. The closest mesh vertex to the desk was 1.00 mm above it. The minimum sampled distance between vertices on opposite hands was 6.70 mm. The shoulder-to-elbow and elbow-to-wrist spans stayed at 307 and 258 mm.
+The [portrait view](portrait.jpg) uses at most 85.05% of the width and 78.07% of the height for titles, captions, the projected paper and active ink. The limits are 88% and 80%. Decorative boundaries and the progress line are outside this measurement. The early camera cut keeps most of the sleeves out of frame.
 
-For the last two rows, the [lift and release test](../tests/test_motion.py) samples the five fingertip landmarks of the active hand, including four frames either side of each fold. Compare the 3D positions at the same 30 fps against [V3](https://github.com/lucynguyen777/gapgiay/commit/5fc3bb832e8867e865ef0bf84a9d25afb3fc3580). The metric uses the Euclidean length of the third finite difference of consecutive landmark positions. Pooling 1,560 values across all four folds gives an 81% decrease in root mean square jerk. This measures abrupt changes of acceleration in the model. It is separate from the editorial score.
+## Primary voice
 
-| Fold | Largest index pad error | Largest wrist travel per frame |
-| --- | ---: | ---: |
-| Triangle | 1.41 mm | 10.40 mm |
-| Left ear | 1.49 mm | 8.96 mm |
-| Right ear | 1.46 mm | 9.21 mm |
-| Chin | 1.20 mm | 9.14 mm |
+We compared all eleven US female Kokoro voices at 0.97× on the opening, left-ear instruction and final question. At 18.70 s, Heart keeps the direction and destination distinct with a short pause after “down”.
 
-At full grip the nearest thumb and index pad vertices are 1.665 mm apart, on opposite sides of the turning panel. The stone stays 18.49 mm along the left ring finger's proximal bone and 8.43 mm from its axis. Index errors measure the distance from the animated target to the nearest vertex of the index pad. The targets include an inset and a height allowance. The renderer does not model friction or guarantee collision-free contact with every layer of paper.
+The [narration guidelines](../AGENTS.md) use the same Heart settings as Paper puppy. Removing both `voice` and `speed` from a copy of the lesson produced a byte-identical WAV and SRT. The 14 original takes total 25.728 s, with at least 0.733 s between takes.
 
-## Local export identifiers
+## What the checks measure
 
-| File | SHA-256 |
+- [verify.py](../src/verify.py) decodes every frame, measures loudness on the encoded AAC, checks quiet periods below −50 dBFS in 10 ms RMS windows, and correlates each decoded cue against its cached voice take. The music drops by 9.12 dB for speech. Paper sounds have 1.2 times their prior amplitude before master processing.
+- For the last 90 frames the hold detector examines the central puppy area, excluding captions. An adjacent change of more than four grayscale levels in the 160 × 90 or 90 × 160 proxy breaks a hold. The limit is 15 frames.
+- Each projection row records the distance from the projected nib mesh to the integer raster endpoint in mm, foreground pixels inside the caption box, then the rightmost and lowest content fractions. Pen-up rows have a null distance. This measures registration in the rendered view, not pressure or physical paper deformation.
+- Inspected decoded frames from both cameras every two seconds and the problem shots around 9, 11.35, 18.7, 21, 28, 32.77, 34 and 35 s. The first V5 pass caught five overlapping caption frames at 32.63–32.77 s. Reframed that cue and re-rendered. Depth masking protects the hand from arrows and ink. The shadow filter smooths the penumbra and stops across surface discontinuities.
+
+![Decoded V4 and V5 crops at 21 and 28 seconds](v5-review.jpg)
+
+The [writing sequence](preview.jpg) contacts the paper from 40.70 to 46.86 s. Check the eye at 41.30, the nose at 44.50, the mouth at 45.80 and the withdrawal at 47.38 s. The first blink is at 48.62 s. The last two land at 50.82 and 51.16 s. See the [motion notes](MOTION.md) for the animation method and source attribution.
+
+## Local video SHA-256
+
+| Camera | Digest |
 | --- | --- |
-| `puppy.mp4` | `60ee6c183f37f00332d2476ba47c466d7c3d8cc4e2c4d288edc0227f731df889` |
-| `left-hand.mp4` | `ea72592221e1da3a2cea9248bc69be9181364d53376022a47474fd413911224b` |
+| Wide | `9439704662006af0cebd2608b70c259ccb358d3be306e85ecf080da00d8771b2` |
+| Portrait | `4994d43e6ff7b236db0561a74fca16ec0e6ea0abbe07e64c09d268a76c23d304` |
 
-Encoder builds and speech synthesis can vary between hosts. See the [motion notes](MOTION.md) for the input files and attribution.
+Encoder and synthesis builds can change export bytes across machines. The [previous motion measurements](https://github.com/lucynguyen777/gapgiay/blob/motion/hand-v4/docs/QA.md) remain available on the V4 branch.

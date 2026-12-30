@@ -6,19 +6,26 @@ from pathlib import Path
 
 import numpy as np
 
+from score import duck, score
+
 CACHE = Path(".cache")
 SR = 24000
 
 
+def narration(lesson):
+    """Use the studio's American English narrator unless a lesson specifies its own take."""
+    return {
+        "voice": lesson.get("voice", "af_heart"),
+        "speed": lesson.get("speed", 0.97),
+        "lang": "en-us",
+    }
+
+
 def takes(lesson):
+    settings = narration(lesson)
     model = None
     for i, (start, line) in enumerate(lesson["lines"]):
-        params = {
-            "text": line,
-            "voice": lesson["voice"],
-            "speed": lesson["speed"],
-            "lang": "en-us",
-        }
+        params = {"text": line, **settings}
         key = hashlib.sha256(json.dumps(params).encode()).hexdigest()[:20]
         audio = CACHE / (key + ".npy")
         if not audio.exists():
@@ -69,6 +76,7 @@ def soundtrack(lesson, out):
     import subprocess
     import wave
 
+    from drawing import STROKES
     from paper import FOLDS
 
     track = np.zeros(round(SR * lesson["duration"]), dtype=float)
@@ -84,6 +92,8 @@ def soundtrack(lesson, out):
         pos = round(start * SR)
         track[pos : pos + len(audio)] += audio * (0.115 / np.std(audio))
     (out / "puppy.srt").write_text("".join(srt), encoding="utf-8")
+    speech = track
+    track = np.zeros_like(speech)
     rng = np.random.default_rng(257)
     for f in FOLDS:
         rustle(track, f.start, f.end - f.start, 0.026, rng, 21)
@@ -96,8 +106,13 @@ def soundtrack(lesson, out):
         (38.3, 38.91),
     ]:
         rustle(track, a, b - a, 0.034, rng, 13)
-    for a in (40, 40.38, 40.95, 41.68, 42.08):
-        rustle(track, a, 0.24, 0.015, rng)
+    for stroke in STROKES:
+        rustle(track, stroke.start, stroke.end - stroke.start, 0.011, rng)
+    track *= 1.20
+    bed = score(lesson["duration"], SR) * duck(recordings, len(track), SR)
+    track += speech + bed
+    # Round off the very short peaks before the final true-peak check.
+    track = 0.35 * np.tanh(track / 0.35)
     wav = out / "mix.wav"
     with wave.open(str(wav), "wb") as w:
         w.setparams((1, 2, SR, 0, "NONE", "NONE"))
@@ -106,7 +121,7 @@ def soundtrack(lesson, out):
         )
     # Two-pass EBU R128 normalization.
     base = ["ffmpeg", "-y", "-hide_banner", "-i", str(wav)]
-    filt = "loudnorm=I=-14:TP=-1.8:LRA=9"
+    filt = "loudnorm=I=-14:TP=-2.0:LRA=9"
     log = subprocess.run(
         base + ["-af", filt + ":print_format=json", "-f", "null", "-"],
         capture_output=True,
@@ -114,13 +129,10 @@ def soundtrack(lesson, out):
         check=True,
     ).stderr
     data = json.loads(log[log.rindex("{") : log.rindex("}") + 1])
-    for x in ["i", "tp", "lra", "thresh"]:
-        filt += f":measured_{x}={data['input_' + x]}"
-    filt += ":offset=" + data["target_offset"] + ":linear=true"
-    # Short peaks in speech can force dynamic mode. Make up the remaining
-    # loudness with short look-ahead limiting, then check the encoded stream.
-    gain = min(3.2, max(0, 2 * (-14 - float(data["output_i"]))))
-    filt += f",aresample=48000,volume={gain:.2f}dB,alimiter=limit=0.75:level=false:latency=true:attack=5:release=35"
+    # Constant gain preserves the sidechain envelope. Limit only the
+    # short speech transients, leaving margin for AAC reconstruction.
+    gain = -13.30 - float(data["input_i"])
+    filt = f"aresample=48000,volume={gain:.2f}dB,alimiter=limit=0.70:level=false:latency=true:attack=5:release=35"
     subprocess.run(
         base
         + ["-loglevel", "error", "-af", filt, "-ar", "48000", str(out / "english.wav")],

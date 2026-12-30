@@ -403,7 +403,7 @@ class Hand:
         self.nails.append((3, nail(self.enamel, center, d, up, 5.65, 10.65), faces))
         self.arm = None  # Most recent solve, for pose diagnostics.
 
-    def local(self, flex, grip=0.0, t=None, side=1):
+    def local(self, flex, grip=0.0, t=None, side=1, writing=False):
         """Joint chains and volume-corrected skinning, sampled at any time."""
         mat = np.repeat(np.eye(3)[None], 25, axis=0)
         offset = np.zeros_like(self.j)
@@ -449,7 +449,10 @@ class Hand:
         )
         drive = finger_drives(grip)
         commands = (1 - drive) * open_pose + drive * closed_pose
-        if t is not None:
+        if writing:
+            # Fold the trailing digits under the palm to clear the writing point.
+            commands[2:] = [[-2, -28, -82, -40], [4, -32, -86, -43], [9, -38, -88, -38]]
+        elif t is not None:
             commands += finger_curl(t, side, grip, flex)
         for i, (spread, *angles) in zip((1, 6, 11, 16, 21), commands):
             m = np.eye(3)
@@ -510,8 +513,11 @@ class Hand:
         roll=0.0,
         pitch=-10.0,
         t=0.0,
+        writing=None,
     ):
-        v, mat, offset, lm = self.local(flex, grip, t, side)
+        v, mat, offset, lm = self.local(
+            flex, grip, None if writing is not None else t, side, writing is not None
+        )
         track = take(t, side)
         _, arm, fore, palm = track
         # Retain a trace of the actor's wrist motion. At full opposition the
@@ -535,6 +541,9 @@ class Hand:
         # over the corner. This also keeps the release continuous at the apex.
         pinch = m @ (v[self.contact_vertex] + grip * self.half_gap)
         contact = pad + (pinch - pad) * settle(grip, 0.08, 0.86)
+        if writing is not None:
+            m = writing
+            contact = m @ np.array([-26.08, 65.98, -1.19])
         origin = target - size * contact
 
         def world(pts):
@@ -657,7 +666,6 @@ def gesture(t, side):
                 (38.3, (s * 12, -110, 1.5), 41, 0.17),
                 (38.95, (s * 33, -111, 1.5), 45, 0.04),
                 (40.0, outer, 40, 0.26),
-                (49.0, outer, 40, 0.26),
             ]
     for i, (a, p, yaw, flex) in enumerate(keys[1:], 1):
         if t <= a:

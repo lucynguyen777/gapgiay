@@ -7,7 +7,7 @@ from pathlib import Path
 
 from PIL import ImageDraw
 
-from graphics import CREAM, font, guide
+from graphics import CREAM, font, on_paper
 from motion import MOTION_CREDIT
 from paper import ease
 from scene import Camera, Studio
@@ -53,9 +53,8 @@ def shot_cues(cues):
 
 def detail(studio, t, cues):
     cam, img = studio.frame(t)
+    on_paper(img, cam, marks=t >= 18.4)
     draw = ImageDraw.Draw(img, "RGBA")
-    if t >= 18.4:
-        guide(draw, cam, t)
     for start, end, line in shot_cues(cues):
         if start <= t < end:
             letters = font(48)

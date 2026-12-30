@@ -144,9 +144,13 @@ def solve_arm(wrist, hand, track):
     return Arm(shoulder, elbow, wrist, basis, hand, twist)
 
 
+def desk_frame(t, side):
+    """Undo paper rotation and reflection for the arm and clothing."""
+    return np.diag([side, 1, 1]) @ rot(Z, radians(page_angle(t)))
+
+
 def arm_pose(wrist, hand, t, side, track):
-    # Undo the paper rotation and left-hand reflection while solving IK.
-    desk = np.diag([side, 1, 1]) @ rot(Z, radians(page_angle(t)))
+    desk = desk_frame(t, side)
     return solve_arm(desk @ wrist, desk @ hand, track)
 
 
