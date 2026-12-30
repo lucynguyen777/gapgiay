@@ -37,6 +37,8 @@ Run `make closeup` with the same environment as the full lesson. The [second cam
 
 ## Next lessons
 
+[Download the Excel production tracker](docs/matrix/GapGiay-Matrix-100-TaiSan.xlsx?raw=true) to review all 100 topics, track assets for each lesson and see which resources can be reused.
+
 Browse the [20 timed English scripts](docs/scripts/README.md) with Vietnamese staging notes, JSON and SRT files. These are production plans for the first two batches in the [topic matrix](docs/matrix/GapGiay-vidIQ-100-50.csv).
 
 ## English narration
