@@ -12,15 +12,20 @@ CACHE = Path(".cache")
 SR = 24000
 
 
+def narration(lesson):
+    """Use the studio's American English narrator unless a lesson specifies its own take."""
+    return {
+        "voice": lesson.get("voice", "af_heart"),
+        "speed": lesson.get("speed", 0.97),
+        "lang": "en-us",
+    }
+
+
 def takes(lesson):
+    settings = narration(lesson)
     model = None
     for i, (start, line) in enumerate(lesson["lines"]):
-        params = {
-            "text": line,
-            "voice": lesson["voice"],
-            "speed": lesson["speed"],
-            "lang": "en-us",
-        }
+        params = {"text": line, **settings}
         key = hashlib.sha256(json.dumps(params).encode()).hexdigest()[:20]
         audio = CACHE / (key + ".npy")
         if not audio.exists():

@@ -37,6 +37,8 @@ Run `make closeup` with the same environment as the full lesson. The [second cam
 
 ## Change the lesson
 
+**Heart** (`af_heart`) is the primary narrator for English folding lessons. New scripts can omit `voice` and `speed` to use this American female voice at 0.97×. Paper puppy pins the same settings explicitly so its timing stays reproducible.
+
 - [puppy.json](lessons/puppy.json) controls the English script, voice, rate and cue times. Audio is cached by text and voice settings. Overlapping takes stop the build.
 - [paper.py](src/paper.py) defines the crease axes, tips, order and timing in millimetres. A corner rotates in 3D around the fold line. Two-layer packets travel together. Run `python src/paper.py > lessons/puppy.fold` after editing the pattern.
 - [motion.py](src/motion.py) samples the actor track and solves the shoulder, elbow and wrist chain. The conversion steps are in the [motion notes](docs/MOTION.md).

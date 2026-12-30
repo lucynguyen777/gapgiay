@@ -1,6 +1,6 @@
 # Paper puppy V5 · CPU export review
 
-Rebuilt [V4](https://github.com/lucynguyen777/gapgiay/commit/aeeb808f1893f6622c481596873d30c218771ee7) before editing. All 22 baseline tests passed. Its 48 s export matched the previous SHA-256 (`60ee6c183f37f00332d2476ba47c466d7c3d8cc4e2c4d288edc0227f731df889`). V5 passes those same tests and ten added tests. Use `make test`, `make render` and `make verify` in that order with the activated environment.
+Rebuilt [V4](https://github.com/lucynguyen777/gapgiay/commit/aeeb808f1893f6622c481596873d30c218771ee7) before editing. All 22 baseline tests passed. Its 48 s export matched the previous SHA-256 (`60ee6c183f37f00332d2476ba47c466d7c3d8cc4e2c4d288edc0227f731df889`). V5 passes those same tests and twelve added tests, including two for narrator defaults. Use `make test`, `make render` and `make verify` in that order with the activated environment.
 
 | Decoded or projected measurement | [Wide](puppy-checks.json) | [Portrait](portrait-checks.json) |
 | --- | ---: | ---: |
@@ -18,6 +18,10 @@ Rebuilt [V4](https://github.com/lucynguyen777/gapgiay/commit/aeeb808f1893f6622c4
 | Longest hold including instructions | 2.0 s | 2.1 s |
 
 The [portrait view](portrait.jpg) uses at most 85.05% of the width and 78.07% of the height for titles, captions, the projected paper and active ink. The limits are 88% and 80%. Decorative boundaries and the progress line are outside this measurement. The early camera cut keeps most of the sleeves out of frame.
+
+## Primary voice
+
+We compared all eleven US female Kokoro voices at 0.97× on the opening, left-ear instruction and final question. Heart keeps the direction and destination distinct with a short pause after “down”. It is the English narrator for new lessons. Removing both voice and speed from a copy of the lesson produced a byte-identical WAV and SRT. The 14 original takes total 25.728 s, with at least 0.733 s between takes.
 
 ## What the checks measure
 

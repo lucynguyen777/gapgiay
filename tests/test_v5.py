@@ -15,11 +15,21 @@ from render import measure
 from scene import Camera, Portrait, Studio
 from score import duck, score
 from verify import check_tail, levels, projection, silence
+from voice import narration
 
 LESSON = json.loads(Path("lessons/puppy.json").read_text())
 
 
 class Sound(unittest.TestCase):
+    def test_default_narrator_matches_paper_puppy(self):
+        default = {"voice": "af_heart", "speed": 0.97, "lang": "en-us"}
+        self.assertEqual(narration({}), default)
+        self.assertEqual(narration(LESSON), default)
+
+    def test_explicit_narrator_settings_are_preserved(self):
+        settings = {"voice": "af_sarah", "speed": 1.02}
+        self.assertEqual(narration(settings), {**settings, "lang": "en-us"})
+
     def test_synthesis_and_speech_envelope(self):
         rate = 24000
         music = score(LESSON["duration"], rate)

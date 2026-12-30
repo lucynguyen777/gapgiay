@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from paper import FOLDS
-from voice import SR, stamp, takes
+from voice import SR, narration, stamp, takes
 
 
 def require(condition, label):
@@ -79,7 +79,7 @@ def verify(root, tall=False):
 
     lesson = json.loads(Path("lessons/puppy.json").read_text())
     require(
-        lesson["duration"] <= 54 and lesson["voice"] == "af_heart",
+        lesson["duration"] <= 54 and narration(lesson)["voice"] == "af_heart",
         "Lesson duration or voice",
     )
     credit = (root / "description.txt").read_text()
