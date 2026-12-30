@@ -1,0 +1,373 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 8.5451,
+   "stop": 11.9399,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold left to right, then open it flat."
+  },
+  {
+   "cue": 4,
+   "start": 13.42,
+   "stop": 14.76,
+   "op": "valley",
+   "dash": [
+    [
+     23.292,
+     26.584
+    ],
+    [
+     36.708,
+     53.416
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     33.130495168499706,
+     46.26099033699941
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Bring the two lower edges to the center line."
+  },
+  {
+   "cue": 4,
+   "start": 14.76,
+   "stop": 16.1,
+   "op": "valley",
+   "dash": [
+    [
+     63.292,
+     53.416
+    ],
+    [
+     76.708,
+     26.584
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     73.1304951684997,
+     33.73900966300059
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Bring the two lower edges to the center line."
+  },
+  {
+   "cue": 5,
+   "start": 17.4259,
+   "stop": 20.1281,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn the kite over, narrow point down."
+  },
+  {
+   "cue": 6,
+   "start": 21.417,
+   "stop": 22.69,
+   "op": "valley",
+   "dash": [
+    [
+     29.393,
+     39.393
+    ],
+    [
+     50.607,
+     60.607
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     60.0
+    ],
+    [
+     44.94974746830583,
+     54.94974746830583
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold the lower edges to the middle again."
+  },
+  {
+   "cue": 6,
+   "start": 22.69,
+   "stop": 23.963,
+   "op": "valley",
+   "dash": [
+    [
+     49.393,
+     60.607
+    ],
+    [
+     70.607,
+     39.393
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     60.0
+    ],
+    [
+     64.94974746830583,
+     45.05025253169417
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold the lower edges to the middle again."
+  },
+  {
+   "cue": 7,
+   "start": 25.2231,
+   "stop": 27.7919,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Bring the narrow tip up to the top point."
+  },
+  {
+   "cue": 8,
+   "start": 29.1169,
+   "stop": 31.9081,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     20.0
+    ],
+    [
+     35.0,
+     20.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     20.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Bend just the very tip back down for the head."
+  },
+  {
+   "cue": 9,
+   "start": 33.3551,
+   "stop": 36.415,
+   "op": "mountain",
+   "dash": [
+    [
+     45.0,
+     35.0
+    ],
+    [
+     45.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     45.0,
+     57.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the whole shape in half backward along the center."
+  },
+  {
+   "cue": 10,
+   "start": 37.874,
+   "stop": 40.755,
+   "op": "reverse",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     50.05025253169417,
+     19.94974746830583
+    ],
+    [
+     60.0,
+     20.0
+    ]
+   ],
+   "caption": "Hold the body and gently pull the neck forward."
+  },
+  {
+   "cue": 11,
+   "start": 42.0601,
+   "stop": 44.517,
+   "op": "press",
+   "dash": null,
+   "arrow": [
+    [
+     40.0,
+     70.0
+    ],
+    [
+     45.0,
+     77.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Pinch the base when you like the angle."
+  },
+  {
+   "cue": 12,
+   "start": 45.7749,
+   "stop": 48.41,
+   "op": "reverse",
+   "dash": null,
+   "arrow": [
+    [
+     60.0,
+     20.0
+    ],
+    [
+     60.05025253169417,
+     29.94974746830583
+    ],
+    [
+     70.0,
+     30.0
+    ]
+   ],
+   "caption": "Lift the beak away from the neck and press."
+  },
+  {
+   "cue": 13,
+   "start": 49.7799,
+   "stop": 52.6831,
+   "op": "curve",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     60.0
+    ],
+    [
+     61.64078308635359,
+     47.21359436211787
+    ],
+    [
+     60.0,
+     30.0
+    ]
+   ],
+   "caption": "Give the neck a gentle curve with your fingertips."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 57
+}

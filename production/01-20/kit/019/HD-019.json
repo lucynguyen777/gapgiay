@@ -1,0 +1,683 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 7.71,
+   "stop": 9.2175,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     39.393
+    ],
+    [
+     39.393,
+     60.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     54.94974746830583
+    ],
+    [
+     90.0,
+     90.0
+    ]
+   ],
+   "caption": "Crease the first square along both diagonals."
+  },
+  {
+   "cue": 3,
+   "start": 9.2175,
+   "stop": 10.725,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     60.607
+    ],
+    [
+     39.393,
+     39.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     45.05025253169417
+    ],
+    [
+     10.0,
+     90.0
+    ]
+   ],
+   "caption": "Crease the first square along both diagonals."
+  },
+  {
+   "cue": 4,
+   "start": 12.0781,
+   "stop": 14.602,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     57.0,
+     45.0
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Open it and find the center."
+  },
+  {
+   "cue": 5,
+   "start": 15.887,
+   "stop": 16.557,
+   "op": "valley",
+   "dash": [
+    [
+     40.607,
+     19.393
+    ],
+    [
+     19.393,
+     40.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     25.05025253169417,
+     34.94974746830583
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring all four corners to that spot."
+  },
+  {
+   "cue": 5,
+   "start": 16.557,
+   "stop": 17.227,
+   "op": "valley",
+   "dash": [
+    [
+     80.607,
+     40.607
+    ],
+    [
+     59.393,
+     19.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     10.0
+    ],
+    [
+     65.05025253169417,
+     25.05025253169417
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring all four corners to that spot."
+  },
+  {
+   "cue": 5,
+   "start": 17.227,
+   "stop": 17.897,
+   "op": "valley",
+   "dash": [
+    [
+     19.393,
+     59.393
+    ],
+    [
+     40.607,
+     80.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     90.0
+    ],
+    [
+     34.94974746830583,
+     74.94974746830583
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring all four corners to that spot."
+  },
+  {
+   "cue": 5,
+   "start": 17.897,
+   "stop": 18.567,
+   "op": "valley",
+   "dash": [
+    [
+     59.393,
+     80.607
+    ],
+    [
+     80.607,
+     59.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     90.0
+    ],
+    [
+     74.94974746830583,
+     65.05025253169417
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring all four corners to that spot."
+  },
+  {
+   "cue": 6,
+   "start": 20.031,
+   "stop": 20.835,
+   "op": "valley",
+   "dash": [
+    [
+     21.0,
+     47.0
+    ],
+    [
+     39.0,
+     23.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     34.2,
+     29.4
+    ],
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "caption": "Now fold each little tip back out past its edge."
+  },
+  {
+   "cue": 6,
+   "start": 20.835,
+   "stop": 21.639,
+   "op": "valley",
+   "dash": [
+    [
+     61.0,
+     23.0
+    ],
+    [
+     79.0,
+     47.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     74.2,
+     40.6
+    ],
+    [
+     90.0,
+     20.0
+    ]
+   ],
+   "caption": "Now fold each little tip back out past its edge."
+  },
+  {
+   "cue": 6,
+   "start": 21.639,
+   "stop": 22.443,
+   "op": "valley",
+   "dash": [
+    [
+     39.0,
+     77.0
+    ],
+    [
+     21.0,
+     53.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     25.8,
+     59.4
+    ],
+    [
+     10.0,
+     80.0
+    ]
+   ],
+   "caption": "Now fold each little tip back out past its edge."
+  },
+  {
+   "cue": 6,
+   "start": 22.443,
+   "stop": 23.247,
+   "op": "valley",
+   "dash": [
+    [
+     79.0,
+     53.0
+    ],
+    [
+     61.0,
+     77.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     65.8,
+     70.6
+    ],
+    [
+     90.0,
+     80.0
+    ]
+   ],
+   "caption": "Now fold each little tip back out past its edge."
+  },
+  {
+   "cue": 8,
+   "start": 28.8911,
+   "stop": 32.0849,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Press the four points flat and turn the star over."
+  },
+  {
+   "cue": 9,
+   "start": 34.1441,
+   "stop": 34.7694,
+   "op": "valley",
+   "dash": [
+    [
+     40.607,
+     19.393
+    ],
+    [
+     19.393,
+     40.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     25.05025253169417,
+     34.94974746830583
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 9,
+   "start": 34.7694,
+   "stop": 35.3948,
+   "op": "valley",
+   "dash": [
+    [
+     80.607,
+     40.607
+    ],
+    [
+     59.393,
+     19.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     10.0
+    ],
+    [
+     65.05025253169417,
+     25.05025253169417
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 9,
+   "start": 35.3948,
+   "stop": 36.0201,
+   "op": "valley",
+   "dash": [
+    [
+     19.393,
+     59.393
+    ],
+    [
+     40.607,
+     80.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     90.0
+    ],
+    [
+     34.94974746830583,
+     74.94974746830583
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 9,
+   "start": 36.0201,
+   "stop": 36.6455,
+   "op": "valley",
+   "dash": [
+    [
+     59.393,
+     80.607
+    ],
+    [
+     80.607,
+     59.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     90.0
+    ],
+    [
+     74.94974746830583,
+     65.05025253169417
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 9,
+   "start": 36.6455,
+   "stop": 37.2709,
+   "op": "valley",
+   "dash": [
+    [
+     21.0,
+     47.0
+    ],
+    [
+     39.0,
+     23.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     34.2,
+     29.4
+    ],
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 9,
+   "start": 37.2709,
+   "stop": 37.8962,
+   "op": "valley",
+   "dash": [
+    [
+     61.0,
+     23.0
+    ],
+    [
+     79.0,
+     47.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     74.2,
+     40.6
+    ],
+    [
+     90.0,
+     20.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 9,
+   "start": 37.8962,
+   "stop": 38.5216,
+   "op": "valley",
+   "dash": [
+    [
+     39.0,
+     77.0
+    ],
+    [
+     21.0,
+     53.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     25.8,
+     59.4
+    ],
+    [
+     10.0,
+     80.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 9,
+   "start": 38.5216,
+   "stop": 39.147,
+   "op": "valley",
+   "dash": [
+    [
+     79.0,
+     53.0
+    ],
+    [
+     61.0,
+     77.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     65.8,
+     70.6
+    ],
+    [
+     90.0,
+     80.0
+    ]
+   ],
+   "caption": "Repeat those folds with the second square."
+  },
+  {
+   "cue": 10,
+   "start": 40.7949,
+   "stop": 42.76,
+   "op": "assemble",
+   "dash": null,
+   "arrow": [
+    [
+     30.0,
+     50.0
+    ],
+    [
+     40.0,
+     57.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Lay one star on your card."
+  },
+  {
+   "cue": 11,
+   "start": 43.8061,
+   "stop": 46.062,
+   "op": "assemble",
+   "dash": null,
+   "arrow": [
+    [
+     70.0,
+     50.0
+    ],
+    [
+     60.0,
+     43.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Place the second star right on top."
+  },
+  {
+   "cue": 12,
+   "start": 47.4249,
+   "stop": 50.6181,
+   "op": "turn",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     56.869504831500294,
+     21.260990336999413
+    ],
+    [
+     70.0,
+     20.0
+    ]
+   ],
+   "caption": "Turn it until each tip sits between two others."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 58
+}

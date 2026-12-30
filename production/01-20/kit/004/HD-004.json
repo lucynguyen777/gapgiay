@@ -1,0 +1,192 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 8.4719,
+   "stop": 10.973,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold the top corner down to meet the bottom."
+  },
+  {
+   "cue": 4,
+   "start": 12.307,
+   "stop": 15.188,
+   "op": "valley",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring the two side corners together."
+  },
+  {
+   "cue": 5,
+   "start": 16.6851,
+   "stop": 19.8569,
+   "op": "valley",
+   "dash": [
+    [
+     50.0,
+     65.0
+    ],
+    [
+     50.0,
+     35.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     10.0,
+     50.0
+    ]
+   ],
+   "caption": "Pinch the middle, then open that last fold."
+  },
+  {
+   "cue": 7,
+   "start": 24.5141,
+   "stop": 27.1719,
+   "op": "valley",
+   "dash": [
+    [
+     -5.0,
+     30.0
+    ],
+    [
+     25.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     17.0,
+     30.0
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold the left corner up from the bottom point."
+  },
+  {
+   "cue": 9,
+   "start": 31.4151,
+   "stop": 33.5819,
+   "op": "valley",
+   "dash": [
+    [
+     75.0,
+     30.0
+    ],
+    [
+     105.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     97.0,
+     30.0
+    ],
+    [
+     90.0,
+     10.0
+    ]
+   ],
+   "caption": "Bring the right corner up to match."
+  },
+  {
+   "cue": 10,
+   "start": 34.7089,
+   "stop": 37.0981,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over. There's the long face."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 53
+}

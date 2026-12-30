@@ -1,0 +1,435 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 8.0511,
+   "stop": 10.3519,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold the bottom edge up to the top."
+  },
+  {
+   "cue": 5,
+   "start": 15.0931,
+   "stop": 18.6669,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the strip in half sideways, then open that fold."
+  },
+  {
+   "cue": 6,
+   "start": 20.3609,
+   "stop": 23.6881,
+   "op": "valley",
+   "dash": [
+    [
+     19.393,
+     39.393
+    ],
+    [
+     40.607,
+     60.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     70.0
+    ],
+    [
+     34.94974746830583,
+     54.94974746830583
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Lift the left half so its folded edge follows the center line."
+  },
+  {
+   "cue": 7,
+   "start": 24.991,
+   "stop": 27.068,
+   "op": "valley",
+   "dash": [
+    [
+     59.393,
+     60.607
+    ],
+    [
+     80.607,
+     39.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     70.0
+    ],
+    [
+     74.94974746830583,
+     45.05025253169417
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Bring the right half up beside it."
+  },
+  {
+   "cue": 8,
+   "start": 28.199,
+   "stop": 30.678,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over with the point facing down."
+  },
+  {
+   "cue": 9,
+   "start": 32.1391,
+   "stop": 33.8255,
+   "op": "valley",
+   "dash": [
+    [
+     45.0,
+     30.0
+    ],
+    [
+     15.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     20.0
+    ],
+    [
+     23.0,
+     30.0
+    ],
+    [
+     30.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold both top ends down about a third of the way."
+  },
+  {
+   "cue": 9,
+   "start": 33.8255,
+   "stop": 35.5119,
+   "op": "valley",
+   "dash": [
+    [
+     85.0,
+     30.0
+    ],
+    [
+     55.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     20.0
+    ],
+    [
+     63.0,
+     30.0
+    ],
+    [
+     70.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold both top ends down about a third of the way."
+  },
+  {
+   "cue": 10,
+   "start": 37.167,
+   "stop": 38.0045,
+   "op": "valley",
+   "dash": [
+    [
+     35.607,
+     24.393
+    ],
+    [
+     14.393,
+     45.607
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     30.0
+    ],
+    [
+     20.05025253169417,
+     39.94974746830583
+    ],
+    [
+     30.0,
+     40.0
+    ]
+   ],
+   "caption": "Bend in the four tiny corners to round the top."
+  },
+  {
+   "cue": 10,
+   "start": 38.0045,
+   "stop": 38.842,
+   "op": "valley",
+   "dash": [
+    [
+     45.607,
+     45.607
+    ],
+    [
+     24.393,
+     24.393
+    ]
+   ],
+   "arrow": [
+    [
+     40.0,
+     30.0
+    ],
+    [
+     30.05025253169417,
+     30.05025253169417
+    ],
+    [
+     30.0,
+     40.0
+    ]
+   ],
+   "caption": "Bend in the four tiny corners to round the top."
+  },
+  {
+   "cue": 10,
+   "start": 38.842,
+   "stop": 39.6795,
+   "op": "valley",
+   "dash": [
+    [
+     75.607,
+     24.393
+    ],
+    [
+     54.393,
+     45.607
+    ]
+   ],
+   "arrow": [
+    [
+     60.0,
+     30.0
+    ],
+    [
+     60.05025253169417,
+     39.94974746830583
+    ],
+    [
+     70.0,
+     40.0
+    ]
+   ],
+   "caption": "Bend in the four tiny corners to round the top."
+  },
+  {
+   "cue": 10,
+   "start": 39.6795,
+   "stop": 40.517,
+   "op": "valley",
+   "dash": [
+    [
+     85.607,
+     45.607
+    ],
+    [
+     64.393,
+     24.393
+    ]
+   ],
+   "arrow": [
+    [
+     80.0,
+     30.0
+    ],
+    [
+     70.05025253169417,
+     30.05025253169417
+    ],
+    [
+     70.0,
+     40.0
+    ]
+   ],
+   "caption": "Bend in the four tiny corners to round the top."
+  },
+  {
+   "cue": 11,
+   "start": 41.789,
+   "stop": 43.732,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     80.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip the heart back over."
+  },
+  {
+   "cue": 12,
+   "start": 44.995,
+   "stop": 48.077,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     60.0
+    ],
+    [
+     43.0,
+     70.0
+    ],
+    [
+     50.0,
+     80.0
+    ]
+   ],
+   "caption": "Find the pocket on the back and ease it open."
+  },
+  {
+   "cue": 13,
+   "start": 49.4029,
+   "stop": 51.77,
+   "op": "page",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     65.0
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Slip the top of a page between them."
+  },
+  {
+   "cue": 14,
+   "start": 52.966,
+   "stop": 55.445,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Close the book. Can you still see the heart?"
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 56
+}

@@ -1,0 +1,369 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 8.1501,
+   "stop": 10.942,
+   "op": "crease-return",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold the top point down, then unfold."
+  },
+  {
+   "cue": 4,
+   "start": 12.4969,
+   "stop": 15.9581,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring the left point to the right and open again."
+  },
+  {
+   "cue": 6,
+   "start": 21.166,
+   "stop": 23.645,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     30.0
+    ],
+    [
+     35.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     30.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the top tip down to that spot."
+  },
+  {
+   "cue": 7,
+   "start": 25.0221,
+   "stop": 28.0819,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     60.0
+    ],
+    [
+     65.0,
+     60.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     60.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Bring the bottom tip all the way to the new top edge."
+  },
+  {
+   "cue": 8,
+   "start": 29.5829,
+   "stop": 32.62,
+   "op": "valley",
+   "dash": [
+    [
+     57.519,
+     48.321
+    ],
+    [
+     82.481,
+     31.679
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     70.0
+    ],
+    [
+     75.8243520603649,
+     36.1170986264234
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Lift the right half of the bottom edge to the center line."
+  },
+  {
+   "cue": 9,
+   "start": 33.8639,
+   "stop": 35.9631,
+   "op": "valley",
+   "dash": [
+    [
+     17.519,
+     31.679
+    ],
+    [
+     42.481,
+     48.321
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     70.0
+    ],
+    [
+     35.82435206036491,
+     43.8829013735766
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Do the same on the left."
+  },
+  {
+   "cue": 10,
+   "start": 37.1471,
+   "stop": 39.8049,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over, keeping the point down."
+  },
+  {
+   "cue": 11,
+   "start": 41.2401,
+   "stop": 42.8035,
+   "op": "valley",
+   "dash": [
+    [
+     45.0,
+     30.0
+    ],
+    [
+     15.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     20.0
+    ],
+    [
+     23.0,
+     30.0
+    ],
+    [
+     30.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold both top tips down a little."
+  },
+  {
+   "cue": 11,
+   "start": 42.8035,
+   "stop": 44.367,
+   "op": "valley",
+   "dash": [
+    [
+     85.0,
+     30.0
+    ],
+    [
+     55.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     20.0
+    ],
+    [
+     63.0,
+     30.0
+    ],
+    [
+     70.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold both top tips down a little."
+  },
+  {
+   "cue": 12,
+   "start": 46.003,
+   "stop": 47.745,
+   "op": "valley",
+   "dash": [
+    [
+     20.0,
+     35.0
+    ],
+    [
+     20.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     20.0,
+     57.0
+    ],
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "caption": "Tuck the side points in to soften the corners."
+  },
+  {
+   "cue": 12,
+   "start": 47.745,
+   "stop": 49.487,
+   "op": "valley",
+   "dash": [
+    [
+     80.0,
+     65.0
+    ],
+    [
+     80.0,
+     35.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     80.0,
+     43.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Tuck the side points in to soften the corners."
+  },
+  {
+   "cue": 13,
+   "start": 50.9389,
+   "stop": 53.44,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     80.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip it back. Who gets your heart?"
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 54
+}

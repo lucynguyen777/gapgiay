@@ -1,0 +1,267 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 7.9311,
+   "stop": 10.9019,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the left point to the right, then unfold."
+  },
+  {
+   "cue": 4,
+   "start": 12.377,
+   "stop": 13.8845,
+   "op": "valley",
+   "dash": [
+    [
+     23.292,
+     26.584
+    ],
+    [
+     36.708,
+     53.416
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     33.130495168499706,
+     46.26099033699941
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Fold the bottom edges to the center to make a kite."
+  },
+  {
+   "cue": 4,
+   "start": 13.8845,
+   "stop": 15.392,
+   "op": "valley",
+   "dash": [
+    [
+     63.292,
+     53.416
+    ],
+    [
+     76.708,
+     26.584
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     73.1304951684997,
+     33.73900966300059
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Fold the bottom edges to the center to make a kite."
+  },
+  {
+   "cue": 5,
+   "start": 16.7749,
+   "stop": 19.41,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Bring the narrow bottom tip up to the top."
+  },
+  {
+   "cue": 6,
+   "start": 20.738,
+   "stop": 23.485,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     20.0
+    ],
+    [
+     35.0,
+     20.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     20.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Fold the top quarter of that flap back down."
+  },
+  {
+   "cue": 7,
+   "start": 24.8619,
+   "stop": 27.698,
+   "op": "mountain",
+   "dash": [
+    [
+     45.0,
+     35.0
+    ],
+    [
+     45.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     45.0,
+     57.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the whole duck in half with the flap outside."
+  },
+  {
+   "cue": 8,
+   "start": 29.107,
+   "stop": 31.988,
+   "op": "reverse",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     48.73900966300059,
+     23.130495168499706
+    ],
+    [
+     60.0,
+     30.0
+    ]
+   ],
+   "caption": "Hold the body and pull the short neck out a little."
+  },
+  {
+   "cue": 9,
+   "start": 33.2931,
+   "stop": 35.7499,
+   "op": "press",
+   "dash": null,
+   "arrow": [
+    [
+     40.0,
+     70.0
+    ],
+    [
+     45.0,
+     77.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Pinch the neck where it meets the body."
+  },
+  {
+   "cue": 10,
+   "start": 37.0501,
+   "stop": 39.8419,
+   "op": "reverse",
+   "dash": null,
+   "arrow": [
+    [
+     60.0,
+     30.0
+    ],
+    [
+     60.05025253169417,
+     39.94974746830583
+    ],
+    [
+     70.0,
+     40.0
+    ]
+   ],
+   "caption": "Ease the head forward, then flatten the crease."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 55
+}

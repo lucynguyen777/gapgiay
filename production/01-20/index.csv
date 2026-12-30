@@ -1,0 +1,140 @@
+﻿ID,Chủ đề / dùng chung,Tệp,QA,Bytes,SHA256
+AM-001,Mặt mèo,kit/001/AM-001.flac,"Đã đo LUFS, true peak và khoảng lặng",1421216,9960e10f543235f8e6b4347282028583b51b13ca592393d765fb455e442d5470
+GP-001,Mặt mèo,kit/001/GP-001.json,Bản dựng thử • cần kiểm tra trong cảnh,3402,c8abdc63d24151f2895aa65b6436bf19572c1766856a0cab243918e4fe177945
+HD-001,Mặt mèo,kit/001/HD-001.json,Bản dựng thử • cần kiểm tra trong cảnh,3058,0420281ffad788b6046a82edb8afa2ba0303953eabbbb0458d289eff8d4e1435
+KT-001,Mặt mèo,kit/001/KT-001.json,Bản dựng thử • cần kiểm tra trong cảnh,7175,b63e5b940a2f5aa997e91e1661eb79689d580881e4e012c8a2fe248f1fd2aece
+TY-001,Mặt mèo,kit/001/TY-001.json,Bản dựng thử • cần kiểm tra trong cảnh,47746,b210c4de718bbbc930514644da245dcad3a2ea3a6b6c1ed46afaf2e91ff18b76
+VE-001,Mặt mèo,kit/001/VE-001.json,Bản dựng thử • cần kiểm tra trong cảnh,9254,53f430b1b8b69461d9ff420422f4338b98777528435c07c3d28460c1234204b7
+VO-001,Mặt mèo,kit/001/VO-001.flac,Đã giải mã và kiểm tra thời lượng,848611,35a61a091baeedd31a194983a78c859790a260468eddab32e046e3ca4505191c
+AM-002,Trái tim,kit/002/AM-002.flac,"Đã đo LUFS, true peak và khoảng lặng",1476655,460e34e4bf95740c8a8d016ba548d9e1764d46a2f9c7963625632f805a266019
+GP-002,Trái tim,kit/002/GP-002.json,Bản dựng thử • cần kiểm tra trong cảnh,4114,784f3ae874c47dc37e26bfbec2dc800ccb8bf58b3e02e96bd3b473424dc0fc55
+HD-002,Trái tim,kit/002/HD-002.json,Bản dựng thử • cần kiểm tra trong cảnh,4204,1ee9c968065bf5778a7390ae8a0325b3eb9d251a3b602ec6f65b17e9e876f406
+TY-002,Trái tim,kit/002/TY-002.json,Bản dựng thử • cần kiểm tra trong cảnh,68808,75b514e5ad778de5ea2548ef7db2e47d90c44740ed89dd41e81ff56c022732ad
+VO-002,Trái tim,kit/002/VO-002.flac,Đã giải mã và kiểm tra thời lượng,855392,a8113fafa79609a07c1c3861abdf853ef29b389a890e50255dcef376a011232f
+AM-003,Cá đuôi quạt,kit/003/AM-003.flac,"Đã đo LUFS, true peak và khoảng lặng",1523240,3dc0d91abe90b2697dd597b5d5e29b665fb347288196e17c0f1ce68eca469578
+GP-003,Cá đuôi quạt,kit/003/GP-003.json,Bản dựng thử • cần kiểm tra trong cảnh,3790,c4bd70bdf8e19627977c5ff03a55734cea9eb8c8562f38b04c8ccad24b3cbec6
+HD-003,Cá đuôi quạt,kit/003/HD-003.json,Bản dựng thử • cần kiểm tra trong cảnh,4063,d69bdc5d9a2b0e43ba0ea567fa75ef024fec1f28c3373e8ab1d558dbf7c76d89
+KT-003,Cá đuôi quạt,kit/003/KT-003.json,Bản dựng thử • cần kiểm tra trong cảnh,7646,99a828ff5ae1f6e2b13380f4d4fa93ee51023dc669212b7c7f5c4a3f50b44261
+TY-003,Cá đuôi quạt,kit/003/TY-003.json,Bản dựng thử • cần kiểm tra trong cảnh,59531,9b21f34ba300acaace3246bc31d54b9b6e567846107f9f25d3fd39ab4d012d14
+VE-003,Cá đuôi quạt,kit/003/VE-003.json,Bản dựng thử • cần kiểm tra trong cảnh,8491,5bfc27e70388a9a4306db9d106283f7f0bff8fde6e10212510508686a9569084
+VO-003,Cá đuôi quạt,kit/003/VO-003.flac,Đã giải mã và kiểm tra thời lượng,922819,a82a2349a7a19e240473bb85c8bb6dd31408b2c61041640f968487d4a28272cf
+AM-004,Mặt cáo,kit/004/AM-004.flac,"Đã đo LUFS, true peak và khoảng lặng",1379451,19f5a9b2ff059f02d6239fd65873bbd8b58015b74b83e656e9554d00c1bbe282
+GP-004,Mặt cáo,kit/004/GP-004.json,Bản dựng thử • cần kiểm tra trong cảnh,2667,898bd9c556e75463c920f625e1d194b0d44a253fc4a8b8f97464fbfb47958d65
+HD-004,Mặt cáo,kit/004/HD-004.json,Bản dựng thử • cần kiểm tra trong cảnh,2116,b742dceb48800c2690ce9e4e1e14b5aeecd857fc05972b408a5f0cd94edfad3c
+KT-004,Mặt cáo,kit/004/KT-004.json,Bản dựng thử • cần kiểm tra trong cảnh,7710,f07c86385e9e0ac34008965258cd111c0d8e611837cc098a68fd6acb128c23ff
+TY-004,Mặt cáo,kit/004/TY-004.json,Bản dựng thử • cần kiểm tra trong cảnh,37563,1156f6e77007fe7c90611af236b5713c667c0279677c91b80183cd9a0523c393
+VE-004,Mặt cáo,kit/004/VE-004.json,Bản dựng thử • cần kiểm tra trong cảnh,7566,8d46a9157e3abf55e613bb577cc85ec6e2854502f1b8662dd8d309240e935a2f
+VO-004,Mặt cáo,kit/004/VO-004.flac,Đã giải mã và kiểm tra thời lượng,908211,9aafa154e50167719ddfbf0a72319f9590fba4b57d381e1deda5d0ceb6317190
+AM-005,Mặt thỏ,kit/005/AM-005.flac,"Đã đo LUFS, true peak và khoảng lặng",1432934,a8d29b2b2baee39f98735fcc9fd36bccdb1a0629369ba65ffcc56e9e09675a9f
+GP-005,Mặt thỏ,kit/005/GP-005.json,Bản dựng thử • cần kiểm tra trong cảnh,4092,b3effc4a5d33688deabc8df444519e196672d87501bcef5f838084f41bd14ee1
+HD-005,Mặt thỏ,kit/005/HD-005.json,Bản dựng thử • cần kiểm tra trong cảnh,3997,bc67d3781b5e318c57246fbd87a9418fe7b8813b64035194d13201a5dea58de3
+KT-005,Mặt thỏ,kit/005/KT-005.json,Bản dựng thử • cần kiểm tra trong cảnh,7381,385022791392803691acbe6681dcb8192f189d1331141998731c4b2247523310
+TY-005,Mặt thỏ,kit/005/TY-005.json,Bản dựng thử • cần kiểm tra trong cảnh,57647,0ab1f2e24d827dffd6fb280734206893443321fb65f3de62d051d05e7b7e7d5a
+VE-005,Mặt thỏ,kit/005/VE-005.json,Bản dựng thử • cần kiểm tra trong cảnh,11834,6e0ff950586cc4b735d6cae1328b93c92ca5a9aafc4afaf476d10f98ad8003f0
+VO-005,Mặt thỏ,kit/005/VO-005.flac,Đã giải mã và kiểm tra thời lượng,863263,9150979e56afde2fb967a28fb0de85779d87d10a4d331ecfa1d326bd0938eccc
+AM-006,Máy bay phi tiêu,kit/006/AM-006.flac,"Đã đo LUFS, true peak và khoảng lặng",1535991,d7d0d3a373b28b532e5d19826df5ad8a283b00993aeb9cf7325d613d84f1c1dc
+GP-006,Máy bay phi tiêu,kit/006/GP-006.json,Bản dựng thử • cần kiểm tra trong cảnh,4335,5ea7f0eb781422c79a5a790b1557b47c8ca6a7fa1a6eedc7b42c36935c7b9f4a
+HD-006,Máy bay phi tiêu,kit/006/HD-006.json,Bản dựng thử • cần kiểm tra trong cảnh,5113,771da46af7f40a5251e345a6933eff760b8c6f88d8eab05a7ee5463bcdec6a81
+KT-006,Máy bay phi tiêu,kit/006/KT-006.json,Bản dựng thử • cần kiểm tra trong cảnh,11750,9234809dd52c8d1b6902f584f1766fe4d175e259d233a0fbc92f5ddf862c09b4
+TY-006,Máy bay phi tiêu,kit/006/TY-006.json,Bản dựng thử • cần kiểm tra trong cảnh,70388,d99da9858f4ae3e05b1ad9facf78fba9eb221274ab9a372a4a11abc0777c94f7
+VO-006,Máy bay phi tiêu,kit/006/VO-006.flac,Đã giải mã và kiểm tra thời lượng,884060,e71efefd26b43f99325d8ee947351ee09bd5f56e7af365bb31249a94f91f9eee
+AM-007,Tên lửa,kit/007/AM-007.flac,"Đã đo LUFS, true peak và khoảng lặng",1383659,1ceab1b868f88b2e9c64e789bead3f4a9fb36522b7e963036e77a818c05d5079
+GP-007,Tên lửa,kit/007/GP-007.json,Bản dựng thử • cần kiểm tra trong cảnh,3022,47f043ae3076458141938bf2ee251e1d4aee64e67d51bcb916b1f02794021c14
+HD-007,Tên lửa,kit/007/HD-007.json,Bản dựng thử • cần kiểm tra trong cảnh,2935,a7166d015a5a6d5da067de1e52bcd2ce4ac941170cc1d4159d07ca649efe1c11
+KT-007,Tên lửa,kit/007/KT-007.json,Bản dựng thử • cần kiểm tra trong cảnh,7096,c3f541ed38ad06ba307be944e0ee4c8230187c0b22d60faaf6256f320e6972db
+TY-007,Tên lửa,kit/007/TY-007.json,Bản dựng thử • cần kiểm tra trong cảnh,41022,a06b39f79755221cc49aa396ce9a61ca82068c039cbe347d327bc2d48eb78fb8
+VE-007,Tên lửa,kit/007/VE-007.json,Bản dựng thử • cần kiểm tra trong cảnh,8162,b2858f4316c8f48642df404df84fb8c3d5181f0cfc7f20e2d38b6f87eab14bc7
+VO-007,Tên lửa,kit/007/VO-007.flac,Đã giải mã và kiểm tra thời lượng,824627,efe641b79eba785693a4511a9963494a8c096856900d5c5eccfb0944332577d6
+AM-008,Thiên nga,kit/008/AM-008.flac,"Đã đo LUFS, true peak và khoảng lặng",1574119,e6d36d7c126739454e24cbd7dcc5054e7d1969c883d8ed959ed9ce3250f17dad
+GP-008,Thiên nga,kit/008/GP-008.json,Bản dựng thử • cần kiểm tra trong cảnh,4099,8bd1006437c47a0b7e494d1554c0f7ad9a3ce4d622b68375d277e49a0ae1b190
+HD-008,Thiên nga,kit/008/HD-008.json,Bản dựng thử • cần kiểm tra trong cảnh,4518,4de3e60a37591b9914e2cfd67c9b74f15f189e015501034e6c527f8970c61bcd
+KT-008,Thiên nga,kit/008/KT-008.json,Bản dựng thử • cần kiểm tra trong cảnh,8864,9375ea1e796b6b1c16c009618721545d47463a6594a17ef7041cb2bef0c1598c
+TY-008,Thiên nga,kit/008/TY-008.json,Bản dựng thử • cần kiểm tra trong cảnh,73454,708df2acff755d39115e696df0497bf2d438ae1b1a7ac9ec80bff6d993a73740
+VO-008,Thiên nga,kit/008/VO-008.flac,Đã giải mã và kiểm tra thời lượng,956422,396403e726233366df243b0486ad2299ba89bebd456b67e08d20d82dec442177
+AM-009,Kẹp sách tim,kit/009/AM-009.flac,"Đã đo LUFS, true peak và khoảng lặng",1641460,6d85ee43e9bdcf30bcd34044d9bf13f704fa7ad91fbf819034ebb54b4eae8c37
+GP-009,Kẹp sách tim,kit/009/GP-009.json,Bản dựng thử • cần kiểm tra trong cảnh,4603,c651b93527bd65d50d0b0e1f9e20d04f2ea3a29127351b71d5f5ac1d98e1f428
+HD-009,Kẹp sách tim,kit/009/HD-009.json,Bản dựng thử • cần kiểm tra trong cảnh,5214,d06c75130269d890d20578ce327364c87ba8e4c586e8a3c3dca60f5041949b3e
+KT-009,Kẹp sách tim,kit/009/KT-009.json,Bản dựng thử • cần kiểm tra trong cảnh,8004,ac3056e4186ca135076e92ca6f0417050d9ccdc7a74b4a22ce8838d7cc23809e
+TY-009,Kẹp sách tim,kit/009/TY-009.json,Bản dựng thử • cần kiểm tra trong cảnh,72760,0db59de5723d53a1eff6a72610fe2d867dc0b32fb6193f33e7cbda2217bf336c
+VO-009,Kẹp sách tim,kit/009/VO-009.flac,Đã giải mã và kiểm tra thời lượng,922668,c38fa5a96368bbeef712c5aa4e9d9fdd001d1464a1cbafad387124699062b25e
+AM-010,Thuyền giấy,kit/010/AM-010.flac,"Đã đo LUFS, true peak và khoảng lặng",1650551,cdec6e7d037f489a464ffce88715f66aa6c5a227adf2fb4fd3a5a1d6e48c2dbe
+GP-010,Thuyền giấy,kit/010/GP-010.json,Bản dựng thử • cần kiểm tra trong cảnh,5111,9c3001899aab48552d56e8a07203fcc78ea2d0781e50c276420900a0d58c6954
+HD-010,Thuyền giấy,kit/010/HD-010.json,Bản dựng thử • cần kiểm tra trong cảnh,5765,e8ae6a846f95432bf7a8739f1533cdae77e4c8d24c1fa71d992d23254cdd59e6
+KT-010,Thuyền giấy,kit/010/KT-010.json,Bản dựng thử • cần kiểm tra trong cảnh,7949,7190951e24a51096d8dffee3e78bc5fb94f8c814c81de8f7416e99038c3b064a
+TY-010,Thuyền giấy,kit/010/TY-010.json,Bản dựng thử • cần kiểm tra trong cảnh,83966,3336b6571765592537a4239e1f29ce5d86f3a7127fe65e204c11e0d491aaf4b2
+VO-010,Thuyền giấy,kit/010/VO-010.flac,Đã giải mã và kiểm tra thời lượng,1036528,22542b8b1e087aac8cd79ea8f06233c0371ef7bebeebba4f582522ce1c7754b8
+AM-011,Bướm,kit/011/AM-011.flac,"Đã đo LUFS, true peak và khoảng lặng",1551714,da424c1f1c02e54d44d672392674ae60f5ae945b80d46ef3c5dae2b622f3a53b
+GP-011,Bướm,kit/011/GP-011.json,Bản dựng thử • cần kiểm tra trong cảnh,4995,ec103e9a250a20c4055f80a3f741d9b4883b7e415f649a15f50c7ff4f26ba6fe
+HD-011,Bướm,kit/011/HD-011.json,Bản dựng thử • cần kiểm tra trong cảnh,5267,d8f14d8710f1666fec4ef5fc30370ad8a1916d1e79c5f093954d3513019bf6d2
+KT-011,Bướm,kit/011/KT-011.json,Bản dựng thử • cần kiểm tra trong cảnh,6693,11b4fba9a0f4edabb9b3c64e83b973f279839e89a73e52c7517de0c3a9441b39
+TY-011,Bướm,kit/011/TY-011.json,Bản dựng thử • cần kiểm tra trong cảnh,73140,d7174b0409c43121fbce5d97b21a4b5594fc7057bf1b856e666551d9a3bb3891
+VO-011,Bướm,kit/011/VO-011.flac,Đã giải mã và kiểm tra thời lượng,894820,d5b6865c20896e24476a7b97554e40687ed00ddf6f40a228f8c1e792741da369
+AM-012,Kẹp góc sách,kit/012/AM-012.flac,"Đã đo LUFS, true peak và khoảng lặng",1465990,c359e1b35bb0279f53ebca71a03cc324eb1cb0745f63509bfea51cd59b419ebf
+GP-012,Kẹp góc sách,kit/012/GP-012.json,Bản dựng thử • cần kiểm tra trong cảnh,3754,ee84f2ff8a4b5c5746d1121c2028d8404c542c198cd86ba2193f7f1896368e4f
+HD-012,Kẹp góc sách,kit/012/HD-012.json,Bản dựng thử • cần kiểm tra trong cảnh,4755,232d0a440d6fd9c482f67dab9572f5c978a075885a38a573af509e6a1c094d03
+KT-012,Kẹp góc sách,kit/012/KT-012.json,Bản dựng thử • cần kiểm tra trong cảnh,7480,4496957a56999e827672d517898a4f9e014f29e00399482f86e95fd87f01aa48
+TY-012,Kẹp góc sách,kit/012/TY-012.json,Bản dựng thử • cần kiểm tra trong cảnh,72026,91c987023d45f15eb2de692d984383573e81a3e6b9205e02cce07a914792cd31
+VO-012,Kẹp góc sách,kit/012/VO-012.flac,Đã giải mã và kiểm tra thời lượng,908251,f68069d02cea17f26cb4ab08fd38c2c3fc0214cc96323bad240ee6bb120a196b
+AM-013,Phong bì,kit/013/AM-013.flac,"Đã đo LUFS, true peak và khoảng lặng",1561637,148d60b85c4b678664af9e52567dc386abbf48d05eb16597d139bad7f420c969
+GP-013,Phong bì,kit/013/GP-013.json,Bản dựng thử • cần kiểm tra trong cảnh,3571,69b206dff2da8c6246c20b67ce28606c2a1eae097e8874c1ddbc59bef6d61465
+HD-013,Phong bì,kit/013/HD-013.json,Bản dựng thử • cần kiểm tra trong cảnh,3344,50b43894ad36aa44f725e677b1251a694a51ad34ca5ce358b221ea64e4fde9e5
+KT-013,Phong bì,kit/013/KT-013.json,Bản dựng thử • cần kiểm tra trong cảnh,10268,0fb73ce5b6fbbb04477029459bd4c0e63b9859cb78c8e10dcbeffac35bb7fc31
+TY-013,Phong bì,kit/013/TY-013.json,Bản dựng thử • cần kiểm tra trong cảnh,65951,13facf8e0e83eb4dd4b0c53188df740548bb05f15fcbdfc5d1c11a52ee457514
+VO-013,Phong bì,kit/013/VO-013.flac,Đã giải mã và kiểm tra thời lượng,975109,9d3cb96991552219cf3d5629ab4522799b29f829e8befd2e45339a269ff083b5
+AM-014,Tulip có cành,kit/014/AM-014.flac,"Đã đo LUFS, true peak và khoảng lặng",1551937,ee07abe9ead8ee06c5a13162473bf421fc900878368d7ec4dd183b3a1527942c
+GP-014,Tulip có cành,kit/014/GP-014.json,Bản dựng thử • cần kiểm tra trong cảnh,3846,5beb0591c41417c99ae70b6b43d4589f6aa986ae3395c4960a6a0b9adb38b3e0
+HD-014,Tulip có cành,kit/014/HD-014.json,Bản dựng thử • cần kiểm tra trong cảnh,4587,0e7ea02ff2bac220f122307fe10b1bcb116fb4ef27400b5ed4d2893c651f9c6e
+PM-014,Tulip có cành,kit/014/PM-014.json,Bản dựng thử • cần kiểm tra trong cảnh,526,b09cae85176765935601e56f6bb011e63b278339af2414ac0101c1c3374d3f01
+TY-014,Tulip có cành,kit/014/TY-014.json,Bản dựng thử • cần kiểm tra trong cảnh,71821,6d60504b02581f7971ec8364eb3942cb5e3cd0d9f97f01c867ce2043d2ec3172
+VO-014,Tulip có cành,kit/014/VO-014.flac,Đã giải mã và kiểm tra thời lượng,951260,3ecb959a29466e448dbd13145d9c14bade16e059ffcfef07cced6f8660a7227f
+AM-015,Nấm đỏ,kit/015/AM-015.flac,"Đã đo LUFS, true peak và khoảng lặng",1335459,a4cf187819964cb126501e60d3145483075fa60479f74eb26ffa5c937696ab04
+GP-015,Nấm đỏ,kit/015/GP-015.json,Bản dựng thử • cần kiểm tra trong cảnh,2981,19c0ba92b1bd9fb24d4e5bbfed27fdc7ce3741c3a3d0abc6caadc7e36b00a17c
+HD-015,Nấm đỏ,kit/015/HD-015.json,Bản dựng thử • cần kiểm tra trong cảnh,3256,a552dfe4214c9df2f02ee5d84158e28190e4982291ed5b760ab8126196bb99d0
+PM-015,Nấm đỏ,kit/015/PM-015.json,Bản dựng thử • cần kiểm tra trong cảnh,503,b0548a1dcd3a8c81a722a1d811334e2b9aa8d09f0861b66bf3f55e305dcacb48
+TY-015,Nấm đỏ,kit/015/TY-015.json,Bản dựng thử • cần kiểm tra trong cảnh,37876,108339cf9b3cbe3e6d240115481494ee3357a74b5642b90211bf3c313f0a6c45
+VE-015,Nấm đỏ,kit/015/VE-015.json,Bản dựng thử • cần kiểm tra trong cảnh,19725,c7b2ef9899f351952298204e7a7a41092f24358401a0aca0121b3584115ebbdd
+VO-015,Nấm đỏ,kit/015/VO-015.flac,Đã giải mã và kiểm tra thời lượng,919621,3bca34e8987598136c12d32116cd537c1d22e259c6f902f9824a24c86621a5a8
+AM-016,Vịt con,kit/016/AM-016.flac,"Đã đo LUFS, true peak và khoảng lặng",1425699,7224aff9d7ed0dceb968e9a0adeb13e948d5de901bdd0f3db9b0dfd515259edd
+GP-016,Vịt con,kit/016/GP-016.json,Bản dựng thử • cần kiểm tra trong cảnh,3106,a248ebec86233a4e31968ebc6f54157005d5b918ed12f599c6f6000f763431b5
+HD-016,Vịt con,kit/016/HD-016.json,Bản dựng thử • cần kiểm tra trong cảnh,3199,a7857bfa2cc359d2b26f18227a6b1959f6ae07d031a35d6356e8486692e30041
+KT-016,Vịt con,kit/016/KT-016.json,Bản dựng thử • cần kiểm tra trong cảnh,7065,1f62f9faf7f800cfa712b0d4578a0220fd22ca2e090302d6548def5a3fa3aac2
+TY-016,Vịt con,kit/016/TY-016.json,Bản dựng thử • cần kiểm tra trong cảnh,52944,1d2d2f46f68b4b664182d9b52fe91950dc41c3b58de0e48f69eca81f57cdf15c
+VE-016,Vịt con,kit/016/VE-016.json,Bản dựng thử • cần kiểm tra trong cảnh,4734,212cee144fd569c1a78f37559752a4a9d0a57a93af7ac878136ac5752aa3fa5c
+VO-016,Vịt con,kit/016/VO-016.flac,Đã giải mã và kiểm tra thời lượng,901160,02e097c692b0f63ca73ad8fe25318b7cd6bc4c9a6e570f91c260feea9d717f10
+AM-017,Cây lá rộng,kit/017/AM-017.flac,"Đã đo LUFS, true peak và khoảng lặng",1446765,fdd173c692aad0158284a662860e814c88ffe5da0c5a4e6d27f454676d8a7b75
+GP-017,Cây lá rộng,kit/017/GP-017.json,Bản dựng thử • cần kiểm tra trong cảnh,3146,fe0a38df368798398b7e8995d4d4655dd69a0f869e1695ce630c0b87c78a0388
+HD-017,Cây lá rộng,kit/017/HD-017.json,Bản dựng thử • cần kiểm tra trong cảnh,3082,3dd48efc03d5c1289bd55457ef242e02fcbe651af019253615682495b850df73
+PM-017,Cây lá rộng,kit/017/PM-017.json,Bản dựng thử • cần kiểm tra trong cảnh,413,0261f81469c1e83f47af8edd637ceebcb5f08e71c66c98debe040dc2d244f53d
+TY-017,Cây lá rộng,kit/017/TY-017.json,Bản dựng thử • cần kiểm tra trong cảnh,43756,eb2cbd732ee02c99f8d762a93a1d4afa530da511e0b9e32167613c0abac940ef
+VE-017,Cây lá rộng,kit/017/VE-017.json,Bản dựng thử • cần kiểm tra trong cảnh,19696,a1c610f9e27a5fc8ea6fa24e704fddf1ff4dbcbfc5866f549561d841648d38fe
+VO-017,Cây lá rộng,kit/017/VO-017.flac,Đã giải mã và kiểm tra thời lượng,813555,619ff881689be9f1be91184c20f4f632a7cc9e37880e17b43c12a7663dc8b106
+AM-018,Chim đậu cành,kit/018/AM-018.flac,"Đã đo LUFS, true peak và khoảng lặng",1518363,b971635afe1965a47f2e1d3e9779987db93e661a38306d85046ef8aba8667fc1
+GP-018,Chim đậu cành,kit/018/GP-018.json,Bản dựng thử • cần kiểm tra trong cảnh,3298,fbcee750b5fb0321e4d8e13f849c94991ace0837c0f3e3897f619172394c41c8
+HD-018,Chim đậu cành,kit/018/HD-018.json,Bản dựng thử • cần kiểm tra trong cảnh,3492,86157ca7f7da67f0b08a63dd3100f74939d5837d14830402e9c664f51e027e75
+KT-018,Chim đậu cành,kit/018/KT-018.json,Bản dựng thử • cần kiểm tra trong cảnh,6782,851cbdcf327b4dc3216b32a81e42d57779502dc22635b84d1bf1e92070113d7f
+TY-018,Chim đậu cành,kit/018/TY-018.json,Bản dựng thử • cần kiểm tra trong cảnh,60052,f77c8005ba26e781ceb348fd95b0ddef8094c0286ddbc524a4e465ee552c7eb8
+VE-018,Chim đậu cành,kit/018/VE-018.json,Bản dựng thử • cần kiểm tra trong cảnh,4386,7aeab829ed0c11c75e0976121f1ec37fe4114fe5020140d052e99cd6ed7eb438
+VO-018,Chim đậu cành,kit/018/VO-018.flac,Đã giải mã và kiểm tra thời lượng,1005223,43e6582175049be57af5307bfd0b6b663d5fc6f2a93237a7f128c0489cf14c9a
+AM-019,Sao phẳng,kit/019/AM-019.flac,"Đã đo LUFS, true peak và khoảng lặng",1566072,7493909b296e5835f6a03ae83c01103a3a747c9bc4dd66a9623edbddf84eb206
+GP-019,Sao phẳng,kit/019/GP-019.json,Bản dựng thử • cần kiểm tra trong cảnh,8501,143a396b3d84ba0380eb48ac6c8649a5a43387f24f441fd6317b35ff04bee08c
+HD-019,Sao phẳng,kit/019/HD-019.json,Bản dựng thử • cần kiểm tra trong cảnh,8110,d166c82dcaad12eb3ffe537fc3ae1e60ddfd45a34a84d54fff4792fa58542133
+TY-019,Sao phẳng,kit/019/TY-019.json,Bản dựng thử • cần kiểm tra trong cảnh,68283,79e0e31faf4c59b4c93a6ff1dc6414576c5c2b4168046d01a1658ec5c7c48bd2
+VO-019,Sao phẳng,kit/019/VO-019.flac,Đã giải mã và kiểm tra thời lượng,943239,1812d5dbf6f61ea89804826ad23f11cb0765c06e1f8013e76b8844d57b402f57
+AM-020,Ếch nhảy,kit/020/AM-020.flac,"Đã đo LUFS, true peak và khoảng lặng",1678440,fa3492a1d9917c4d16c249f85644a7a79281a8419392ef1e6a5cb890e367860c
+GP-020,Ếch nhảy,kit/020/GP-020.json,Bản dựng thử • cần kiểm tra trong cảnh,5591,9566e846f158c8fe72281cd30f0142f0aca9ea3042c0a89889ab1a36302fe381
+HD-020,Ếch nhảy,kit/020/HD-020.json,Bản dựng thử • cần kiểm tra trong cảnh,5785,6cdcda6796f641ac2c053cbfee2c96074c6f9e4dbc49c91b215c3f013a0ea181
+KT-020,Ếch nhảy,kit/020/KT-020.json,Bản dựng thử • cần kiểm tra trong cảnh,6510,14f2cf9cc9ab395e76d9082722df836a90aba40ec004f8d25b77c8343c4ba1eb
+TY-020,Ếch nhảy,kit/020/TY-020.json,Bản dựng thử • cần kiểm tra trong cảnh,84146,919a21b8e8ac70cf0428ffe6bcdf80e7bf80c7bbc3dcc7512c193708d59f8ee4
+VE-020,Ếch nhảy,kit/020/VE-020.json,Bản dựng thử • cần kiểm tra trong cảnh,15766,8ccc9ed32a5fc1e9ce8009639f72b02d2c39afc3c5c90f39d59d87680871303a
+VO-020,Ếch nhảy,kit/020/VO-020.flac,Đã giải mã và kiểm tra thời lượng,1061459,c84dd8d60c87c47b58a77538c1d98bde2b492be103929fd20ef686c59c54aca1
+DC014,Lật cả tờ giấy,kit/common/DC014.json,Bản dựng thử • cần kiểm tra trong cảnh,1412,db468f5c720912a39fcc1c6b6ded88debd758103102bed51b0cb855b74d6a4f8
+DC015,Giấy chữ nhật và dải dài,kit/common/DC015.json,Bản dựng thử • cần kiểm tra trong cảnh,195,bffc3bda8bb478fc1877ece269abfc03a99c2258a009b3e809f7236b58bc2672
+DC016,Bay và lượn,kit/common/DC016.json,Bản dựng thử • cần kiểm tra trong cảnh,1395,d6efe70606d9b1778b31a22fa05d29f40c5162d53cda8412743f34bee3c1903f
+DC017,Kẹp trên trang sách,kit/common/DC017.json,Bản dựng thử • cần kiểm tra trong cảnh,1391,53c42d072314789e5fbce42b0858ac3d09c55a4a9859e27f082d0aa3102e2deb
+DC018,Ép đáy nhiều lớp,kit/common/DC018.json,Bản dựng thử • cần kiểm tra trong cảnh,1371,f7e619bdcc85ed139e704144050d3b8220d5ef40a93b3dafbd89a60146efcc3f
+DC019,Bẻ ngược trong nếp,kit/common/DC019.json,Bản dựng thử • cần kiểm tra trong cảnh,1392,a0049cf8f0ba66a1ea11967e415b09e1fe13547a7cfd638aa1a0f16232a6a8d1
+DC020,Khóa vạt trong túi,kit/common/DC020.json,Bản dựng thử • cần kiểm tra trong cảnh,1365,e27c4e2f37b0092d4729afe5f9f9d59590753e468e26e55bceac3c06a1f1ca99
+DC021,Lắp nhiều mảnh,kit/common/DC021.json,Bản dựng thử • cần kiểm tra trong cảnh,1365,6a2787d4f2be9d51e4bbe1ef62dc256252a207f357dea742df3c2696a329b09e
+DC022,Mở lòng vật thể,kit/common/DC022.json,Bản dựng thử • cần kiểm tra trong cảnh,3873,62e8168a1cdc6b18ee0d97da2dc8362e8dbc32ba768038574a5ba56a84c4bb65
+DC023,Độ cong giấy,kit/common/DC023.json,Bản dựng thử • cần kiểm tra trong cảnh,22207,33e9c4bb8327f13f6a657f0dc8bbdb603b7f037729d10cf215ddfe499394ff5e
+DC024,Nếp đàn hồi,kit/common/DC024.json,Bản dựng thử • cần kiểm tra trong cảnh,1726,cb3662ee0ed930fbb79b04269b0962a4a237c792782701e04b902fa2932e29de

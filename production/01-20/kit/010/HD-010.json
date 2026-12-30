@@ -1,0 +1,483 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 4.8259,
+   "stop": 7.528,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold a tall rectangle in half, top to bottom."
+  },
+  {
+   "cue": 4,
+   "start": 12.221,
+   "stop": 15.772,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Pinch the middle by folding side to side, then reopen."
+  },
+  {
+   "cue": 5,
+   "start": 17.2389,
+   "stop": 18.4895,
+   "op": "valley",
+   "dash": [
+    [
+     45.607,
+     14.393
+    ],
+    [
+     24.393,
+     35.607
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     10.0
+    ],
+    [
+     30.05025253169417,
+     29.94974746830583
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold the top corners down to meet in the middle."
+  },
+  {
+   "cue": 5,
+   "start": 18.4895,
+   "stop": 19.7401,
+   "op": "valley",
+   "dash": [
+    [
+     75.607,
+     35.607
+    ],
+    [
+     54.393,
+     14.393
+    ]
+   ],
+   "arrow": [
+    [
+     80.0,
+     10.0
+    ],
+    [
+     60.05025253169417,
+     20.05025253169417
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Fold the top corners down to meet in the middle."
+  },
+  {
+   "cue": 6,
+   "start": 21.0321,
+   "stop": 23.7569,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     80.0
+    ],
+    [
+     65.0,
+     80.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     80.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Lift the front bottom strip up over the triangle."
+  },
+  {
+   "cue": 7,
+   "start": 24.9189,
+   "stop": 25.946,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip and lift the other strip."
+  },
+  {
+   "cue": 7,
+   "start": 25.946,
+   "stop": 26.9731,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     80.0
+    ],
+    [
+     65.0,
+     80.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     80.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Flip and lift the other strip."
+  },
+  {
+   "cue": 8,
+   "start": 28.4351,
+   "stop": 30.3,
+   "op": "open",
+   "dash": null,
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     30.0,
+     57.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Open the hat underneath and bring its ends together."
+  },
+  {
+   "cue": 8,
+   "start": 30.3,
+   "stop": 32.1649,
+   "op": "open",
+   "dash": null,
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     70.0,
+     43.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Open the hat underneath and bring its ends together."
+  },
+  {
+   "cue": 9,
+   "start": 33.738,
+   "stop": 36.485,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     35.0,
+     57.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Overlap the loose corners and flatten the diamond."
+  },
+  {
+   "cue": 10,
+   "start": 37.7421,
+   "stop": 40.132,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold the front bottom tip up to the top."
+  },
+  {
+   "cue": 11,
+   "start": 41.315,
+   "stop": 42.521,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     80.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over and repeat."
+  },
+  {
+   "cue": 11,
+   "start": 42.521,
+   "stop": 43.727,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Turn it over and repeat."
+  },
+  {
+   "cue": 12,
+   "start": 45.3709,
+   "stop": 47.4255,
+   "op": "open",
+   "dash": null,
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     30.0,
+     57.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Open underneath again and flatten into a smaller diamond."
+  },
+  {
+   "cue": 12,
+   "start": 47.4255,
+   "stop": 49.48,
+   "op": "open",
+   "dash": null,
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     70.0,
+     43.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Open underneath again and flatten into a smaller diamond."
+  },
+  {
+   "cue": 13,
+   "start": 51.3301,
+   "stop": 53.061,
+   "op": "open",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     20.0
+    ],
+    [
+     25.8,
+     29.4
+    ],
+    [
+     10.0,
+     50.0
+    ]
+   ],
+   "caption": "Pull the two loose top corners apart slowly."
+  },
+  {
+   "cue": 13,
+   "start": 53.061,
+   "stop": 54.7919,
+   "op": "open",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     20.0
+    ],
+    [
+     65.8,
+     40.6
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Pull the two loose top corners apart slowly."
+  },
+  {
+   "cue": 14,
+   "start": 56.1849,
+   "stop": 58.4851,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     60.0
+    ],
+    [
+     43.0,
+     70.0
+    ],
+    [
+     50.0,
+     80.0
+    ]
+   ],
+   "caption": "Spread the base so your boat can stand."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 59
+}

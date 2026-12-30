@@ -1,0 +1,254 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 8.1581,
+   "stop": 11.352,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the left edge to the right, then open."
+  },
+  {
+   "cue": 4,
+   "start": 12.8709,
+   "stop": 14.367,
+   "op": "valley",
+   "dash": [
+    [
+     40.607,
+     19.393
+    ],
+    [
+     19.393,
+     40.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     25.05025253169417,
+     34.94974746830583
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring both top corners to the middle crease."
+  },
+  {
+   "cue": 4,
+   "start": 14.367,
+   "stop": 15.8631,
+   "op": "valley",
+   "dash": [
+    [
+     80.607,
+     40.607
+    ],
+    [
+     59.393,
+     19.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     10.0
+    ],
+    [
+     65.05025253169417,
+     25.05025253169417
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring both top corners to the middle crease."
+  },
+  {
+   "cue": 6,
+   "start": 20.763,
+   "stop": 23.108,
+   "op": "valley",
+   "dash": [
+    [
+     30.0,
+     35.0
+    ],
+    [
+     30.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     30.0,
+     57.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the left edge in to the center."
+  },
+  {
+   "cue": 7,
+   "start": 24.2031,
+   "stop": 26.325,
+   "op": "valley",
+   "dash": [
+    [
+     70.0,
+     65.0
+    ],
+    [
+     70.0,
+     35.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     70.0,
+     43.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring the right edge in beside it."
+  },
+  {
+   "cue": 9,
+   "start": 32.5649,
+   "stop": 34.05,
+   "op": "valley",
+   "dash": [
+    [
+     30.257,
+     99.23
+    ],
+    [
+     39.743,
+     70.77
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     37.21359436211787,
+     78.3592169136464
+    ],
+    [
+     20.0,
+     80.0
+    ]
+   ],
+   "caption": "Fold each one outward to make a fin."
+  },
+  {
+   "cue": 9,
+   "start": 34.05,
+   "stop": 35.5351,
+   "op": "valley",
+   "dash": [
+    [
+     60.257,
+     70.77
+    ],
+    [
+     69.743,
+     99.23
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     67.21359436211786,
+     91.6407830863536
+    ],
+    [
+     80.0,
+     80.0
+    ]
+   ],
+   "caption": "Fold each one outward to make a fin."
+  },
+  {
+   "cue": 11,
+   "start": 41.4581,
+   "stop": 44.6519,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn the rocket over and draw a round window."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 52
+}

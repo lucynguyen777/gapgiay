@@ -1,0 +1,324 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 4.6071,
+   "stop": 6.606,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     39.393
+    ],
+    [
+     39.393,
+     60.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     54.94974746830583
+    ],
+    [
+     90.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold a square along both diagonals, opening after each fold."
+  },
+  {
+   "cue": 2,
+   "start": 6.606,
+   "stop": 8.605,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     60.607
+    ],
+    [
+     39.393,
+     39.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     45.05025253169417
+    ],
+    [
+     10.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold a square along both diagonals, opening after each fold."
+  },
+  {
+   "cue": 3,
+   "start": 10.4121,
+   "stop": 12.1095,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over and fold the top edge to the bottom."
+  },
+  {
+   "cue": 3,
+   "start": 12.1095,
+   "stop": 13.807,
+   "op": "crease-return",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     20.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     80.0
+    ]
+   ],
+   "caption": "Turn it over and fold the top edge to the bottom."
+  },
+  {
+   "cue": 4,
+   "start": 15.3349,
+   "stop": 18.1931,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     57.0,
+     40.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Open it and lift the center slightly."
+  },
+  {
+   "cue": 5,
+   "start": 19.5831,
+   "stop": 20.979,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     25.0,
+     57.0
+    ],
+    [
+     40.0,
+     50.0
+    ]
+   ],
+   "caption": "Push the left and right edges in at their midpoints."
+  },
+  {
+   "cue": 5,
+   "start": 20.979,
+   "stop": 22.3749,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     75.0,
+     43.0
+    ],
+    [
+     60.0,
+     50.0
+    ]
+   ],
+   "caption": "Push the left and right edges in at their midpoints."
+  },
+  {
+   "cue": 6,
+   "start": 23.8699,
+   "stop": 27.108,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     30.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Flatten the layers into a triangle with the point up."
+  },
+  {
+   "cue": 8,
+   "start": 31.589,
+   "stop": 34.403,
+   "op": "valley",
+   "dash": [
+    [
+     66.708,
+     78.416
+    ],
+    [
+     53.292,
+     51.584
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     56.869504831500294,
+     58.73900966300059
+    ],
+    [
+     30.0,
+     80.0
+    ]
+   ],
+   "caption": "Swing the front right corner left, past the center."
+  },
+  {
+   "cue": 10,
+   "start": 38.8511,
+   "stop": 41.1519,
+   "op": "valley",
+   "dash": [
+    [
+     46.708,
+     51.584
+    ],
+    [
+     33.292,
+     78.416
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     36.869504831500294,
+     71.26099033699941
+    ],
+    [
+     70.0,
+     80.0
+    ]
+   ],
+   "caption": "Cross the other front corner over it."
+  },
+  {
+   "cue": 11,
+   "start": 42.4829,
+   "stop": 44.0015,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over and point the tail to the right."
+  },
+  {
+   "cue": 11,
+   "start": 44.0015,
+   "stop": 45.5201,
+   "op": "turn",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     80.0
+    ],
+    [
+     65.8243520603649,
+     68.8829013735766
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over and point the tail to the right."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 56
+}

@@ -1,0 +1,382 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 5.228,
+   "stop": 8.31,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold the pink square diagonally into a triangle."
+  },
+  {
+   "cue": 3,
+   "start": 9.72,
+   "stop": 12.4,
+   "op": "press",
+   "dash": null,
+   "arrow": [
+    [
+     40.0,
+     90.0
+    ],
+    [
+     45.0,
+     97.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Point it up and mark the middle of the base."
+  },
+  {
+   "cue": 4,
+   "start": 13.8879,
+   "stop": 17.193,
+   "op": "valley",
+   "dash": [
+    [
+     0.151,
+     52.879
+    ],
+    [
+     29.849,
+     57.121
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     90.0
+    ],
+    [
+     21.929646455628166,
+     55.989949493661165
+    ],
+    [
+     20.0,
+     20.0
+    ]
+   ],
+   "caption": "Swing the left corner up, just left of the top point."
+  },
+  {
+   "cue": 5,
+   "start": 18.5751,
+   "stop": 20.965,
+   "op": "valley",
+   "dash": [
+    [
+     70.151,
+     57.121
+    ],
+    [
+     99.849,
+     52.879
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     90.0
+    ],
+    [
+     91.92964645562816,
+     54.010050506338835
+    ],
+    [
+     80.0,
+     20.0
+    ]
+   ],
+   "caption": "Lift the right corner to match."
+  },
+  {
+   "cue": 7,
+   "start": 26.0771,
+   "stop": 27.462,
+   "op": "mountain",
+   "dash": [
+    [
+     20.0,
+     35.0
+    ],
+    [
+     20.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     20.0,
+     57.0
+    ],
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the side corners behind the flower."
+  },
+  {
+   "cue": 7,
+   "start": 27.462,
+   "stop": 28.8469,
+   "op": "mountain",
+   "dash": [
+    [
+     80.0,
+     65.0
+    ],
+    [
+     80.0,
+     35.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     80.0,
+     43.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the side corners behind the flower."
+  },
+  {
+   "cue": 8,
+   "start": 30.583,
+   "stop": 34.737,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Now crease the green square along a diagonal and open it."
+  },
+  {
+   "cue": 9,
+   "start": 36.423,
+   "stop": 37.83,
+   "op": "valley",
+   "dash": [
+    [
+     23.292,
+     26.584
+    ],
+    [
+     36.708,
+     53.416
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     33.130495168499706,
+     46.26099033699941
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Fold the lower edges in to meet that crease."
+  },
+  {
+   "cue": 9,
+   "start": 37.83,
+   "stop": 39.237,
+   "op": "valley",
+   "dash": [
+    [
+     63.292,
+     53.416
+    ],
+    [
+     76.708,
+     26.584
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     73.1304951684997,
+     33.73900966300059
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Fold the lower edges in to meet that crease."
+  },
+  {
+   "cue": 10,
+   "start": 40.6109,
+   "stop": 43.38,
+   "op": "valley",
+   "dash": [
+    [
+     45.0,
+     35.0
+    ],
+    [
+     45.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     45.0,
+     57.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the kite in half along the same line."
+  },
+  {
+   "cue": 11,
+   "start": 44.918,
+   "stop": 46.6265,
+   "op": "turn",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Turn the narrow tip up and bend the wide end out for a leaf."
+  },
+  {
+   "cue": 11,
+   "start": 46.6265,
+   "stop": 48.335,
+   "op": "reverse",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     80.0
+    ],
+    [
+     64.94974746830583,
+     74.94974746830583
+    ],
+    [
+     70.0,
+     60.0
+    ]
+   ],
+   "caption": "Turn the narrow tip up and bend the wide end out for a leaf."
+  },
+  {
+   "cue": 12,
+   "start": 49.82,
+   "stop": 52.5,
+   "op": "assemble",
+   "dash": null,
+   "arrow": [
+    [
+     20.0,
+     30.0
+    ],
+    [
+     32.78640563788213,
+     41.64078308635359
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Lay the flower over the top of the stem."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 57
+}

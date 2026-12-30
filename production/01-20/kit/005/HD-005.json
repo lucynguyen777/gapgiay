@@ -1,0 +1,342 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 7.2269,
+   "stop": 9.6831,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold the bottom corner up to the top."
+  },
+  {
+   "cue": 4,
+   "start": 11.1391,
+   "stop": 14.5119,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the triangle in half and open it again."
+  },
+  {
+   "cue": 6,
+   "start": 19.3111,
+   "stop": 21.8349,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     80.0
+    ],
+    [
+     65.0,
+     80.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     80.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Fold a narrow strip up along that edge."
+  },
+  {
+   "cue": 7,
+   "start": 23.0241,
+   "stop": 24.1855,
+   "op": "press",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     70.0
+    ],
+    [
+     35.0,
+     63.0
+    ],
+    [
+     20.0,
+     70.0
+    ]
+   ],
+   "caption": "Press the strip flat with your thumb."
+  },
+  {
+   "cue": 7,
+   "start": 24.1855,
+   "stop": 25.3469,
+   "op": "press",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     70.0
+    ],
+    [
+     65.0,
+     77.0
+    ],
+    [
+     80.0,
+     70.0
+    ]
+   ],
+   "caption": "Press the strip flat with your thumb."
+  },
+  {
+   "cue": 8,
+   "start": 26.5989,
+   "stop": 29.3231,
+   "op": "valley",
+   "dash": [
+    [
+     16.584,
+     43.292
+    ],
+    [
+     43.416,
+     56.708
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     90.0
+    ],
+    [
+     36.26099033699941,
+     53.130495168499706
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Bring the left half of the strip up to the center crease."
+  },
+  {
+   "cue": 9,
+   "start": 30.4971,
+   "stop": 32.5969,
+   "op": "valley",
+   "dash": [
+    [
+     56.584,
+     56.708
+    ],
+    [
+     83.416,
+     43.292
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     90.0
+    ],
+    [
+     76.26099033699941,
+     46.869504831500294
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Lift the right half to meet it."
+  },
+  {
+   "cue": 10,
+   "start": 33.679,
+   "stop": 34.818,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     40.0,
+     10.0
+    ],
+    [
+     35.0,
+     3.0
+    ],
+    [
+     30.0,
+     10.0
+    ]
+   ],
+   "caption": "Spread the two tips just a little."
+  },
+  {
+   "cue": 10,
+   "start": 34.818,
+   "stop": 35.957,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     60.0,
+     10.0
+    ],
+    [
+     65.0,
+     17.0
+    ],
+    [
+     70.0,
+     10.0
+    ]
+   ],
+   "caption": "Spread the two tips just a little."
+  },
+  {
+   "cue": 11,
+   "start": 37.241,
+   "stop": 38.6815,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over. Fold the chin behind the face."
+  },
+  {
+   "cue": 11,
+   "start": 38.6815,
+   "stop": 40.122,
+   "op": "mountain",
+   "dash": [
+    [
+     35.0,
+     80.0
+    ],
+    [
+     65.0,
+     80.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     80.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Turn it over. Fold the chin behind the face."
+  },
+  {
+   "cue": 12,
+   "start": 41.6909,
+   "stop": 45.13,
+   "op": "mountain",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     40.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     60.0
+    ]
+   ],
+   "caption": "Tuck the point between the ears behind the forehead."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 54
+}

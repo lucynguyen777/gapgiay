@@ -1,0 +1,285 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 3.879,
+   "stop": 6.157,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold a red square into a triangle."
+  },
+  {
+   "cue": 4,
+   "start": 10.5421,
+   "stop": 12.932,
+   "op": "mountain",
+   "dash": [
+    [
+     65.0,
+     20.0
+    ],
+    [
+     35.0,
+     20.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     20.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Fold the top tip back to flatten the peak."
+  },
+  {
+   "cue": 5,
+   "start": 14.1089,
+   "stop": 15.3035,
+   "op": "mountain",
+   "dash": [
+    [
+     20.0,
+     75.0
+    ],
+    [
+     20.0,
+     105.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     90.0
+    ],
+    [
+     20.0,
+     97.0
+    ],
+    [
+     30.0,
+     90.0
+    ]
+   ],
+   "caption": "Bend the two side tips behind the cap."
+  },
+  {
+   "cue": 5,
+   "start": 15.3035,
+   "stop": 16.4981,
+   "op": "mountain",
+   "dash": [
+    [
+     80.0,
+     105.0
+    ],
+    [
+     80.0,
+     75.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     90.0
+    ],
+    [
+     80.0,
+     83.0
+    ],
+    [
+     70.0,
+     90.0
+    ]
+   ],
+   "caption": "Bend the two side tips behind the cap."
+  },
+  {
+   "cue": 8,
+   "start": 25.1809,
+   "stop": 26.5095,
+   "op": "valley",
+   "dash": [
+    [
+     30.0,
+     35.0
+    ],
+    [
+     30.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     30.0,
+     57.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the sides in until they meet in the middle."
+  },
+  {
+   "cue": 8,
+   "start": 26.5095,
+   "stop": 27.8381,
+   "op": "valley",
+   "dash": [
+    [
+     70.0,
+     65.0
+    ],
+    [
+     70.0,
+     35.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     70.0,
+     43.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the sides in until they meet in the middle."
+  },
+  {
+   "cue": 9,
+   "start": 29.243,
+   "stop": 30.7505,
+   "op": "mountain",
+   "dash": [
+    [
+     24.393,
+     74.393
+    ],
+    [
+     45.607,
+     95.607
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     90.0
+    ],
+    [
+     39.94974746830583,
+     89.94974746830583
+    ],
+    [
+     40.0,
+     80.0
+    ]
+   ],
+   "caption": "Tuck the two bottom corners behind the stem."
+  },
+  {
+   "cue": 9,
+   "start": 30.7505,
+   "stop": 32.258,
+   "op": "mountain",
+   "dash": [
+    [
+     54.393,
+     95.607
+    ],
+    [
+     75.607,
+     74.393
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     90.0
+    ],
+    [
+     69.94974746830583,
+     80.05025253169417
+    ],
+    [
+     60.0,
+     80.0
+    ]
+   ],
+   "caption": "Tuck the two bottom corners behind the stem."
+  },
+  {
+   "cue": 10,
+   "start": 33.7191,
+   "stop": 36.6449,
+   "op": "assemble",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     65.0
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Slide the top half of the stem behind the red cap."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 52
+}

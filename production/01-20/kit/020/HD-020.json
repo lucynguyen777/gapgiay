@@ -1,0 +1,479 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 4.6719,
+   "stop": 7.173,
+   "op": "valley",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold your square in half to make a tall rectangle."
+  },
+  {
+   "cue": 3,
+   "start": 8.687,
+   "stop": 12.238,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     19.393
+    ],
+    [
+     39.393,
+     40.607
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     34.94974746830583
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the top left corner across to the right edge, then open."
+  },
+  {
+   "cue": 4,
+   "start": 13.825,
+   "stop": 16.773,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     40.607
+    ],
+    [
+     39.393,
+     19.393
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     25.05025253169417
+    ],
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "caption": "Repeat with the top right corner to make an X."
+  },
+  {
+   "cue": 5,
+   "start": 18.4291,
+   "stop": 20.283,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip it over. Crease across the middle of the X and unfold."
+  },
+  {
+   "cue": 5,
+   "start": 20.283,
+   "stop": 22.1369,
+   "op": "crease-return",
+   "dash": [
+    [
+     65.0,
+     30.0
+    ],
+    [
+     35.0,
+     30.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     20.0
+    ],
+    [
+     43.0,
+     30.0
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Flip it over. Crease across the middle of the X and unfold."
+  },
+  {
+   "cue": 6,
+   "start": 23.8189,
+   "stop": 24.876,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     80.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip back and pinch both sides of the X inward."
+  },
+  {
+   "cue": 6,
+   "start": 24.876,
+   "stop": 25.933,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     30.0,
+     50.0
+    ],
+    [
+     35.0,
+     57.0
+    ],
+    [
+     40.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip back and pinch both sides of the X inward."
+  },
+  {
+   "cue": 6,
+   "start": 25.933,
+   "stop": 26.9901,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     70.0,
+     50.0
+    ],
+    [
+     65.0,
+     43.0
+    ],
+    [
+     60.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip back and pinch both sides of the X inward."
+  },
+  {
+   "cue": 7,
+   "start": 28.222,
+   "stop": 30.165,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     20.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Flatten the top into a triangle."
+  },
+  {
+   "cue": 8,
+   "start": 31.3321,
+   "stop": 32.6945,
+   "op": "valley",
+   "dash": [
+    [
+     10.77,
+     39.743
+    ],
+    [
+     39.23,
+     30.257
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     50.0
+    ],
+    [
+     31.640783086353597,
+     32.78640563788213
+    ],
+    [
+     20.0,
+     20.0
+    ]
+   ],
+   "caption": "Fold its two loose corners up for front feet."
+  },
+  {
+   "cue": 8,
+   "start": 32.6945,
+   "stop": 34.057,
+   "op": "valley",
+   "dash": [
+    [
+     60.77,
+     30.257
+    ],
+    [
+     89.23,
+     39.743
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     50.0
+    ],
+    [
+     81.6407830863536,
+     37.21359436211787
+    ],
+    [
+     80.0,
+     20.0
+    ]
+   ],
+   "caption": "Fold its two loose corners up for front feet."
+  },
+  {
+   "cue": 9,
+   "start": 35.5429,
+   "stop": 37.173,
+   "op": "valley",
+   "dash": [
+    [
+     40.0,
+     55.0
+    ],
+    [
+     40.0,
+     85.0
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     70.0
+    ],
+    [
+     40.0,
+     77.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Fold the long sides inward to meet under the feet."
+  },
+  {
+   "cue": 9,
+   "start": 37.173,
+   "stop": 38.8031,
+   "op": "valley",
+   "dash": [
+    [
+     60.0,
+     85.0
+    ],
+    [
+     60.0,
+     55.0
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     70.0
+    ],
+    [
+     60.0,
+     63.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Fold the long sides inward to meet under the feet."
+  },
+  {
+   "cue": 10,
+   "start": 40.2651,
+   "stop": 42.99,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     70.0
+    ],
+    [
+     65.0,
+     70.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     70.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring the bottom edge up to the base of the triangle."
+  },
+  {
+   "cue": 11,
+   "start": 44.3079,
+   "stop": 46.943,
+   "op": "mountain",
+   "dash": [
+    [
+     65.0,
+     70.0
+    ],
+    [
+     35.0,
+     70.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     43.0,
+     70.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold that flap halfway back down."
+  },
+  {
+   "cue": 12,
+   "start": 48.2051,
+   "stop": 50.7069,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn the frog over and draw two eyes."
+  },
+  {
+   "cue": 13,
+   "start": 52.131,
+   "stop": 55.347,
+   "op": "spring",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     70.0
+    ],
+    [
+     43.0,
+     75.0
+    ],
+    [
+     50.0,
+     80.0
+    ]
+   ],
+   "caption": "Press the back edge down, then slide your finger off."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 59
+}

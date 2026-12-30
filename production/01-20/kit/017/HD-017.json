@@ -1,0 +1,276 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 7.5209,
+   "stop": 9.955,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     20.0
+    ],
+    [
+     35.0,
+     20.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     20.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Fold the top point down just a little."
+  },
+  {
+   "cue": 4,
+   "start": 11.3941,
+   "stop": 13.058,
+   "op": "valley",
+   "dash": [
+    [
+     20.0,
+     35.0
+    ],
+    [
+     20.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     20.0,
+     57.0
+    ],
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring both side points in by the same amount."
+  },
+  {
+   "cue": 4,
+   "start": 13.058,
+   "stop": 14.7219,
+   "op": "valley",
+   "dash": [
+    [
+     80.0,
+     65.0
+    ],
+    [
+     80.0,
+     35.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     80.0,
+     43.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Bring both side points in by the same amount."
+  },
+  {
+   "cue": 5,
+   "start": 16.1449,
+   "stop": 18.6681,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     75.0
+    ],
+    [
+     65.0,
+     75.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     75.0
+    ],
+    [
+     50.0,
+     60.0
+    ]
+   ],
+   "caption": "Fold the bottom point up a little farther."
+  },
+  {
+   "cue": 6,
+   "start": 19.9111,
+   "stop": 22.435,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over. That's the leafy part."
+  },
+  {
+   "cue": 8,
+   "start": 27.0411,
+   "stop": 28.359,
+   "op": "valley",
+   "dash": [
+    [
+     30.0,
+     35.0
+    ],
+    [
+     30.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     30.0,
+     57.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the left and right edges to the middle."
+  },
+  {
+   "cue": 8,
+   "start": 28.359,
+   "stop": 29.6769,
+   "op": "valley",
+   "dash": [
+    [
+     70.0,
+     65.0
+    ],
+    [
+     70.0,
+     35.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     70.0,
+     43.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the left and right edges to the middle."
+  },
+  {
+   "cue": 9,
+   "start": 30.8729,
+   "stop": 33.1281,
+   "op": "valley",
+   "dash": [
+    [
+     45.0,
+     35.0
+    ],
+    [
+     45.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     45.0,
+     57.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold it in half along that seam."
+  },
+  {
+   "cue": 10,
+   "start": 34.317,
+   "stop": 36.863,
+   "op": "assemble",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     70.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Slide one end under the green paper."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 53
+}

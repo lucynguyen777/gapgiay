@@ -1,0 +1,417 @@
+{
+ "guides": [
+  {
+   "cue": 3,
+   "start": 8.9031,
+   "stop": 12.1419,
+   "op": "crease-return",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold it lengthwise and open it again."
+  },
+  {
+   "cue": 4,
+   "start": 13.7429,
+   "stop": 15.373,
+   "op": "valley",
+   "dash": [
+    [
+     45.607,
+     14.393
+    ],
+    [
+     24.393,
+     35.607
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     10.0
+    ],
+    [
+     30.05025253169417,
+     29.94974746830583
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Bring both top corners to the center crease."
+  },
+  {
+   "cue": 4,
+   "start": 15.373,
+   "stop": 17.0031,
+   "op": "valley",
+   "dash": [
+    [
+     75.607,
+     35.607
+    ],
+    [
+     54.393,
+     14.393
+    ]
+   ],
+   "arrow": [
+    [
+     80.0,
+     10.0
+    ],
+    [
+     60.05025253169417,
+     20.05025253169417
+    ],
+    [
+     50.0,
+     40.0
+    ]
+   ],
+   "caption": "Bring both top corners to the center crease."
+  },
+  {
+   "cue": 5,
+   "start": 18.561,
+   "stop": 20.102,
+   "op": "press",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     30.05025253169417,
+     20.05025253169417
+    ],
+    [
+     20.0,
+     40.0
+    ]
+   ],
+   "caption": "Run a finger down each sloping edge."
+  },
+  {
+   "cue": 5,
+   "start": 20.102,
+   "stop": 21.643,
+   "op": "press",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     60.05025253169417,
+     29.94974746830583
+    ],
+    [
+     80.0,
+     40.0
+    ]
+   ],
+   "caption": "Run a finger down each sloping edge."
+  },
+  {
+   "cue": 6,
+   "start": 23.2211,
+   "stop": 24.874,
+   "op": "valley",
+   "dash": [
+    [
+     43.321,
+     47.519
+    ],
+    [
+     26.679,
+     72.481
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     31.117098626423395,
+     65.8243520603649
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Fold those edges to the middle once more."
+  },
+  {
+   "cue": 6,
+   "start": 24.874,
+   "stop": 26.5269,
+   "op": "valley",
+   "dash": [
+    [
+     73.321,
+     72.481
+    ],
+    [
+     56.679,
+     47.519
+    ]
+   ],
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     61.1170986264234,
+     54.17564793963509
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Fold those edges to the middle once more."
+  },
+  {
+   "cue": 8,
+   "start": 31.587,
+   "stop": 34.267,
+   "op": "mountain",
+   "dash": [
+    [
+     45.0,
+     35.0
+    ],
+    [
+     45.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     45.0,
+     57.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the plane in half with the flaps outside."
+  },
+  {
+   "cue": 9,
+   "start": 35.4189,
+   "stop": 37.4731,
+   "op": "turn",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     25.05025253169417,
+     25.05025253169417
+    ],
+    [
+     10.0,
+     50.0
+    ]
+   ],
+   "caption": "Point the nose to the left."
+  },
+  {
+   "cue": 10,
+   "start": 38.6651,
+   "stop": 41.3899,
+   "op": "valley",
+   "dash": [
+    [
+     99.709,
+     42.058
+    ],
+    [
+     70.291,
+     47.942
+    ]
+   ],
+   "arrow": [
+    [
+     80.0,
+     20.0
+    ],
+    [
+     78.13593527016356,
+     46.37281294596729
+    ],
+    [
+     90.0,
+     70.0
+    ]
+   ],
+   "caption": "Fold the top wing down to the bottom edge."
+  },
+  {
+   "cue": 11,
+   "start": 42.81,
+   "stop": 44.3175,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     80.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip it over and match the second wing to the first."
+  },
+  {
+   "cue": 11,
+   "start": 44.3175,
+   "stop": 45.825,
+   "op": "valley",
+   "dash": [
+    [
+     99.709,
+     42.058
+    ],
+    [
+     70.291,
+     47.942
+    ]
+   ],
+   "arrow": [
+    [
+     80.0,
+     20.0
+    ],
+    [
+     78.13593527016356,
+     46.37281294596729
+    ],
+    [
+     90.0,
+     70.0
+    ]
+   ],
+   "caption": "Flip it over and match the second wing to the first."
+  },
+  {
+   "cue": 12,
+   "start": 47.1781,
+   "stop": 48.44,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     57.0,
+     35.0
+    ],
+    [
+     50.0,
+     20.0
+    ]
+   ],
+   "caption": "Look from the tail. Are the tips level?"
+  },
+  {
+   "cue": 12,
+   "start": 48.44,
+   "stop": 49.702,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     43.0,
+     65.0
+    ],
+    [
+     50.0,
+     80.0
+    ]
+   ],
+   "caption": "Look from the tail. Are the tips level?"
+  },
+  {
+   "cue": 13,
+   "start": 51.1189,
+   "stop": 54.2901,
+   "op": "glide",
+   "dash": null,
+   "arrow": [
+    [
+     70.0,
+     50.0
+    ],
+    [
+     40.0,
+     43.0
+    ],
+    [
+     10.0,
+     50.0
+    ]
+   ],
+   "caption": "Hold the body underneath and give it a gentle toss."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 55
+}

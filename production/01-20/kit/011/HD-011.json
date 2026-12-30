@@ -1,0 +1,430 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 5.008,
+   "stop": 6.884,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     39.393
+    ],
+    [
+     39.393,
+     60.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     54.94974746830583
+    ],
+    [
+     90.0,
+     90.0
+    ]
+   ],
+   "caption": "Crease both diagonals of a square, then open it."
+  },
+  {
+   "cue": 2,
+   "start": 6.884,
+   "stop": 8.76,
+   "op": "crease-return",
+   "dash": [
+    [
+     60.607,
+     60.607
+    ],
+    [
+     39.393,
+     39.393
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     10.0
+    ],
+    [
+     45.05025253169417,
+     45.05025253169417
+    ],
+    [
+     10.0,
+     90.0
+    ]
+   ],
+   "caption": "Crease both diagonals of a square, then open it."
+  },
+  {
+   "cue": 3,
+   "start": 10.4519,
+   "stop": 12.0375,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Flip it over and fold it in half from top to bottom."
+  },
+  {
+   "cue": 3,
+   "start": 12.0375,
+   "stop": 13.623,
+   "op": "crease-return",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     20.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     80.0
+    ]
+   ],
+   "caption": "Flip it over and fold it in half from top to bottom."
+  },
+  {
+   "cue": 4,
+   "start": 15.2751,
+   "stop": 17.0285,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     25.0,
+     57.0
+    ],
+    [
+     40.0,
+     50.0
+    ]
+   ],
+   "caption": "Open it and push the side midpoints together."
+  },
+  {
+   "cue": 4,
+   "start": 17.0285,
+   "stop": 18.7819,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     90.0,
+     50.0
+    ],
+    [
+     75.0,
+     43.0
+    ],
+    [
+     60.0,
+     50.0
+    ]
+   ],
+   "caption": "Open it and push the side midpoints together."
+  },
+  {
+   "cue": 5,
+   "start": 20.341,
+   "stop": 23.222,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     30.0
+    ],
+    [
+     50.0,
+     50.0
+    ]
+   ],
+   "caption": "Flatten it into a triangle, long edge down."
+  },
+  {
+   "cue": 6,
+   "start": 24.5809,
+   "stop": 25.9095,
+   "op": "valley",
+   "dash": [
+    [
+     17.519,
+     31.679
+    ],
+    [
+     42.481,
+     48.321
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     70.0
+    ],
+    [
+     35.82435206036491,
+     43.8829013735766
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold the two front corners up to the top."
+  },
+  {
+   "cue": 6,
+   "start": 25.9095,
+   "stop": 27.2381,
+   "op": "valley",
+   "dash": [
+    [
+     57.519,
+     48.321
+    ],
+    [
+     82.481,
+     31.679
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     70.0
+    ],
+    [
+     75.8243520603649,
+     36.1170986264234
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold the two front corners up to the top."
+  },
+  {
+   "cue": 7,
+   "start": 28.7391,
+   "stop": 30.4255,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over and point the triangle down."
+  },
+  {
+   "cue": 7,
+   "start": 30.4255,
+   "stop": 32.1119,
+   "op": "turn",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Turn it over and point the triangle down."
+  },
+  {
+   "cue": 8,
+   "start": 33.6289,
+   "stop": 36.465,
+   "op": "curve",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Lift that bottom point just past the top edge."
+  },
+  {
+   "cue": 10,
+   "start": 41.8061,
+   "stop": 44.062,
+   "op": "mountain",
+   "dash": [
+    [
+     65.0,
+     20.0
+    ],
+    [
+     35.0,
+     20.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     20.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Wrap the little tip over the edge."
+  },
+  {
+   "cue": 11,
+   "start": 45.2809,
+   "stop": 47.9381,
+   "op": "mountain",
+   "dash": [
+    [
+     50.0,
+     35.0
+    ],
+    [
+     50.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     30.0,
+     50.0
+    ],
+    [
+     50.0,
+     57.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Pinch the middle with the tip on the outside."
+  },
+  {
+   "cue": 12,
+   "start": 49.3191,
+   "stop": 50.782,
+   "op": "curve",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     38.8829013735766,
+     34.17564793963509
+    ],
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "caption": "Open the wings with your thumbs."
+  },
+  {
+   "cue": 12,
+   "start": 50.782,
+   "stop": 52.2449,
+   "op": "curve",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     68.8829013735766,
+     45.82435206036491
+    ],
+    [
+     80.0,
+     30.0
+    ]
+   ],
+   "caption": "Open the wings with your thumbs."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 56
+}

@@ -1,0 +1,289 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 4.559,
+   "stop": 7.507,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold a square diagonally and point the triangle down."
+  },
+  {
+   "cue": 3,
+   "start": 8.887,
+   "stop": 11.567,
+   "op": "valley",
+   "dash": [
+    [
+     36.708,
+     46.584
+    ],
+    [
+     23.292,
+     73.416
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     26.869504831500294,
+     66.26099033699941
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Fold the long top edge down about a third of the way."
+  },
+  {
+   "cue": 4,
+   "start": 12.9109,
+   "stop": 15.6801,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     55.0
+    ],
+    [
+     65.0,
+     55.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     55.0
+    ],
+    [
+     50.0,
+     20.0
+    ]
+   ],
+   "caption": "Bring just the front bottom tip up past the folded edge."
+  },
+  {
+   "cue": 5,
+   "start": 17.0439,
+   "stop": 18.4285,
+   "op": "turnover",
+   "dash": null,
+   "arrow": [
+    [
+     80.0,
+     50.0
+    ],
+    [
+     50.0,
+     43.0
+    ],
+    [
+     20.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn it over and repeat on the other side."
+  },
+  {
+   "cue": 5,
+   "start": 18.4285,
+   "stop": 19.8131,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     55.0
+    ],
+    [
+     65.0,
+     55.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     55.0
+    ],
+    [
+     50.0,
+     20.0
+    ]
+   ],
+   "caption": "Turn it over and repeat on the other side."
+  },
+  {
+   "cue": 6,
+   "start": 21.189,
+   "stop": 24.003,
+   "op": "mountain",
+   "dash": [
+    [
+     45.0,
+     35.0
+    ],
+    [
+     45.0,
+     65.0
+    ]
+   ],
+   "arrow": [
+    [
+     20.0,
+     50.0
+    ],
+    [
+     45.0,
+     57.0
+    ],
+    [
+     70.0,
+     50.0
+    ]
+   ],
+   "caption": "Fold the bird in half along the vertical center line."
+  },
+  {
+   "cue": 8,
+   "start": 28.823,
+   "stop": 31.637,
+   "op": "turn",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     74.94974746830583,
+     74.94974746830583
+    ],
+    [
+     90.0,
+     50.0
+    ]
+   ],
+   "caption": "Turn the long pointed end to the right for the tail."
+  },
+  {
+   "cue": 9,
+   "start": 32.9989,
+   "stop": 35.7231,
+   "op": "crease-return",
+   "dash": [
+    [
+     25.607,
+     44.393
+    ],
+    [
+     4.393,
+     65.607
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     10.050252531694168,
+     59.94974746830583
+    ],
+    [
+     20.0,
+     60.0
+    ]
+   ],
+   "caption": "Bend the left tip down and open it again."
+  },
+  {
+   "cue": 10,
+   "start": 37.1311,
+   "stop": 40.1019,
+   "op": "reverse",
+   "dash": null,
+   "arrow": [
+    [
+     10.0,
+     50.0
+    ],
+    [
+     10.050252531694168,
+     59.94974746830583
+    ],
+    [
+     20.0,
+     60.0
+    ]
+   ],
+   "caption": "Push that tip between the layers to shape the beak."
+  },
+  {
+   "cue": 11,
+   "start": 41.4629,
+   "stop": 44.0531,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     50.0
+    ],
+    [
+     57.0,
+     40.0
+    ],
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "caption": "Lift the wings apart just a little."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 56
+}

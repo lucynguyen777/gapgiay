@@ -1,0 +1,289 @@
+{
+ "guides": [
+  {
+   "cue": 2,
+   "start": 4.8591,
+   "stop": 7.5619,
+   "op": "valley",
+   "dash": [
+    [
+     35.0,
+     50.0
+    ],
+    [
+     65.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     90.0
+    ],
+    [
+     57.0,
+     50.0
+    ],
+    [
+     50.0,
+     10.0
+    ]
+   ],
+   "caption": "Fold a square into a triangle, point up."
+  },
+  {
+   "cue": 3,
+   "start": 8.941,
+   "stop": 11.822,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     50.0
+    ],
+    [
+     35.0,
+     50.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     50.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Bring just the front tip down to the middle of the base."
+  },
+  {
+   "cue": 5,
+   "start": 16.833,
+   "stop": 20.183,
+   "op": "valley",
+   "dash": [
+    [
+     60.0,
+     105.0
+    ],
+    [
+     60.0,
+     75.0
+    ]
+   ],
+   "arrow": [
+    [
+     90.0,
+     90.0
+    ],
+    [
+     60.0,
+     83.0
+    ],
+    [
+     30.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold the right corner across to the first mark from the left."
+  },
+  {
+   "cue": 6,
+   "start": 21.6651,
+   "stop": 24.3899,
+   "op": "valley",
+   "dash": [
+    [
+     40.0,
+     75.0
+    ],
+    [
+     40.0,
+     105.0
+    ]
+   ],
+   "arrow": [
+    [
+     10.0,
+     90.0
+    ],
+    [
+     40.0,
+     97.0
+    ],
+    [
+     70.0,
+     90.0
+    ]
+   ],
+   "caption": "Cross the left corner over to the other mark."
+  },
+  {
+   "cue": 7,
+   "start": 25.8339,
+   "stop": 28.9381,
+   "op": "valley",
+   "dash": [
+    [
+     50.0,
+     105.0
+    ],
+    [
+     50.0,
+     75.0
+    ]
+   ],
+   "arrow": [
+    [
+     70.0,
+     90.0
+    ],
+    [
+     50.0,
+     83.0
+    ],
+    [
+     30.0,
+     90.0
+    ]
+   ],
+   "caption": "Fold that loose tip back to the left edge of the envelope."
+  },
+  {
+   "cue": 8,
+   "start": 30.2391,
+   "stop": 32.495,
+   "op": "lift",
+   "dash": null,
+   "arrow": [
+    [
+     30.0,
+     90.0
+    ],
+    [
+     44.94974746830583,
+     84.94974746830583
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Stand the little flap upright."
+  },
+  {
+   "cue": 9,
+   "start": 33.918,
+   "stop": 37.335,
+   "op": "collapse",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     70.0
+    ],
+    [
+     43.0,
+     80.0
+    ],
+    [
+     50.0,
+     90.0
+    ]
+   ],
+   "caption": "Open it with a fingertip and squash it flat."
+  },
+  {
+   "cue": 11,
+   "start": 43.7209,
+   "stop": 46.1551,
+   "op": "tuck",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     40.0
+    ],
+    [
+     50.0,
+     70.0
+    ]
+   ],
+   "caption": "Slip your note into the big pocket."
+  },
+  {
+   "cue": 12,
+   "start": 47.3241,
+   "stop": 49.647,
+   "op": "valley",
+   "dash": [
+    [
+     65.0,
+     45.0
+    ],
+    [
+     35.0,
+     45.0
+    ]
+   ],
+   "arrow": [
+    [
+     50.0,
+     10.0
+    ],
+    [
+     43.0,
+     45.0
+    ],
+    [
+     50.0,
+     80.0
+    ]
+   ],
+   "caption": "Fold the top triangle down."
+  },
+  {
+   "cue": 13,
+   "start": 50.8449,
+   "stop": 53.3681,
+   "op": "tuck",
+   "dash": null,
+   "arrow": [
+    [
+     50.0,
+     80.0
+    ],
+    [
+     57.0,
+     70.0
+    ],
+    [
+     50.0,
+     60.0
+    ]
+   ],
+   "caption": "Slide its tip into the little diamond."
+  }
+ ],
+ "wide": [
+  545,
+  130,
+  830
+ ],
+ "portrait": [
+  75,
+  465,
+  850
+ ],
+ "duration": 58
+}

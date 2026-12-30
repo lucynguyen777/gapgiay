@@ -1,0 +1,19 @@
+{
+ "name": "stock",
+ "operator": "sheet",
+ "parameters": {
+  "letter_mm": [
+   215.9,
+   279.4
+  ],
+  "strip_mm": [
+   200,
+   100
+  ],
+  "square_mm": [
+   150,
+   150
+  ]
+ },
+ "reference": []
+}
