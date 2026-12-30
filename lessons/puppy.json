@@ -2,7 +2,7 @@
   "title": "Paper puppy",
   "voice": "af_heart",
   "speed": 0.97,
-  "duration": 48,
+  "duration": 52,
   "lines": [
     [0.2, "Let's fold a floppy-eared puppy!"],
     [3.4, "Start with a square sheet of paper."],
@@ -17,6 +17,6 @@
     [33.7, "Fold the bottom point up to make a little chin."],
     [37.8, "Press it flat."],
     [39.8, "Draw two eyes, a nose, and a smile."],
-    [44.1, "What will you name your puppy?"]
+    [48.35, "What will you name your puppy?"]
   ]
 }

@@ -4,21 +4,19 @@ Fold one square into a floppy-eared puppy in four moves. Follow the dashed lines
 
 ![Four frames from the English paper puppy lesson](docs/preview.jpg)
 
-The fingers in V4 gather one by one, lift the paper, then open at slightly different times. The phone camera opens on a pale pink manicure with white petals, leaves, French tips and small gold accents. A single diamond sits on the left ring finger.
+V5 runs for 52 seconds. A second overhead camera renders the whole lesson in portrait. A felt tip follows the right hand as it draws each feature, then the puppy blinks and wiggles its folded ears. The English recording uses the same fourteen af_heart takes. The final question starts at 48.35 s.
 
-![The left hand folds one ear, with the crease and direction marked](docs/pinch.webp)
+![The portrait camera at the first fold, left ear, chin and smile](docs/portrait.jpg)
 
-The [arm rig](docs/MOTION.md) blends a neutral motion capture from the film studio with a reach calculated for each fold. The finger joints follow the paper. The embedded preview is silent. The [previous design](https://github.com/lucynguyen777/gapgiay/tree/motion/hand-v3) keeps the red manicure.
-
-The first lesson runs for 48 seconds. It includes two articulated hands, an overhead view, English narration, open captions, a separate [SRT file](lessons/puppy.en.srt) and paper sounds. The renderer works on a Linux CPU without an API key or a GPU.
+The [arm rig](docs/MOTION.md) blends a neutral capture with a reach calculated for each fold. The pink manicure, white floral details and left solitaire are carried over from [V4](https://github.com/lucynguyen777/gapgiay/tree/motion/hand-v4). The wide camera places a diagram next to the first fold to keep the elbow out of view. The renderer uses a Linux CPU. It needs no API key.
 
 ## Get the video on GitHub
 
 1. Open [Actions → Paper puppy](https://github.com/lucynguyen777/gapgiay/actions/workflows/studio.yml).
-2. Choose **Run workflow** and select `motion/hand-v4` for this version. Keep 1920 for full HD or choose 960 for a preview.
-3. Open the completed run and download **paper-puppy-en-1920** (or the chosen width) from Artifacts. The archive includes MP4, SRT, eleven review frames and technical checks. Artifacts expire after 14 days.
+2. Choose **Run workflow** and select `feature/v5` for this version. Keep 1920 for full HD or choose 960 for a preview.
+3. Open the completed run and download **paper-puppy-en-1920** (or the chosen width) from Artifacts. The archive includes two MP4s, one shared English SRT, description.txt with attribution, 30 review frames per camera and technical checks. Artifacts expire after 14 days.
 
-Changes to the source, tests, lessons or build files on `main` also trigger a render. The workflow has read-only repository access.
+Changes to the source, tests, lessons or build files on `main` or `feature/v5` also trigger a render. The workflow has read-only repository access.
 
 ## Run locally
 
@@ -31,11 +29,11 @@ python -m pip install -r requirements.txt
 make all WORKERS=2
 ```
 
-The initial run downloads about 122 MB of models and fonts and verifies each SHA-256 digest. Later runs can work offline with the same cache. The default outputs are `out/puppy.mp4` and `out/puppy.srt`. Use `make test` for geometry and rig tests, `make all WIDTH=960` for a lightweight preview, or `make verify` to check an existing export. Run the make targets serially. The renderer splits the film among CPU workers.
+The initial run downloads about 122 MB of models and fonts and verifies each SHA-256 digest. Later runs can work offline with the same cache. The default outputs are `out/puppy.mp4` (1920 × 1080), `out/portrait/puppy.mp4` (1080 × 1920), `out/puppy.srt` and `out/description.txt`. WIDTH is the long edge in either orientation. Use `python src/render.py --layout portrait` or `--layout wide` to rebuild one camera. Run verification on a complete pair and its matching projection files. Use `make test` for geometry and rig tests, `make all WIDTH=960` for a lightweight preview, or `make verify` to check an existing export. Run the make targets serially. The renderer splits the film among CPU workers.
 
 ## Render a close-up for a phone
 
-Run `make closeup` with the same environment as the full lesson. The [second camera](src/closeup.py) follows the left hand from the first crease through the left ear. It renders the scene again at 1080 × 1350 for 10.8 seconds. The clip and its three English cues are in `out/closeup/left-hand.mp4` and `out/closeup/left-hand.srt`. The standard GitHub workflow exports the full lesson only.
+Run `make closeup` with the same environment as the full lesson. The [second camera](src/closeup.py) follows the left hand from the first crease through the left ear. It renders the scene again at 1080 × 1350 for 10.8 seconds. The clip and its three English cues are in `out/closeup/left-hand.mp4` and `out/closeup/left-hand.srt`. The standard GitHub workflow exports both full-length views. This optional close-up has its own 4:5 framing.
 
 ## Change the lesson
 
@@ -45,13 +43,13 @@ Run `make closeup` with the same environment as the full lesson. The [second cam
 - [hands.py](src/hands.py) skins a jointed hand mesh and mirrors it. The moving index pad follows the corner. At the top of the lift, the thumb and index pads face each other across the paper. The other hand holds the fixed panel. Edit the contact paths here when changing a fold.
 - [manicure.hpp](src/manicure.hpp) paints five designs in nail coordinates. Edit the polish colour, petal strokes, tips and highlights here.
 - [scene.py](src/scene.py) and [raster.cpp](src/raster.cpp) handle the camera, lighting, depth test, materials and shadows. [graphics.py](src/graphics.py) adds fold direction, alignment marks, titles and face strokes.
-- [voice.py](src/voice.py) generates speech and paper sounds. [render.py](src/render.py) assembles the film. [verify.py](src/verify.py) checks the finished media.
+- [score.py](src/score.py) synthesizes the plucks, bass and marimba in NumPy. [voice.py](src/voice.py) mixes speech and paper sounds, then lowers the music under each recording. [drawing.py](src/drawing.py) owns the pen paths and the ending. [render.py](src/render.py) assembles the film. [verify.py](src/verify.py) checks the finished media.
 
 This pilot has one authored model. A new object needs its own geometry, hand poses, timing and illustration. The .fold file exports the unfolded pattern for inspection. The studio does not infer a lesson from an arbitrary pattern or video.
 
 ## Review and sources
 
-See the [pilot review](docs/QA.md) and [technical results](docs/puppy-checks.json). The grip is animated with joint rotations and surface contact targets. There is no force solver or general collision detection. The darker ear tint and lighter chin distinguish overlapping paper layers. The eyes and smile are drawn as animated graphics.
+See the [pilot review](docs/QA.md) and [technical results](docs/puppy-checks.json). The grip is animated with joint rotations and surface contact targets. There is no force solver or general collision detection. The darker ear tint and lighter chin distinguish overlapping paper layers. The felt tip and the projected ink share one path. The ink, like the guide marks, is occluded by the visible hand and pen.
 
 - [Origami Simulator](https://github.com/amandaghassaei/OrigamiSimulator) informed crease modelling. This project uses its own sequential rigid rotations.
 - [FOLD 1.2](https://github.com/edemaine/fold/blob/master/doc/spec.md) defines the exported vertices, faces and edge assignments. [MediaPipe](https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/tasks/python/vision/hand_landmarker.py) supplies the 21-landmark naming convention for pose checks. Neither framework runs during rendering.

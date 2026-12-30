@@ -91,11 +91,13 @@ constexpr array<P, 16> disk = {{{.06f, .1f},
 } // namespace
 
 extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
-                       int n, uint8_t *rgb, const int8_t *grain) {
+                       int n, uint8_t *rgb, const int8_t *grain,
+                       uint8_t *material) {
   // Reuse the two buffers across frames. Each render worker has its own
   // process.
   static thread_local vector<Pixel> pixels;
-  static thread_local vector<float> shadows;
+  static thread_local vector<float> shadows, occlusion;
+  occlusion.assign(w * h, 0.f);
   int sw = w / 2 + 144, sh = h / 2 + 144;
   pixels.assign(w * h, {});
   shadows.assign(sw * sh, 0);
@@ -110,6 +112,7 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
     for (int x = 0; x < w; ++x) {
       int i = y * w + x;
       const Pixel &p = img[i];
+      material[i] = uint8_t(p.m);
       float z = p.z;
       float sx = .5f * (x + s * lx * z) + 72.5f,
             sy = .5f * (y + s * (ly + tilt) * z) + 72.5f;
@@ -144,7 +147,34 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
           occ += sat((delta - bias) * 1.1f);
         }
       }
-      occ *= .0625f;
+      occlusion[i] = occ * .0625f;
+    }
+  // A separable exponential filter smooths the sampled penumbra. Stop
+  // propagation at depth discontinuities so light never bleeds across a
+  // raised fingertip, the pen or the edge of the paper.
+  const float blend = clamp(1.f - 1.f / (1.f + 1.45f * s), .58f, .89f);
+  auto soften = [&](int a, int b) {
+    if (occlusion[a] != occlusion[b] && abs(img[a].z - img[b].z) < 1.8f)
+      occlusion[a] += blend * (occlusion[b] - occlusion[a]);
+  };
+  for (int y = 0; y < h; ++y) {
+    int base = y * w;
+    for (int x = 1; x < w; ++x)
+      soften(base + x, base + x - 1);
+    for (int x = w - 2; x >= 0; --x)
+      soften(base + x, base + x + 1);
+  }
+  for (int i = w; i < w * h; ++i)
+    soften(i, i - w);
+  for (int i = w * h - w - 1; i >= 0; --i)
+    soften(i, i + w);
+  for (int y = 0; y < h; ++y)
+    for (int x = 0; x < w; ++x) {
+      int i = y * w + x;
+      const Pixel &p = img[i];
+      float z = p.z, occ = occlusion[i];
+      if (z == 0 && occ < .0005f)
+        continue;
       float r, g, b, spec = 0, lum = 1;
       if (!z) {
         r = rgb[3 * i];
@@ -181,8 +211,14 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
             spec = nail.reflection;
           }
           if (p.m == 1) { // warm reflected light on skin
-            r += 21 * (1 - facing);
-            b += 6 * (1 - facing);
+            // Broad fill camera right, warm grazing light through thin skin.
+            float fill = sat(.78f * nx - .5f * ny + .33f * nz);
+            float rim = (1 - facing) * (1 - facing);
+            lum = .70f + .22f * key + .087f * facing + .079f * fill;
+            r += 32 * rim + 8 * (1 - facing);
+            g += 4 * rim - 6 * (1 - facing);
+            b -= 6 * rim + 3 * (1 - facing);
+            spec = 3.f * q;
             if (p.dorsal > .01f) {
               float u = p.u, v = p.v;
               float y = 24.f * (v > .5f ? v - 1.f : v) + .049f * u * u +
@@ -196,6 +232,34 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
               g -= 21 * fold;
               b -= 20 * fold;
             }
+          }
+          if (p.m == 7) { // Satin enamel and the polished ferrule of the pen
+            lum = .6f + .33f * sat(key) + .16f * facing;
+            spec = 15.f * q + 49.f * q * q * q;
+          }
+          if (p.m == 5) {
+            // White cotton, softly gathered into a double-stitched band.
+            float seam = p.r;
+            float phi = atan2f(p.b, p.g);
+            float side = 1 - sat(key);
+            float hem = std::max(0.f, 1 - std::abs(seam - 20.5f) * .38f);
+            float pleat = sat((seam - 19) * .08f);
+            float shade = 1 - .14f * hem - .04f * pleat;
+            float stitch =
+                std::min(std::abs(seam - 3.4f), std::abs(seam - 15.8f));
+            shade -= .1f * sat(1.5f - stitch * 2.6f) *
+                     (.65f + .35f * cosf(75 * phi));
+            r = (252 - 12 * side) * shade;
+            g = (251 - 6 * side) * shade;
+            b = (251 + 5 * side) * shade;
+            lum = .70f + .215f * key + .09f * facing;
+            spec = 3.5f * q +
+                   1.3f * sinf(126 * phi + 4 * seam) * sat((s - 2.2f) * .5f);
+          }
+          if (p.m == 6) {
+            float glint = sat(-.34f * nx + .36f * ny + .869f * nz);
+            lum = .54f + .30f * sat(key) + .14f * facing;
+            spec = 114 * powf(glint, 23.f) + 37 * powf(1 - facing, 2.5f);
           }
           if (p.m == 3) {
             // Gold catches narrow warm highlights at either edge of the band.
@@ -222,7 +286,8 @@ extern "C" void render(int w, int h, float s, const Vertex *vs, const int *ids,
           ao += sat((h1 - .3f) * .72f) / (1 + max(h1, 0.f) * .04f);
         }
       }
-      lum *= 1 - ao * .045f;
+      float fade = sat((min({x, y, w - 1 - x, h - 1 - y}) - 12) / 12.f);
+      lum *= 1 - fade * ao * .034f;
       rgb[i * 3] = clamp(r * lum * (1 - shadow * 1.12f) + spec, 0.f, 255.f);
       rgb[i * 3 + 1] = clamp(g * lum * (1 - shadow) + spec, 0.f, 255.f);
       rgb[i * 3 + 2] = clamp(b * lum * (1 - shadow * .81f) + spec, 0.f, 255.f);

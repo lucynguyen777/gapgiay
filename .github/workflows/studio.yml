@@ -3,12 +3,12 @@ on:
   workflow_dispatch:
     inputs:
       width:
-        description: Output width
+        description: Long edge of both videos
         default: '1920'
         type: choice
         options: ['960', '1280', '1920']
   push:
-    branches: [main]
+    branches: [main, feature/v5]
     paths:
       - 'lessons/**'
       - 'src/**'
@@ -23,7 +23,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 40
     env:
       WIDTH: ${{ inputs.width || '1920' }}
     steps:
@@ -52,3 +52,9 @@ jobs:
             out/puppy.srt
             out/checks.json
             out/check-*.jpg
+            out/projection.json
+            out/portrait/puppy.mp4
+            out/portrait/checks.json
+            out/portrait/projection.json
+            out/portrait/check-*.jpg
+            out/description.txt
