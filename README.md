@@ -35,6 +35,10 @@ The initial run downloads about 122 MB of models and fonts and verifies each SHA
 
 Run `make closeup` with the same environment as the full lesson. The [second camera](src/closeup.py) follows the left hand from the first crease through the left ear. It renders the scene again at 1080 × 1350 for 10.8 seconds. The clip and its three English cues are in `out/closeup/left-hand.mp4` and `out/closeup/left-hand.srt`. The standard GitHub workflow exports both full-length views. This optional close-up has its own 4:5 framing.
 
+## Next lessons
+
+Browse the [20 timed English scripts](docs/scripts/README.md) with Vietnamese staging notes, JSON and SRT files. These are production plans for the first two batches in the [topic matrix](docs/matrix/GapGiay-vidIQ-100-50.csv).
+
 ## English narration
 
 **Heart** (`af_heart`) is the primary narrator for English folding lessons. New scripts can omit `voice` and `speed` to use this American female voice at 0.97×. Paper puppy pins the same settings explicitly so its timing stays reproducible. All cameras use the same takes. Follow the [narration guidelines](AGENTS.md) when writing or retiming a lesson.

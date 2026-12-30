@@ -1,0 +1,78 @@
+{
+  "matrix_id": 7,
+  "title": "Fold a Paper Rocket and Count Down to Launch",
+  "keyword": "origami rocket",
+  "materials": "One square, blue and orange pens",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 52,
+  "lines": [
+    [
+      0.2,
+      "This rocket needs two fins before launch."
+    ],
+    [
+      3.533,
+      "Lay a square flat with one edge at the top."
+    ],
+    [
+      7.3,
+      "Fold the left edge to the right, then open."
+    ],
+    [
+      12.067,
+      "Bring both top corners to the middle crease."
+    ],
+    [
+      16.533,
+      "There's the nose. Keep it pointing up."
+    ],
+    [
+      20.133,
+      "Fold the left edge in to the center."
+    ],
+    [
+      23.633,
+      "Bring the right edge in beside it."
+    ],
+    [
+      26.8,
+      "Find the two loose corners at the bottom center."
+    ],
+    [
+      31.767,
+      "Fold each one outward to make a fin."
+    ],
+    [
+      36.2,
+      "Check that both fins stick out equally."
+    ],
+    [
+      40.6,
+      "Turn the rocket over and draw a round window."
+    ],
+    [
+      45.367,
+      "Add a burst of orange below the base."
+    ],
+    [
+      48.933,
+      "Three, two, one, lift off!"
+    ]
+  ],
+  "directions_vi": [
+    "Cận hai vây tên lửa.",
+    "Đặt giấy vuông cạnh ngang.",
+    "Gập đôi dọc, mở ra.",
+    "Gập hai góc trên tạo mái.",
+    "Chỉ mũi trên.",
+    "Thu cạnh trái vào giữa.",
+    "Thu cạnh phải.",
+    "Chỉ hai góc rời sát nhau ở đáy.",
+    "Bẻ chéo hai vạt dưới ra hai bên.",
+    "So độ nhô của hai vây.",
+    "Lật và vẽ cửa sổ xanh.",
+    "Minh họa lửa cam trên nền.",
+    "Đếm ngược rồi bay lên."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "matrix_id": 2,
+  "title": "Fold a Paper Heart with Rounded Corners",
+  "keyword": "origami heart",
+  "materials": "One red square",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 54,
+  "lines": [
+    [
+      0.2,
+      "Here's a heart with a secret on the back."
+    ],
+    [
+      3.467,
+      "Start with a diamond, white side up."
+    ],
+    [
+      7.4,
+      "Fold the top point down, then unfold."
+    ],
+    [
+      11.567,
+      "Bring the left point to the right and open again."
+    ],
+    [
+      16.733,
+      "Put your finger where the creases cross."
+    ],
+    [
+      20.5,
+      "Fold the top tip down to that spot."
+    ],
+    [
+      24.2,
+      "Bring the bottom tip all the way to the new top edge."
+    ],
+    [
+      28.767,
+      "Lift the right half of the bottom edge to the center line."
+    ],
+    [
+      33.3,
+      "Do the same on the left."
+    ],
+    [
+      36.433,
+      "Turn it over, keeping the point down."
+    ],
+    [
+      40.4,
+      "Fold both top tips down a little."
+    ],
+    [
+      45.067,
+      "Tuck the side points in to soften the corners."
+    ],
+    [
+      50.267,
+      "Flip it back. Who gets your heart?"
+    ]
+  ],
+  "directions_vi": [
+    "Lật nhanh từ lưng sang tim đỏ.",
+    "Đặt mặt trắng hướng máy.",
+    "Gập đôi theo chiều dọc, mở ra.",
+    "Gập ngang rồi mở.",
+    "Đánh dấu giao điểm.",
+    "Hạ đỉnh trên về tâm.",
+    "Đưa đỉnh dưới chạm giữa cạnh trên mới.",
+    "Xoay nửa mép đáy phải lên trục giữa.",
+    "Gập nửa trái đối xứng.",
+    "Lật ngang, giữ đáy tim.",
+    "Gập hai chóp song song.",
+    "Bẻ hai góc ngoài vào trong.",
+    "Lật mặt đỏ lên, tay nâng tim."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "matrix_id": 18,
+  "title": "How to Fold a Bird Perched on a Branch",
+  "keyword": "origami bird",
+  "materials": "One square, black pen, drawn branch",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 56,
+  "lines": [
+    [
+      0.2,
+      "Let's fold a bird small enough to sit on this branch."
+    ],
+    [
+      3.767,
+      "Fold a square diagonally and point the triangle down."
+    ],
+    [
+      8.167,
+      "Fold the long top edge down about a third of the way."
+    ],
+    [
+      12.167,
+      "Bring just the front bottom tip up past the folded edge."
+    ],
+    [
+      16.3,
+      "Turn it over and repeat on the other side."
+    ],
+    [
+      20.433,
+      "Fold the bird in half along the vertical center line."
+    ],
+    [
+      24.633,
+      "Keep one wing on each side."
+    ],
+    [
+      28.067,
+      "Turn the long pointed end to the right for the tail."
+    ],
+    [
+      32.267,
+      "Bend the left tip down and open it again."
+    ],
+    [
+      36.333,
+      "Push that tip between the layers to shape the beak."
+    ],
+    [
+      40.767,
+      "Lift the wings apart just a little."
+    ],
+    [
+      44.633,
+      "Draw an eye just behind the beak."
+    ],
+    [
+      48.367,
+      "Set the bird above the branch and draw two tiny feet."
+    ],
+    [
+      53.3,
+      "Can you make it a friend?"
+    ]
+  ],
+  "directions_vi": [
+    "Phác nhánh cây trên nền.",
+    "Gập chéo, tam giác hướng xuống.",
+    "Gập dải trên xuống một phần ba chiều cao.",
+    "Kéo một lớp chóp dưới lên quá mép gập.",
+    "Lật, nâng vạt đối diện.",
+    "Gập đôi dọc sao cho hai cánh ở ngoài.",
+    "Nghiêng máy cho thấy hai lớp.",
+    "Đặt đầu dài làm đuôi bên phải.",
+    "Bẻ đầu trái xuống lấy nếp, mở.",
+    "Gập ngược vào trong, để mỏ nhô ra.",
+    "Tách nhẹ hai cánh.",
+    "Vẽ mắt sát mỏ.",
+    "Đặt chim lên hình cành, vẽ chân trên nền.",
+    "Lộ bóng chim thứ hai."
+  ]
+}

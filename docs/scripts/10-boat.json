@@ -1,0 +1,83 @@
+{
+  "matrix_id": 10,
+  "title": "How to Open a Paper Boat Without Tearing It",
+  "keyword": "paper boat",
+  "materials": "One sheet of letter paper",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 59,
+  "lines": [
+    [
+      0.2,
+      "A paper boat opens twice. Watch the corners."
+    ],
+    [
+      4.1,
+      "Fold a tall rectangle in half, top to bottom."
+    ],
+    [
+      8.133,
+      "Keep the folded edge at the top."
+    ],
+    [
+      11.267,
+      "Pinch the middle by folding side to side, then reopen."
+    ],
+    [
+      16.567,
+      "Fold the top corners down to meet in the middle."
+    ],
+    [
+      20.3,
+      "Lift the front bottom strip up over the triangle."
+    ],
+    [
+      24.367,
+      "Flip and lift the other strip."
+    ],
+    [
+      27.433,
+      "Open the hat underneath and bring its ends together."
+    ],
+    [
+      33.0,
+      "Overlap the loose corners and flatten the diamond."
+    ],
+    [
+      37.1,
+      "Fold the front bottom tip up to the top."
+    ],
+    [
+      40.667,
+      "Turn it over and repeat."
+    ],
+    [
+      44.267,
+      "Open underneath again and flatten into a smaller diamond."
+    ],
+    [
+      50.4,
+      "Pull the two loose top corners apart slowly."
+    ],
+    [
+      55.567,
+      "Spread the base so your boat can stand."
+    ]
+  ],
+  "directions_vi": [
+    "Chiếu hai lần mở ở tốc độ nhanh.",
+    "Gập giấy dọc từ trên xuống.",
+    "Đặt nếp kín phía trên.",
+    "Gập ngang lấy tâm, mở lại.",
+    "Gập hai góc trên sát trục.",
+    "Hất dải trước lên sát đáy tam giác.",
+    "Lật và gập dải sau.",
+    "Mở đáy mũ, chập hai đầu cạnh dài.",
+    "Xếp chồng góc thừa, ép hình thoi.",
+    "Gập góc dưới lớp trước lên.",
+    "Lật, gập góc còn lại.",
+    "Mở đáy lần hai, ép hình thoi nhỏ.",
+    "Kéo nhẹ hai đỉnh rời sang hai bên.",
+    "Nắn lòng thuyền rồi thả tay."
+  ]
+}

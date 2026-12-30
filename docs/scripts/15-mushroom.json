@@ -1,0 +1,83 @@
+{
+  "matrix_id": 15,
+  "title": "How to Fold a Red Mushroom with White Spots",
+  "keyword": "origami mushroom",
+  "materials": "One red square, smaller white square, white paint pen",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 52,
+  "lines": [
+    [
+      0.2,
+      "What's missing from this red mushroom cap?"
+    ],
+    [
+      3.267,
+      "Fold a red square into a triangle."
+    ],
+    [
+      6.667,
+      "Place the long edge at the bottom."
+    ],
+    [
+      9.9,
+      "Fold the top tip back to flatten the peak."
+    ],
+    [
+      13.467,
+      "Bend the two side tips behind the cap."
+    ],
+    [
+      17.033,
+      "Keep the bottom edge nice and straight."
+    ],
+    [
+      20.5,
+      "Set it aside and take a smaller white square."
+    ],
+    [
+      24.467,
+      "Fold the sides in until they meet in the middle."
+    ],
+    [
+      28.433,
+      "Tuck the two bottom corners behind the stem."
+    ],
+    [
+      32.933,
+      "Slide the top half of the stem behind the red cap."
+    ],
+    [
+      37.3,
+      "Now for the missing spots!"
+    ],
+    [
+      40.1,
+      "Draw one big white dot near the middle."
+    ],
+    [
+      44.333,
+      "Add smaller dots along both sides."
+    ],
+    [
+      48.6,
+      "How many white spots can you count?"
+    ]
+  ],
+  "directions_vi": [
+    "Hiện mũ đỏ chưa có đốm.",
+    "Gập đôi vuông đỏ theo đường chéo.",
+    "Đặt đáy ngang.",
+    "Gập chóp trên ra sau.",
+    "Gập hai góc nhọn bên ra sau.",
+    "Canh mép ngang mũ nấm.",
+    "Đẩy mũ lên trên, lấy vuông trắng.",
+    "Gập hai bên vào giữa.",
+    "Vát hai góc chân ra sau.",
+    "Luồn nửa thân dưới mũ, đặt phẳng.",
+    "Đưa bút sơn trắng vào.",
+    "Chấm một đốm lớn giữa mũ.",
+    "Tô bốn đốm hai bên.",
+    "Rút bút, sáng lần lượt năm đốm."
+  ]
+}

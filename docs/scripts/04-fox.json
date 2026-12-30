@@ -1,0 +1,83 @@
+{
+  "matrix_id": 4,
+  "title": "Fold an Origami Fox Face with a White Snout",
+  "keyword": "origami fox",
+  "materials": "One orange square, white and black pens",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 53,
+  "lines": [
+    [
+      0.2,
+      "Two tall ears and a snowy white snout. Ready?"
+    ],
+    [
+      4.233,
+      "Start with an orange square on one point."
+    ],
+    [
+      7.8,
+      "Fold the top corner down to meet the bottom."
+    ],
+    [
+      11.533,
+      "Bring the two side corners together."
+    ],
+    [
+      15.833,
+      "Pinch the middle, then open that last fold."
+    ],
+    [
+      20.567,
+      "Keep the bottom point facing you."
+    ],
+    [
+      23.8,
+      "Fold the left corner up from the bottom point."
+    ],
+    [
+      27.767,
+      "Aim the ear slightly outward."
+    ],
+    [
+      30.833,
+      "Bring the right corner up to match."
+    ],
+    [
+      34.067,
+      "Turn it over. There's the long face."
+    ],
+    [
+      37.633,
+      "Color a white triangle around the bottom tip."
+    ],
+    [
+      41.567,
+      "Add a black nose right at the point."
+    ],
+    [
+      45.033,
+      "Draw two sleepy eyes above the white patch."
+    ],
+    [
+      49.6,
+      "Is your little fox falling asleep?"
+    ]
+  ],
+  "directions_vi": [
+    "Cận mặt cáo, chuyển về giấy cam.",
+    "Đặt giấy hình thoi.",
+    "Hạ góc trên xuống góc dưới.",
+    "Gập đôi tam giác.",
+    "Bấm tâm cạnh dài rồi mở.",
+    "Giữ chóp dưới làm cằm.",
+    "Nếp đi qua cằm, lật góc trái lên.",
+    "Đầu tai hướng ra trái, chừa trán rộng.",
+    "Gập góc phải lên cùng độ cao.",
+    "Lật ngang để lộ mặt tam giác.",
+    "Bút trắng tô mõm tam giác, giữ má cam.",
+    "Bút đen chấm mũi sát chóp.",
+    "Vẽ hai cung mắt.",
+    "Khép mắt, nghiêng đầu."
+  ]
+}

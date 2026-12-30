@@ -1,0 +1,83 @@
+{
+  "matrix_id": 20,
+  "title": "How to Fold a Jumping Frog That Springs Forward",
+  "keyword": "origami frog",
+  "materials": "One small square, black pen",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 59,
+  "lines": [
+    [
+      0.2,
+      "The secret to this jumping frog is a paper spring."
+    ],
+    [
+      4.0,
+      "Fold your square in half to make a tall rectangle."
+    ],
+    [
+      7.733,
+      "Fold the top left corner across to the right edge, then open."
+    ],
+    [
+      13.033,
+      "Repeat with the top right corner to make an X."
+    ],
+    [
+      17.433,
+      "Flip it over. Crease across the middle of the X and unfold."
+    ],
+    [
+      22.967,
+      "Flip back and pinch both sides of the X inward."
+    ],
+    [
+      27.7,
+      "Flatten the top into a triangle."
+    ],
+    [
+      30.6,
+      "Fold its two loose corners up for front feet."
+    ],
+    [
+      34.667,
+      "Fold the long sides inward to meet under the feet."
+    ],
+    [
+      39.533,
+      "Bring the bottom edge up to the base of the triangle."
+    ],
+    [
+      43.6,
+      "Fold that flap halfway back down."
+    ],
+    [
+      47.533,
+      "Turn the frog over and draw two eyes."
+    ],
+    [
+      51.267,
+      "Press the back edge down, then slide your finger off."
+    ],
+    [
+      56.067,
+      "How far did your frog jump?"
+    ]
+  ],
+  "directions_vi": [
+    "Cận chân bật, tua về vuông giấy.",
+    "Gập đôi dọc thành chữ nhật đứng.",
+    "Gập chéo tạo đường chéo ô trên rồi mở.",
+    "Lặp bên phải tạo chữ X.",
+    "Lật, gập ngang qua tâm chữ X rồi mở.",
+    "Lật lại, ép hai trung điểm vào trong.",
+    "Hạ đỉnh thành tam giác trên thân dài.",
+    "Gập hai vạt lên chếch ra làm chân trước.",
+    "Thu cạnh dài dưới chân vào trục.",
+    "Gập đáy chạm chân tam giác.",
+    "Gập ngược nửa vạt xuống thành lò xo.",
+    "Lật, vẽ hai mắt ở đầu tam giác.",
+    "Ấn đuôi rồi trượt ngón ra sau.",
+    "Minh họa cú bật, không ghi cự ly."
+  ]
+}

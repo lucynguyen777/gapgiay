@@ -1,0 +1,78 @@
+{
+  "matrix_id": 11,
+  "title": "Fold a Paper Butterfly with Wings That Pop Up",
+  "keyword": "origami butterfly",
+  "materials": "One thin square",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 56,
+  "lines": [
+    [
+      0.2,
+      "Can one tiny fold hold both wings together?"
+    ],
+    [
+      4.0,
+      "Crease both diagonals of a square, then open it."
+    ],
+    [
+      9.6,
+      "Flip it over and fold it in half from top to bottom."
+    ],
+    [
+      14.333,
+      "Open it and push the side midpoints together."
+    ],
+    [
+      19.567,
+      "Flatten it into a triangle, long edge down."
+    ],
+    [
+      23.867,
+      "Fold the two front corners up to the top."
+    ],
+    [
+      27.833,
+      "Turn it over and point the triangle down."
+    ],
+    [
+      32.867,
+      "Lift that bottom point just past the top edge."
+    ],
+    [
+      37.1,
+      "Let the wings curve. Don't press them flat."
+    ],
+    [
+      41.2,
+      "Wrap the little tip over the edge."
+    ],
+    [
+      44.567,
+      "Pinch the middle with the tip on the outside."
+    ],
+    [
+      48.533,
+      "Open the wings with your thumbs."
+    ],
+    [
+      52.9,
+      "Look how they spring up!"
+    ]
+  ],
+  "directions_vi": [
+    "Cận khóa giữa hai cánh.",
+    "Gập mở hai đường chéo.",
+    "Lật và gập đôi ngang.",
+    "Mở, đẩy hai trung điểm vào trong.",
+    "Ép đáy bóng nước, đáy dài dưới.",
+    "Lật hai vạt trước lên đỉnh.",
+    "Lật và xoay đỉnh xuống.",
+    "Kéo đỉnh dưới vượt mép trên một chút.",
+    "Giữ hai cánh cong.",
+    "Bẻ chóp nhỏ ôm mép.",
+    "Bóp dọc thân giữa, chóp khóa ngoài.",
+    "Dùng hai ngón cái đỡ và xòe cánh.",
+    "Nghiêng máy cho thấy độ nổi."
+  ]
+}

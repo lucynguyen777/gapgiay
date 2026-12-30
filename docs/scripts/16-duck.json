@@ -1,0 +1,83 @@
+{
+  "matrix_id": 16,
+  "title": "Fold a Little Paper Duck with a Tiny Beak",
+  "keyword": "paper duck",
+  "materials": "One yellow square, orange and black pens",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 55,
+  "lines": [
+    [
+      0.2,
+      "Let's give this duck a tiny orange bill."
+    ],
+    [
+      3.5,
+      "Place a yellow square on one point."
+    ],
+    [
+      7.133,
+      "Fold the left point to the right, then unfold."
+    ],
+    [
+      11.567,
+      "Fold the bottom edges to the center to make a kite."
+    ],
+    [
+      16.067,
+      "Bring the narrow bottom tip up to the top."
+    ],
+    [
+      20.0,
+      "Fold the top quarter of that flap back down."
+    ],
+    [
+      24.1,
+      "Fold the whole duck in half with the flap outside."
+    ],
+    [
+      28.333,
+      "Hold the body and pull the short neck out a little."
+    ],
+    [
+      32.633,
+      "Pinch the neck where it meets the body."
+    ],
+    [
+      36.3,
+      "Ease the head forward, then flatten the crease."
+    ],
+    [
+      40.467,
+      "Color just the very tip orange."
+    ],
+    [
+      44.067,
+      "Draw a little black eye behind the bill."
+    ],
+    [
+      48.733,
+      "Add two ripples under the duck."
+    ],
+    [
+      52.067,
+      "Off it goes!"
+    ]
+  ],
+  "directions_vi": [
+    "Cận mỏ cam và sóng nước.",
+    "Giấy vàng hình thoi.",
+    "Gập rồi mở lấy trục dọc.",
+    "Gập hai cạnh dưới thành diều.",
+    "Gập chóp dài dưới chạm đỉnh trên.",
+    "Bẻ một phần tư vạt vừa gập xuống.",
+    "Gập núi dọc, vạt ở ngoài.",
+    "Giữ thân, kéo cổ ra một chút.",
+    "Bấm gốc cổ.",
+    "Kéo đầu tới trước, miết nếp.",
+    "Tô cam chóp mỏ.",
+    "Chấm mắt đen sau mỏ.",
+    "Vẽ hai vệt sóng trên nền.",
+    "Vịt lướt sang phải."
+  ]
+}

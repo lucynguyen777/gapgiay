@@ -1,0 +1,83 @@
+{
+  "matrix_id": 17,
+  "title": "Make a Paper Apple Tree with a Folded Trunk",
+  "keyword": "origami tree",
+  "materials": "Green square, smaller brown square, red pen",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 53,
+  "lines": [
+    [
+      0.2,
+      "How many apples can this little tree hold?"
+    ],
+    [
+      3.433,
+      "Set a green square on one corner."
+    ],
+    [
+      6.867,
+      "Fold the top point down just a little."
+    ],
+    [
+      10.5,
+      "Bring both side points in by the same amount."
+    ],
+    [
+      15.467,
+      "Fold the bottom point up a little farther."
+    ],
+    [
+      19.233,
+      "Turn it over. That's the leafy part."
+    ],
+    [
+      23.0,
+      "Pick up a smaller brown square."
+    ],
+    [
+      26.333,
+      "Fold the left and right edges to the middle."
+    ],
+    [
+      30.267,
+      "Fold it in half along that seam."
+    ],
+    [
+      33.633,
+      "Slide one end under the green paper."
+    ],
+    [
+      37.433,
+      "Keep the trunk lined up with the center."
+    ],
+    [
+      41.2,
+      "Draw three red apples high in the tree."
+    ],
+    [
+      45.8,
+      "Now add two more near the bottom."
+    ],
+    [
+      49.167,
+      "Three plus two. Did you get five?"
+    ]
+  ],
+  "directions_vi": [
+    "Cận tán cây có quả rồi chuyển sang giấy.",
+    "Đặt giấy xanh hình thoi.",
+    "Vát nhẹ chóp trên.",
+    "Gập hai góc bên cùng độ sâu.",
+    "Vát đáy sâu hơn.",
+    "Lật để lộ tán tám cạnh.",
+    "Lấy vuông nâu nhỏ hơn.",
+    "Gập hai cạnh vào giữa.",
+    "Gập đôi dọc đường ráp.",
+    "Đặt đầu thân dưới tán xanh.",
+    "Canh thân thẳng tâm, hai mảnh đặt phẳng.",
+    "Vẽ ba quả ở nửa trên.",
+    "Vẽ hai quả gần mép dưới.",
+    "Đếm sáng từng quả."
+  ]
+}

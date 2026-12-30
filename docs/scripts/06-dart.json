@@ -1,0 +1,78 @@
+{
+  "matrix_id": 6,
+  "title": "How to Make a Paper Airplane with Even Wings",
+  "keyword": "paper airplane",
+  "materials": "One sheet of letter paper",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 55,
+  "lines": [
+    [
+      0.2,
+      "One wing higher than the other? Try this check."
+    ],
+    [
+      3.833,
+      "Lay the paper flat with a short edge at the top."
+    ],
+    [
+      8.033,
+      "Fold it lengthwise and open it again."
+    ],
+    [
+      12.867,
+      "Bring both top corners to the center crease."
+    ],
+    [
+      17.733,
+      "Run a finger down each sloping edge."
+    ],
+    [
+      22.333,
+      "Fold those edges to the middle once more."
+    ],
+    [
+      27.267,
+      "Keep a tiny gap along the center."
+    ],
+    [
+      30.867,
+      "Fold the plane in half with the flaps outside."
+    ],
+    [
+      34.867,
+      "Point the nose to the left."
+    ],
+    [
+      37.933,
+      "Fold the top wing down to the bottom edge."
+    ],
+    [
+      42.0,
+      "Flip it over and match the second wing to the first."
+    ],
+    [
+      46.5,
+      "Look from the tail. Are the tips level?"
+    ],
+    [
+      50.267,
+      "Hold the body underneath and give it a gentle toss."
+    ]
+  ],
+  "directions_vi": [
+    "So mép cánh nhìn từ đuôi.",
+    "Đặt giấy phẳng, cạnh ngắn ở trên.",
+    "Gập đôi dọc rồi mở.",
+    "Gập hai góc trên về trục.",
+    "Miết hai cạnh xiên.",
+    "Gập lần nữa tạo mũi nhọn.",
+    "Chừa khe hẹp dọc trục.",
+    "Gập thân ra sau, vạt ở ngoài.",
+    "Xoay mũi sang trái.",
+    "Hạ mép chéo về sống dưới.",
+    "Lật, gập cánh sau trùng cánh trước.",
+    "Mở cánh và hạ máy nhìn từ đuôi.",
+    "Kẹp sống dưới, phóng ra khoảng trống."
+  ]
+}

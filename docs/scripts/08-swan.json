@@ -1,0 +1,83 @@
+{
+  "matrix_id": 8,
+  "title": "How to Fold an Origami Swan with a Curved Neck",
+  "keyword": "origami swan",
+  "materials": "One square",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 57,
+  "lines": [
+    [
+      0.2,
+      "See that long neck? It starts as a kite."
+    ],
+    [
+      3.8,
+      "Start with a square standing on one point."
+    ],
+    [
+      7.633,
+      "Fold left to right, then open it flat."
+    ],
+    [
+      12.7,
+      "Bring the two lower edges to the center line."
+    ],
+    [
+      16.7,
+      "Turn the kite over, narrow point down."
+    ],
+    [
+      20.733,
+      "Fold the lower edges to the middle again."
+    ],
+    [
+      24.533,
+      "Bring the narrow tip up to the top point."
+    ],
+    [
+      28.367,
+      "Bend just the very tip back down for the head."
+    ],
+    [
+      32.533,
+      "Fold the whole shape in half backward along the center."
+    ],
+    [
+      37.1,
+      "Hold the body and gently pull the neck forward."
+    ],
+    [
+      41.4,
+      "Pinch the base when you like the angle."
+    ],
+    [
+      45.067,
+      "Lift the beak away from the neck and press."
+    ],
+    [
+      49.0,
+      "Give the neck a gentle curve with your fingertips."
+    ],
+    [
+      53.333,
+      "Your swan is ready for the pond."
+    ]
+  ],
+  "directions_vi": [
+    "Thiên nga nghiêng, hiện dáng diều.",
+    "Đặt giấy hình thoi.",
+    "Tạo trục dọc.",
+    "Gập hai cạnh dưới về trục.",
+    "Lật, mũi dài hướng xuống.",
+    "Thu hai cạnh dưới lần hai.",
+    "Gập mũi dài lên đỉnh.",
+    "Gập ngược chóp xuống làm đầu.",
+    "Gập núi dọc trục.",
+    "Kẹp thân, kéo cổ ra.",
+    "Bấm gốc cổ.",
+    "Kéo mỏ, ép nếp đầu.",
+    "Vuốt nhẹ cổ thành đường cong.",
+    "Mở đáy thân, thêm gợn nước."
+  ]
+}

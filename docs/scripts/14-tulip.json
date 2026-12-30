@@ -1,0 +1,78 @@
+{
+  "matrix_id": 14,
+  "title": "Origami Tulip with a Separate Green Stem",
+  "keyword": "easy origami tulip with stem",
+  "materials": "One pink square, one green square",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 57,
+  "lines": [
+    [
+      0.2,
+      "A pink bloom and a green stem. Let's fold both."
+    ],
+    [
+      4.4,
+      "Fold the pink square diagonally into a triangle."
+    ],
+    [
+      9.0,
+      "Point it up and mark the middle of the base."
+    ],
+    [
+      13.0,
+      "Swing the left corner up, just left of the top point."
+    ],
+    [
+      17.933,
+      "Lift the right corner to match."
+    ],
+    [
+      21.5,
+      "Count the tips. One, two, three."
+    ],
+    [
+      25.333,
+      "Fold the side corners behind the flower."
+    ],
+    [
+      29.467,
+      "Now crease the green square along a diagonal and open it."
+    ],
+    [
+      35.667,
+      "Fold the lower edges in to meet that crease."
+    ],
+    [
+      39.867,
+      "Fold the kite in half along the same line."
+    ],
+    [
+      44.0,
+      "Turn the narrow tip up and bend the wide end out for a leaf."
+    ],
+    [
+      49.1,
+      "Lay the flower over the top of the stem."
+    ],
+    [
+      53.1,
+      "What color should the next tulip be?"
+    ]
+  ],
+  "directions_vi": [
+    "Tách hai phần của bông hoa.",
+    "Gập chéo tờ hồng.",
+    "Bấm giữa đáy ngang.",
+    "Xoay góc trái lên lệch trái đỉnh.",
+    "Nâng góc phải đối xứng.",
+    "Chỉ lần lượt ba chóp.",
+    "Vát hai góc ngang ra sau.",
+    "Tạo trục dọc trên hình thoi xanh.",
+    "Gập hai cạnh dưới thành hình diều.",
+    "Gập đôi dọc thân.",
+    "Xoay đầu nhọn lên, bẻ phần rộng sang bên.",
+    "Đặt bông che đầu cành, giữ hai mảnh phẳng.",
+    "Đổi màu minh họa bên cạnh."
+  ]
+}

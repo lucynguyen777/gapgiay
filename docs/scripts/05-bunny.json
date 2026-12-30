@@ -1,0 +1,83 @@
+{
+  "matrix_id": 5,
+  "title": "Easy Origami Bunny Face with Long Ears",
+  "keyword": "origami rabbit",
+  "materials": "One square, pink and black pens",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 54,
+  "lines": [
+    [
+      0.2,
+      "How long can we make these bunny ears?"
+    ],
+    [
+      3.367,
+      "Set a square on one corner."
+    ],
+    [
+      6.567,
+      "Fold the bottom corner up to the top."
+    ],
+    [
+      10.233,
+      "Fold the triangle in half and open it again."
+    ],
+    [
+      15.267,
+      "Keep the long edge at the bottom."
+    ],
+    [
+      18.633,
+      "Fold a narrow strip up along that edge."
+    ],
+    [
+      22.4,
+      "Press the strip flat with your thumb."
+    ],
+    [
+      25.867,
+      "Bring the left half of the strip up to the center crease."
+    ],
+    [
+      29.933,
+      "Lift the right half to meet it."
+    ],
+    [
+      33.067,
+      "Spread the two tips just a little."
+    ],
+    [
+      36.467,
+      "Turn it over. Fold the chin behind the face."
+    ],
+    [
+      40.767,
+      "Tuck the point between the ears behind the forehead."
+    ],
+    [
+      45.9,
+      "Draw two bright eyes and a pink nose."
+    ],
+    [
+      50.6,
+      "Give that nose a little wiggle!"
+    ]
+  ],
+  "directions_vi": [
+    "Cho hai tai nhô lên khỏi cạnh dưới hình.",
+    "Giấy hình thoi.",
+    "Gập đỉnh dưới lên trên.",
+    "Tạo trục dọc rồi mở.",
+    "Đặt đáy hướng người gấp.",
+    "Gập dải đáy rộng một ngón tay.",
+    "Miết ngang dải.",
+    "Gập nửa dải trái lên theo trục.",
+    "Gập phải chạm giữa.",
+    "Tách nhẹ hai tai.",
+    "Lật, gập góc dưới ra sau.",
+    "Giấu đỉnh giữa hai tai ra sau.",
+    "Vẽ mắt đen, đổi bút hồng chấm mũi.",
+    "Lắc mũi hai nhịp."
+  ]
+}

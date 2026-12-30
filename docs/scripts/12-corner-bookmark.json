@@ -1,0 +1,83 @@
+{
+  "matrix_id": 12,
+  "title": "Make a Corner Bookmark That Stays on the Page",
+  "keyword": "origami bookmark",
+  "materials": "One square, book",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 54,
+  "lines": [
+    [
+      0.2,
+      "Here's a pocket that fits right over a page."
+    ],
+    [
+      3.567,
+      "Place your square like a diamond."
+    ],
+    [
+      6.667,
+      "Bring the bottom point up to the top."
+    ],
+    [
+      9.933,
+      "Line up both tips and crease the base."
+    ],
+    [
+      14.2,
+      "Fold the left corner up to the top."
+    ],
+    [
+      17.533,
+      "Bring the right corner up beside it."
+    ],
+    [
+      20.767,
+      "Open those two folds again."
+    ],
+    [
+      24.633,
+      "Pull just the front top layer down to the middle of the base."
+    ],
+    [
+      28.967,
+      "There's the pocket. Hold it open with your thumb."
+    ],
+    [
+      33.833,
+      "Lift the left corner along its crease."
+    ],
+    [
+      37.267,
+      "Bend the tip over the rim and tuck it inside."
+    ],
+    [
+      41.933,
+      "Tuck the right tip in the same way."
+    ],
+    [
+      45.867,
+      "Smooth both flaps and slide it onto a page corner."
+    ],
+    [
+      50.933,
+      "Which book will you try first?"
+    ]
+  ],
+  "directions_vi": [
+    "Kéo kẹp khỏi góc sách.",
+    "Đặt giấy hình thoi.",
+    "Gập đỉnh dưới lên đỉnh trên.",
+    "Canh hai chóp và miết đáy.",
+    "Gập góc trái lên đỉnh.",
+    "Gập góc phải lên.",
+    "Mở hai vạt về tam giác.",
+    "Hạ một lớp trên về giữa đáy.",
+    "Cận khe túi và ngón cái.",
+    "Dựng vạt trái theo nếp cũ.",
+    "Luồn chóp trái vào túi.",
+    "Luồn chóp phải tương tự.",
+    "Miết phẳng, cài vào góc trang.",
+    "Nâng trang bằng mép đối diện."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "matrix_id": 1,
+  "title": "How to Fold an Origami Cat Face with Pointy Ears",
+  "keyword": "origami cat",
+  "materials": "One square, black pen",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 53,
+  "lines": [
+    [
+      0.2,
+      "Can you spot the cat hiding in this triangle?"
+    ],
+    [
+      3.567,
+      "Turn a square so one corner points up."
+    ],
+    [
+      7.3,
+      "Bring the top point down to the bottom."
+    ],
+    [
+      10.733,
+      "Match the tips and smooth the long edge."
+    ],
+    [
+      14.367,
+      "Fold the triangle in half, side to side."
+    ],
+    [
+      18.433,
+      "Open it back up. See that center line?"
+    ],
+    [
+      23.167,
+      "Lift the left corner up past the long edge."
+    ],
+    [
+      27.1,
+      "Tilt the ear a little to the left."
+    ],
+    [
+      30.4,
+      "Fold the right ear to the same height."
+    ],
+    [
+      33.9,
+      "Fold down the little peak between the ears."
+    ],
+    [
+      37.667,
+      "Turn the face over."
+    ],
+    [
+      40.467,
+      "Draw two eyes and a tiny triangle nose."
+    ],
+    [
+      45.5,
+      "Add three whiskers on each cheek."
+    ],
+    [
+      49.633,
+      "Did your cat just wink at you?"
+    ]
+  ],
+  "directions_vi": [
+    "Mèo chớp mắt rồi tua ngược về tam giác.",
+    "Đặt giấy vàng hình thoi.",
+    "Giữ đỉnh dưới, hạ đỉnh trên.",
+    "Miết từ giữa sang hai bên.",
+    "Chập hai góc ngoài.",
+    "Mở một nếp, đánh dấu trục.",
+    "Gập góc trái lên, chừa dải trán ở giữa.",
+    "Canh đầu tai nghiêng ra ngoài.",
+    "Gập đối xứng bên phải.",
+    "Hạ phần trán nhô giữa hai tai.",
+    "Lật trái sang phải, giữ tai ở trên.",
+    "Vẽ hai mắt rồi mũi.",
+    "Kẻ từng sợi râu từ trong ra.",
+    "Rút bút, nháy mắt trái."
+  ]
+}

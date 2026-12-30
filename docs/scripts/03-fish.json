@@ -1,0 +1,83 @@
+{
+  "matrix_id": 3,
+  "title": "Easy Origami Fish with a Fan Tail",
+  "keyword": "origami fish",
+  "materials": "One blue square, black pen",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 56,
+  "lines": [
+    [
+      0.2,
+      "Watch two little triangles turn into a tail."
+    ],
+    [
+      3.533,
+      "Fold a square along both diagonals, opening after each fold."
+    ],
+    [
+      9.5,
+      "Turn it over and fold the top edge to the bottom."
+    ],
+    [
+      14.567,
+      "Open it and lift the center slightly."
+    ],
+    [
+      18.833,
+      "Push the left and right edges in at their midpoints."
+    ],
+    [
+      23.0,
+      "Flatten the layers into a triangle with the point up."
+    ],
+    [
+      27.833,
+      "Hold the bottom layer still."
+    ],
+    [
+      30.833,
+      "Swing the front right corner left, past the center."
+    ],
+    [
+      35.033,
+      "Let the tip stick out below the base."
+    ],
+    [
+      38.233,
+      "Cross the other front corner over it."
+    ],
+    [
+      41.667,
+      "Turn it over and point the tail to the right."
+    ],
+    [
+      46.2,
+      "Draw an eye near the left tip."
+    ],
+    [
+      49.933,
+      "Add a smile and three bubbles."
+    ],
+    [
+      53.0,
+      "Which way will your fish swim?"
+    ]
+  ],
+  "directions_vi": [
+    "Cận đuôi cá xòe.",
+    "Tạo hai đường chéo cùng chiều.",
+    "Lật rồi gập ngang ngược chiều.",
+    "Mở giấy cho tâm nổi lên.",
+    "Hai ngón đẩy trung điểm hai mép vào giữa.",
+    "Ép thành đáy bóng nước, đỉnh trên.",
+    "Tay trái ghì lớp sau.",
+    "Gập vạt phải qua trục, đầu nhô dưới đáy.",
+    "Chỉ phần thừa dưới mép.",
+    "Gập vạt trái đối xứng, đè lên vạt trước.",
+    "Lật và xoay đuôi sang phải.",
+    "Vẽ mắt ở đầu bên trái.",
+    "Vẽ miệng, ba bóng trên nền.",
+    "Vẫy đuôi, cá trượt trái."
+  ]
+}

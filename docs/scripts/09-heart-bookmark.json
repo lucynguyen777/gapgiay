@@ -1,0 +1,83 @@
+{
+  "matrix_id": 9,
+  "title": "Make a Heart Bookmark That Hugs the Page",
+  "keyword": "origami heart bookmark",
+  "materials": "One rectangle twice as wide as tall, book",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 56,
+  "lines": [
+    [
+      0.2,
+      "Let's make a heart that holds your place."
+    ],
+    [
+      3.133,
+      "Use a rectangle twice as wide as it is tall."
+    ],
+    [
+      7.433,
+      "Fold the bottom edge up to the top."
+    ],
+    [
+      10.867,
+      "Keep the folded edge nearest you."
+    ],
+    [
+      14.133,
+      "Fold the strip in half sideways, then open that fold."
+    ],
+    [
+      19.467,
+      "Lift the left half so its folded edge follows the center line."
+    ],
+    [
+      24.433,
+      "Bring the right half up beside it."
+    ],
+    [
+      27.533,
+      "Turn it over with the point facing down."
+    ],
+    [
+      31.233,
+      "Fold both top ends down about a third of the way."
+    ],
+    [
+      36.267,
+      "Bend in the four tiny corners to round the top."
+    ],
+    [
+      41.267,
+      "Flip the heart back over."
+    ],
+    [
+      44.167,
+      "Find the pocket on the back and ease it open."
+    ],
+    [
+      48.767,
+      "Slip the top of a page between them."
+    ],
+    [
+      52.3,
+      "Close the book. Can you still see the heart?"
+    ]
+  ],
+  "directions_vi": [
+    "Mở sách, lấy tim ra khỏi trang.",
+    "Canh giấy ngang tỉ lệ hai trên một.",
+    "Gập cạnh dưới lên trên.",
+    "Chỉ đường gấp sát người.",
+    "Bấm trung điểm dải rồi mở.",
+    "Xoay nửa trái lên theo trục.",
+    "Gập nửa phải đối xứng.",
+    "Lật mặt, đỉnh tim ở dưới.",
+    "Gập hai đầu trên xuống một phần ba đoạn nhô.",
+    "Vát bốn góc trên tạo hai thùy.",
+    "Lật về mặt trước.",
+    "Tách hai lớp của dải gấp, cận khe.",
+    "Luồn mép trên trang vào khe.",
+    "Khép sách, để thùy tim nhô ra."
+  ]
+}

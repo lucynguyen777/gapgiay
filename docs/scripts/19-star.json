@@ -1,0 +1,83 @@
+{
+  "matrix_id": 19,
+  "title": "Fold a Flat Paper Star for a Greeting Card",
+  "keyword": "origami star",
+  "materials": "Two equal squares in contrasting colors, blank card",
+  "voice": "af_heart",
+  "speed": 0.97,
+  "duration": 58,
+  "lines": [
+    [
+      0.2,
+      "Two squares, eight points. Let's make a star!"
+    ],
+    [
+      3.767,
+      "Use two squares of the same size."
+    ],
+    [
+      6.9,
+      "Crease the first square along both diagonals."
+    ],
+    [
+      11.4,
+      "Open it and find the center."
+    ],
+    [
+      15.167,
+      "Bring all four corners to that spot."
+    ],
+    [
+      19.167,
+      "Now fold each little tip back out past its edge."
+    ],
+    [
+      23.967,
+      "Leave a narrow band along each fold."
+    ],
+    [
+      28.033,
+      "Press the four points flat and turn the star over."
+    ],
+    [
+      32.8,
+      "Repeat those folds with the second square."
+    ],
+    [
+      40.267,
+      "Lay one star on your card."
+    ],
+    [
+      43.2,
+      "Place the second star right on top."
+    ],
+    [
+      46.567,
+      "Turn it until each tip sits between two others."
+    ],
+    [
+      51.333,
+      "Count all eight points as you turn the card."
+    ],
+    [
+      55.033,
+      "Who would you send this star to?"
+    ]
+  ],
+  "directions_vi": [
+    "Xoay ngôi sao tám cánh trên thiệp.",
+    "Đặt hai tờ khác màu cạnh nhau.",
+    "Tạo hai đường chéo.",
+    "Mở, đánh dấu giao điểm.",
+    "Gập bốn đỉnh vào giữa.",
+    "Gập ngược mỗi chóp vượt mép ngoài.",
+    "Để dải hẹp giữ từng cánh.",
+    "Miết bốn vạt rồi lật mặt.",
+    "Lặp đủ hai lượt gập với tờ thứ hai.",
+    "Đặt sao thứ nhất lên thiệp phẳng.",
+    "Chồng sao thứ hai đồng tâm.",
+    "Xoay lớp trên một phần tám vòng.",
+    "Giữ tâm, xoay thiệp đếm tám cánh.",
+    "Cận mẫu trang trí rời trên thiệp."
+  ]
+}
