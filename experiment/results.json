@@ -1,0 +1,26 @@
+{
+  "sample_size": 150,
+  "frame_numbers": [
+    606,
+    755
+  ],
+  "width": 960,
+  "height": 540,
+  "revision": "180",
+  "backend": "WebGPU",
+  "adapter": "swiftshader",
+  "native": {
+    "preparation_s": 0.024530922666661657,
+    "mean_s": 0.041275021866667885,
+    "median_s": 0.04109618350003075,
+    "p95_s": 0.04770219025001549
+  },
+  "three": {
+    "preparation_s": 0.0014113333333237096,
+    "mean_s": 0.21239600000001024,
+    "median_s": 0.20769999999995342,
+    "p95_s": 0.2511550000000628
+  },
+  "raster_ratio": 5.145872500955186,
+  "with_pose_ratio": 3.6218347398582136
+}

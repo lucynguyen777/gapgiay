@@ -1,5 +1,7 @@
 # Gấp giấy tiếng Anh · Paper puppy
 
+[Five-second left-ear comparison](experiment/README.md) · V4 and Three.js, frame timings and CPU reproduction steps.
+
 Fold one square into a floppy-eared puppy in four moves. Follow the dashed lines, watch the hands, then draw a face. No cuts or glue.
 
 ![Four frames from the English paper puppy lesson](docs/preview.jpg)
